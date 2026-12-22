@@ -32,6 +32,24 @@ farm de Divines e assistente de crafting.
 - Preços do poe.ninja ficam em cache por no mínimo 15 minutos (padrão 20), com ETag.
 - Nunca pede senha. A liga vem da lista do poe.ninja, não do código.
 
+## Instalador (Windows)
+
+```powershell
+npm run dist
+```
+
+Gera `dist/PoE2-Companion-Instalador-<versão>.exe` (configuração em `electron-builder.yml`). Quem
+instala não precisa de Node nem de nada deste repositório.
+
+- Instala só para o usuário atual (não pede administrador), com atalho na área de trabalho e no menu
+  Iniciar.
+- O instalador **não é assinado**: o Windows pode mostrar "O Windows protegeu o computador". Um
+  certificado de assinatura é pago.
+- Builds, histórico e configurações ficam em `%APPDATA%\poe2-companion`, a mesma pasta usada por
+  `npm run dev`. Desinstalar não apaga essa pasta. Por isso só um dos dois abre por vez.
+- Não há atualização automática. Para lançar outra versão, aumente `version` no `package.json`, gere de
+  novo e instale por cima.
+
 ## Instalação (desenvolvimento)
 
 Requisitos: Windows 10/11, [Node.js](https://nodejs.org) 22 ou mais novo, Git.
@@ -477,8 +495,7 @@ docs/         prints
   Os níveis mínimos de Greater Regal, Perfect Chaos, Perfect Transmutation e Greater
   Augmentation foram inferidos pelo padrão (confira em currency-rules.json). A explicação
   opcional por LLM ainda não foi feita.
-- O empacotamento do app (instalador) ainda não foi feito; quando for, o `koffi` e o
-  `pobWorker.js` precisam ficar fora do arquivo .asar.
+- O instalador é só para Windows 64 bits, não é assinado e não se atualiza sozinho.
 
 ## Créditos e licenças
 
