@@ -1,0 +1,834 @@
+{
+  "result": [
+    {
+      "id": "1b132a33bf39c1e25bbfba77143926a72555bdb64007fdc781ed6306e7965921",
+      "listing": {
+        "method": "psapi",
+        "indexed": "2026-12-20T20:35:00Z",
+        "stash": {
+          "name": "~price 1 regal",
+          "x": 0,
+          "y": 3
+        },
+        "price": {
+          "type": "~price",
+          "amount": 1,
+          "currency": "regal"
+        },
+        "account": {
+          "name": "Seller0#0000",
+          "online": {
+            "league": "Conquerors of Wraeclast"
+          },
+          "lastCharacterName": "Char0",
+          "realm": "poe2"
+        },
+        "whisper": "@Char0 Hi, I would like to buy your Glyph Whorl Emerald Ring listed for 1 regal in Conquerors of Wraeclast (stash tab \"~price 1 regal\"; position: left 1, top 4)"
+      },
+      "item": {
+        "realm": "poe2",
+        "verified": true,
+        "w": 1,
+        "h": 1,
+        "icon": "https://web.poecdn.com/gen/image/WzI1LDE0LHsiZiI6IjJESXRlbXMvUmluZ3MvQmFzZXR5cGVzL0VtZXJhbGRSaW5nIiwidyI6MSwiaCI6MSwic2NhbGUiOjEsInJlYWxtIjoicG9lMiJ9XQ/26e8b227bb/EmeraldRing.png",
+        "league": "Conquerors of Wraeclast",
+        "id": "1b132a33bf39c1e25bbfba77143926a72555bdb64007fdc781ed6306e7965921",
+        "name": "Glyph Whorl",
+        "typeLine": "Emerald Ring",
+        "baseType": "Emerald Ring",
+        "rarity": "Rare",
+        "ilvl": 71,
+        "identified": true,
+        "note": "~price 1 regal",
+        "properties": [
+          {
+            "name": "Ring",
+            "values": [],
+            "displayMode": 0,
+            "type": 109
+          }
+        ],
+        "requirements": [
+          {
+            "name": "Level",
+            "values": [["52", 0]],
+            "displayMode": 0,
+            "type": 62
+          }
+        ],
+        "implicitMods": [
+          {
+            "description": "+148 to [Accuracy|Accuracy] Rating",
+            "domain": "implicit",
+            "hash": "stat.implicit.stat_803737631",
+            "mods": [
+              {
+                "level": 33,
+                "magnitudes": [
+                  {
+                    "min": "120",
+                    "max": "160"
+                  }
+                ]
+              }
+            ]
+          }
+        ],
+        "explicitMods": [
+          {
+            "description": "+89 to maximum Life",
+            "domain": "explicit",
+            "hash": "stat.explicit.stat_3299347043",
+            "mods": [
+              {
+                "name": "Robust",
+                "tier": "P3",
+                "level": 38,
+                "magnitudes": [
+                  {
+                    "min": "80",
+                    "max": "99"
+                  }
+                ]
+              }
+            ]
+          },
+          {
+            "description": "+29 to [Intelligence|Intelligence]",
+            "domain": "explicit",
+            "hash": "stat.explicit.stat_328541901",
+            "mods": [
+              {
+                "name": "of the Savant",
+                "tier": "S2",
+                "level": 66,
+                "magnitudes": [
+                  {
+                    "min": "28",
+                    "max": "30"
+                  }
+                ]
+              }
+            ]
+          },
+          {
+            "description": "+9% to all [ElementalDamage|Elemental] [Resistances]",
+            "domain": "explicit",
+            "hash": "stat.explicit.stat_2901986750",
+            "mods": [
+              {
+                "name": "of the Kaleidoscope",
+                "tier": "S3",
+                "level": 40,
+                "magnitudes": [
+                  {
+                    "min": "9",
+                    "max": "11"
+                  }
+                ]
+              }
+            ]
+          },
+          {
+            "description": "+33% to [Resistances|Fire Resistance]",
+            "domain": "explicit",
+            "hash": "stat.explicit.stat_3372524247",
+            "mods": [
+              {
+                "name": "of the Volcano",
+                "tier": "S3",
+                "level": 60,
+                "magnitudes": [
+                  {
+                    "min": "31",
+                    "max": "35"
+                  }
+                ]
+              }
+            ]
+          }
+        ],
+        "frameType": 2,
+        "frameTypeId": "Rare",
+        "extended": {
+          "hashes": {
+            "explicit": [
+              ["explicit.stat_3299347043", [1]],
+              ["explicit.stat_328541901", [2]],
+              ["explicit.stat_2901986750", [0]],
+              ["explicit.stat_3372524247", [3]]
+            ],
+            "implicit": [["implicit.stat_803737631", [0]]]
+          }
+        }
+      }
+    },
+    {
+      "id": "4754ddaf62fb4b3cd7b0c5ea84f515bc7a7e624ac616dd0de045f6395f00c192",
+      "listing": {
+        "method": "psapi",
+        "indexed": "2026-12-20T18:40:13Z",
+        "stash": {
+          "name": "~price 1 exalted",
+          "x": 0,
+          "y": 6
+        },
+        "price": {
+          "type": "~price",
+          "amount": 1,
+          "currency": "exalted"
+        },
+        "account": {
+          "name": "Seller1#0000",
+          "online": {
+            "league": "Conquerors of Wraeclast"
+          },
+          "lastCharacterName": "Char1",
+          "realm": "poe2"
+        },
+        "whisper": "@Char1 Hi, I would like to buy your Gloom Turn Amethyst Ring listed for 1 exalted in Conquerors of Wraeclast (stash tab \"~price 1 exalted\"; position: left 1, top 7)"
+      },
+      "item": {
+        "realm": "poe2",
+        "verified": true,
+        "w": 1,
+        "h": 1,
+        "icon": "https://web.poecdn.com/gen/image/WzI1LDE0LHsiZiI6IjJESXRlbXMvUmluZ3MvQmFzZXR5cGVzL0FtZXRoeXN0UmluZyIsInciOjEsImgiOjEsInNjYWxlIjoxLCJyZWFsbSI6InBvZTIifV0/352427171d/AmethystRing.png",
+        "league": "Conquerors of Wraeclast",
+        "id": "4754ddaf62fb4b3cd7b0c5ea84f515bc7a7e624ac616dd0de045f6395f00c192",
+        "name": "Gloom Turn",
+        "typeLine": "Amethyst Ring",
+        "baseType": "Amethyst Ring",
+        "rarity": "Rare",
+        "ilvl": 62,
+        "identified": true,
+        "properties": [
+          {
+            "name": "Ring",
+            "values": [],
+            "displayMode": 0,
+            "type": 109
+          }
+        ],
+        "requirements": [
+          {
+            "name": "Level",
+            "values": [["48", 0]],
+            "displayMode": 0,
+            "type": 62
+          }
+        ],
+        "implicitMods": [
+          {
+            "description": "+12% to [Resistances|Chaos Resistance]",
+            "domain": "implicit",
+            "hash": "stat.implicit.stat_2923486259",
+            "mods": [
+              {
+                "level": 25,
+                "magnitudes": [
+                  {
+                    "min": "7",
+                    "max": "13"
+                  }
+                ]
+              }
+            ]
+          }
+        ],
+        "explicitMods": [
+          {
+            "description": "+67 to maximum Life",
+            "domain": "explicit",
+            "hash": "stat.explicit.stat_3299347043",
+            "mods": [
+              {
+                "name": "Stout",
+                "tier": "P4",
+                "level": 33,
+                "magnitudes": [
+                  {
+                    "min": "60",
+                    "max": "79"
+                  }
+                ]
+              }
+            ]
+          },
+          {
+            "description": "+83 to maximum Mana",
+            "domain": "explicit",
+            "hash": "stat.explicit.stat_1050105434",
+            "mods": [
+              {
+                "name": "Opalescent",
+                "tier": "P6",
+                "level": 46,
+                "magnitudes": [
+                  {
+                    "min": "80",
+                    "max": "89"
+                  }
+                ]
+              }
+            ]
+          },
+          {
+            "description": "13% increased [ItemRarity|Rarity of Items] found",
+            "domain": "explicit",
+            "hash": "stat.explicit.stat_3917489142",
+            "mods": [
+              {
+                "name": "Collector's",
+                "tier": "P2",
+                "level": 29,
+                "magnitudes": [
+                  {
+                    "min": "12",
+                    "max": "15"
+                  }
+                ]
+              }
+            ]
+          },
+          {
+            "description": "+34% to [Resistances|Fire Resistance]",
+            "domain": "explicit",
+            "hash": "stat.explicit.stat_3372524247",
+            "mods": [
+              {
+                "name": "of the Volcano",
+                "tier": "S3",
+                "level": 60,
+                "magnitudes": [
+                  {
+                    "min": "31",
+                    "max": "35"
+                  }
+                ]
+              }
+            ]
+          }
+        ],
+        "frameType": 2,
+        "frameTypeId": "Rare",
+        "extended": {
+          "hashes": {
+            "explicit": [
+              ["explicit.stat_3299347043", [2]],
+              ["explicit.stat_1050105434", [1]],
+              ["explicit.stat_3917489142", [3]],
+              ["explicit.stat_3372524247", [0]]
+            ],
+            "implicit": [["implicit.stat_2923486259", [0]]]
+          }
+        }
+      }
+    },
+    {
+      "id": "d974e1ed4ddc5330d7c1905a28a1a7c9b4101263f6acf18d41278068721f3394",
+      "listing": {
+        "method": "psapi",
+        "indexed": "2026-12-19T18:13:23Z",
+        "stash": {
+          "name": "~price 1 exalted",
+          "x": 18,
+          "y": 22
+        },
+        "price": {
+          "type": "~price",
+          "amount": 1,
+          "currency": "exalted"
+        },
+        "account": {
+          "name": "Seller2#0000",
+          "online": {
+            "league": "Conquerors of Wraeclast"
+          },
+          "lastCharacterName": "Char2",
+          "realm": "poe2"
+        },
+        "whisper": "@Char2 Hi, I would like to buy your Mind Finger Pearl Ring listed for 1 exalted in Conquerors of Wraeclast (stash tab \"~price 1 exalted\"; position: left 19, top 23)"
+      },
+      "item": {
+        "realm": "poe2",
+        "verified": true,
+        "w": 1,
+        "h": 1,
+        "icon": "https://web.poecdn.com/gen/image/WzI1LDE0LHsiZiI6IjJESXRlbXMvUmluZ3MvQmFzZXR5cGVzL1BlYXJsUmluZyIsInciOjEsImgiOjEsInNjYWxlIjoxLCJyZWFsbSI6InBvZTIifV0/5d008028ac/PearlRing.png",
+        "league": "Conquerors of Wraeclast",
+        "id": "d974e1ed4ddc5330d7c1905a28a1a7c9b4101263f6acf18d41278068721f3394",
+        "name": "Mind Finger",
+        "typeLine": "Pearl Ring",
+        "baseType": "Pearl Ring",
+        "rarity": "Rare",
+        "ilvl": 79,
+        "identified": true,
+        "properties": [
+          {
+            "name": "Ring",
+            "values": [],
+            "displayMode": 0,
+            "type": 109
+          }
+        ],
+        "requirements": [
+          {
+            "name": "Level",
+            "values": [["52", 0]],
+            "displayMode": 0,
+            "type": 62
+          }
+        ],
+        "implicitMods": [
+          {
+            "description": "8% increased Cast Speed",
+            "domain": "implicit",
+            "hash": "stat.implicit.stat_2891184298",
+            "mods": [
+              {
+                "level": 40,
+                "magnitudes": [
+                  {
+                    "min": "7",
+                    "max": "10"
+                  }
+                ]
+              }
+            ]
+          }
+        ],
+        "explicitMods": [
+          {
+            "description": "+56 to maximum Life",
+            "domain": "explicit",
+            "hash": "stat.explicit.stat_3299347043",
+            "mods": [
+              {
+                "name": "Stalwart",
+                "tier": "P5",
+                "level": 24,
+                "magnitudes": [
+                  {
+                    "min": "40",
+                    "max": "59"
+                  }
+                ]
+              }
+            ]
+          },
+          {
+            "description": "+30 to [Dexterity|Dexterity]",
+            "domain": "explicit",
+            "hash": "stat.explicit.stat_3261801346",
+            "mods": [
+              {
+                "name": "of the Jaguar",
+                "tier": "S2",
+                "level": 66,
+                "magnitudes": [
+                  {
+                    "min": "28",
+                    "max": "30"
+                  }
+                ]
+              }
+            ]
+          },
+          {
+            "description": "+30% to [Resistances|Fire Resistance]",
+            "domain": "explicit",
+            "hash": "stat.explicit.stat_3372524247",
+            "mods": [
+              {
+                "name": "of the Furnace",
+                "tier": "S4",
+                "level": 48,
+                "magnitudes": [
+                  {
+                    "min": "26",
+                    "max": "30"
+                  }
+                ]
+              }
+            ]
+          },
+          {
+            "description": "Gain 6 Mana per enemy killed",
+            "domain": "explicit",
+            "hash": "stat.explicit.stat_1368271171",
+            "mods": [
+              {
+                "name": "of Infusion",
+                "tier": "S4",
+                "level": 23,
+                "magnitudes": [
+                  {
+                    "min": "6",
+                    "max": "9"
+                  }
+                ]
+              }
+            ]
+          }
+        ],
+        "frameType": 2,
+        "frameTypeId": "Rare",
+        "extended": {
+          "hashes": {
+            "explicit": [
+              ["explicit.stat_3299347043", [2]],
+              ["explicit.stat_3261801346", [1]],
+              ["explicit.stat_3372524247", [3]],
+              ["explicit.stat_1368271171", [0]]
+            ],
+            "implicit": [["implicit.stat_2891184298", [0]]]
+          }
+        }
+      }
+    },
+    {
+      "id": "7caf76aa892e5c41a3f568b3e7e123f3932742b3d1d7dfc252f8468b99510e6c",
+      "listing": {
+        "method": "psapi",
+        "indexed": "2026-12-19T10:36:29Z",
+        "stash": {
+          "name": "~price 1 exalted",
+          "x": 3,
+          "y": 4
+        },
+        "price": {
+          "type": "~price",
+          "amount": 1,
+          "currency": "exalted"
+        },
+        "account": {
+          "name": "Seller3#0000",
+          "online": {
+            "league": "Conquerors of Wraeclast"
+          },
+          "lastCharacterName": "Char3",
+          "realm": "poe2"
+        },
+        "whisper": "@Char3 Hi, I would like to buy your Onslaught Grasp Prismatic Ring listed for 1 exalted in Conquerors of Wraeclast (stash tab \"~price 1 exalted\"; position: left 4, top 5)"
+      },
+      "item": {
+        "realm": "poe2",
+        "verified": true,
+        "w": 1,
+        "h": 1,
+        "icon": "https://web.poecdn.com/gen/image/WzI1LDE0LHsiZiI6IjJESXRlbXMvUmluZ3MvQmFzZXR5cGVzL1ByaXNtYXRpY1JpbmciLCJ3IjoxLCJoIjoxLCJzY2FsZSI6MSwicmVhbG0iOiJwb2UyIn1d/a9bd534c46/PrismaticRing.png",
+        "league": "Conquerors of Wraeclast",
+        "id": "7caf76aa892e5c41a3f568b3e7e123f3932742b3d1d7dfc252f8468b99510e6c",
+        "name": "Onslaught Grasp",
+        "typeLine": "Prismatic Ring",
+        "baseType": "Prismatic Ring",
+        "rarity": "Rare",
+        "ilvl": 82,
+        "identified": true,
+        "properties": [
+          {
+            "name": "Ring",
+            "values": [],
+            "displayMode": 0,
+            "type": 109
+          }
+        ],
+        "requirements": [
+          {
+            "name": "Level",
+            "values": [["56", 0]],
+            "displayMode": 0,
+            "type": 62
+          }
+        ],
+        "implicitMods": [
+          {
+            "description": "+7% to all [ElementalDamage|Elemental] [Resistances]",
+            "domain": "implicit",
+            "hash": "stat.implicit.stat_2901986750",
+            "mods": [
+              {
+                "level": 44,
+                "magnitudes": [
+                  {
+                    "min": "7",
+                    "max": "10"
+                  }
+                ]
+              }
+            ]
+          }
+        ],
+        "explicitMods": [
+          {
+            "description": "+77 to maximum Life",
+            "domain": "explicit",
+            "hash": "stat.explicit.stat_3299347043",
+            "mods": [
+              {
+                "name": "Stout",
+                "tier": "P4",
+                "level": 33,
+                "magnitudes": [
+                  {
+                    "min": "60",
+                    "max": "79"
+                  }
+                ]
+              }
+            ]
+          },
+          {
+            "description": "6% increased [ItemRarity|Rarity of Items] found",
+            "domain": "explicit",
+            "hash": "stat.explicit.stat_3917489142",
+            "mods": [
+              {
+                "name": "of Plunder",
+                "tier": "S3",
+                "level": 3,
+                "magnitudes": [
+                  {
+                    "min": "6",
+                    "max": "10"
+                  }
+                ]
+              }
+            ]
+          },
+          {
+            "description": "+6 to all [Attributes|Attributes]",
+            "domain": "explicit",
+            "hash": "stat.explicit.stat_1379411836",
+            "mods": [
+              {
+                "name": "of the Sky",
+                "tier": "S3",
+                "level": 11,
+                "magnitudes": [
+                  {
+                    "min": "5",
+                    "max": "7"
+                  }
+                ]
+              }
+            ]
+          },
+          {
+            "description": "+40% to [Resistances|Fire Resistance]",
+            "domain": "explicit",
+            "hash": "stat.explicit.stat_3372524247",
+            "mods": [
+              {
+                "name": "of Magma",
+                "tier": "S2",
+                "level": 71,
+                "magnitudes": [
+                  {
+                    "min": "36",
+                    "max": "40"
+                  }
+                ]
+              }
+            ]
+          }
+        ],
+        "frameType": 2,
+        "frameTypeId": "Rare",
+        "extended": {
+          "hashes": {
+            "explicit": [
+              ["explicit.stat_3299347043", [3]],
+              ["explicit.stat_3917489142", [1]],
+              ["explicit.stat_1379411836", [0]],
+              ["explicit.stat_3372524247", [2]]
+            ],
+            "implicit": [["implicit.stat_2901986750", [0]]]
+          }
+        }
+      }
+    },
+    {
+      "id": "7f4676ac0e6815a5c9dcf2ad28da47b8322e8c82dff52d8a2f7ce684144a2dcd",
+      "listing": {
+        "method": "psapi",
+        "indexed": "2026-12-18T18:03:39Z",
+        "stash": {
+          "name": "~price 1 exalted",
+          "x": 2,
+          "y": 3
+        },
+        "price": {
+          "type": "~price",
+          "amount": 1,
+          "currency": "exalted"
+        },
+        "account": {
+          "name": "Seller4#0000",
+          "online": {
+            "league": "Conquerors of Wraeclast"
+          },
+          "lastCharacterName": "Char4",
+          "realm": "poe2"
+        },
+        "whisper": "@Char4 你好，我想購買 鳳鳴 寶戒 三相戒指 標價 1 exalted 在 Conquerors of Wraeclast (倉庫頁 \"~price 1 exalted\"; 位置: 左 3, 上 4)"
+      },
+      "item": {
+        "realm": "poe2",
+        "verified": true,
+        "w": 1,
+        "h": 1,
+        "icon": "https://web.poecdn.com/gen/image/WzI1LDE0LHsiZiI6IjJESXRlbXMvUmluZ3MvQmFzZXR5cGVzL1ByaXNtYXRpY1JpbmciLCJ3IjoxLCJoIjoxLCJzY2FsZSI6MSwicmVhbG0iOiJwb2UyIn1d/a9bd534c46/PrismaticRing.png",
+        "league": "Conquerors of Wraeclast",
+        "id": "7f4676ac0e6815a5c9dcf2ad28da47b8322e8c82dff52d8a2f7ce684144a2dcd",
+        "name": "Phoenix Nail",
+        "typeLine": "Prismatic Ring",
+        "baseType": "Prismatic Ring",
+        "rarity": "Rare",
+        "ilvl": 78,
+        "identified": true,
+        "properties": [
+          {
+            "name": "Ring",
+            "values": [],
+            "displayMode": 0,
+            "type": 109
+          }
+        ],
+        "requirements": [
+          {
+            "name": "Level",
+            "values": [["48", 0]],
+            "displayMode": 0,
+            "type": 62
+          }
+        ],
+        "implicitMods": [
+          {
+            "description": "+7% to all [ElementalDamage|Elemental] [Resistances]",
+            "domain": "implicit",
+            "hash": "stat.implicit.stat_2901986750",
+            "mods": [
+              {
+                "level": 44,
+                "magnitudes": [
+                  {
+                    "min": "7",
+                    "max": "10"
+                  }
+                ]
+              }
+            ]
+          }
+        ],
+        "explicitMods": [
+          {
+            "description": "+102 to [Evasion] Rating",
+            "domain": "explicit",
+            "hash": "stat.explicit.stat_2144192055",
+            "mods": [
+              {
+                "name": "Blurred",
+                "tier": "P5",
+                "level": 33,
+                "magnitudes": [
+                  {
+                    "min": "80",
+                    "max": "107"
+                  }
+                ]
+              }
+            ]
+          },
+          {
+            "description": "+51 to maximum Life",
+            "domain": "explicit",
+            "hash": "stat.explicit.stat_3299347043",
+            "mods": [
+              {
+                "name": "Stalwart",
+                "tier": "P5",
+                "level": 24,
+                "magnitudes": [
+                  {
+                    "min": "40",
+                    "max": "59"
+                  }
+                ]
+              }
+            ]
+          },
+          {
+            "description": "+31% to [Resistances|Fire Resistance]",
+            "domain": "explicit",
+            "hash": "stat.explicit.stat_3372524247",
+            "mods": [
+              {
+                "name": "of the Volcano",
+                "tier": "S3",
+                "level": 60,
+                "magnitudes": [
+                  {
+                    "min": "31",
+                    "max": "35"
+                  }
+                ]
+              }
+            ]
+          },
+          {
+            "description": "+26% to [Resistances|Cold Resistance]",
+            "domain": "explicit",
+            "hash": "stat.explicit.stat_4220027924",
+            "mods": [
+              {
+                "name": "of the Walrus",
+                "tier": "S4",
+                "level": 50,
+                "magnitudes": [
+                  {
+                    "min": "26",
+                    "max": "30"
+                  }
+                ]
+              }
+            ]
+          },
+          {
+            "description": "50% increased Mana Regeneration Rate",
+            "domain": "explicit",
+            "hash": "stat.explicit.stat_789117908",
+            "mods": [
+              {
+                "name": "of Euphoria",
+                "tier": "S2",
+                "level": 55,
+                "magnitudes": [
+                  {
+                    "min": "50",
+                    "max": "59"
+                  }
+                ]
+              }
+            ]
+          }
+        ],
+        "frameType": 2,
+        "frameTypeId": "Rare",
+        "extended": {
+          "hashes": {
+            "explicit": [
+              ["explicit.stat_2144192055", [2]],
+              ["explicit.stat_3299347043", [3]],
+              ["explicit.stat_3372524247", [1]],
+              ["explicit.stat_4220027924", [4]],
+              ["explicit.stat_789117908", [0]]
+            ],
+            "implicit": [["implicit.stat_2901986750", [0]]]
+          }
+        }
+      }
+    }
+  ]
+}

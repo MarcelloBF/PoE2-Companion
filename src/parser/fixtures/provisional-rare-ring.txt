@@ -1,0 +1,15 @@
+Item Class: Rings
+Rarity: Rare
+Glyph Whorl
+Emerald Ring
+--------
+Requires: Level 52
+--------
+Item Level: 71
+--------
++148 to Accuracy Rating (implicit)
+--------
++89 to maximum Life
++29 to Intelligence
++9% to all Elemental Resistances
++33% to Fire Resistance

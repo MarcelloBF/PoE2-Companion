@@ -1,0 +1,8 @@
+{
+  // Arquivo "solução": só aponta para os dois projetos abaixo.
+  // - tsconfig.node.json: código que roda no Node (main, preload, serviços, parser, testes)
+  // - tsconfig.web.json:  código que roda no navegador do Electron (interface React)
+  // Separar evita, por exemplo, usar `window` no processo principal ou `fs` na interface.
+  "files": [],
+  "references": [{ "path": "./tsconfig.node.json" }, { "path": "./tsconfig.web.json" }]
+}

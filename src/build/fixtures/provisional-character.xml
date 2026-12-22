@@ -1,0 +1,68 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!-- PROVISÓRIO: personagem fictício, mais fraco que a referência, para testar "o que falta". -->
+<PathOfBuilding2>
+	<Build level="78" targetVersion="0_1" className="Sorceress" ascendClassName="Stormweaver" mainSocketGroup="1">
+		<PlayerStat stat="Life" value="1450"/>
+		<PlayerStat stat="EnergyShield" value="2100"/>
+		<PlayerStat stat="Mana" value="1100"/>
+		<PlayerStat stat="Spirit" value="100"/>
+		<PlayerStat stat="FireResist" value="52"/>
+		<PlayerStat stat="ColdResist" value="75"/>
+		<PlayerStat stat="LightningResist" value="68"/>
+		<PlayerStat stat="ChaosResist" value="-10"/>
+		<PlayerStat stat="Str" value="40"/>
+		<PlayerStat stat="Dex" value="45"/>
+		<PlayerStat stat="Int" value="190"/>
+		<PlayerStat stat="ReqStr" value="0"/>
+		<PlayerStat stat="ReqDex" value="58"/>
+		<PlayerStat stat="ReqInt" value="210"/>
+		<PlayerStat stat="CombinedDPS" value="210000"/>
+		<PlayerStat stat="TotalEHP" value="11000"/>
+	</Build>
+	<Skills activeSkillSet="1">
+		<SkillSet id="1">
+			<Skill enabled="true" mainActiveSkill="1">
+				<Gem nameSpec="Frostbolt" gemId="Metadata/Items/Gems/SkillGemFrostbolt" level="17" quality="0" enabled="true"/>
+				<Gem nameSpec="Controlled Destruction" gemId="Metadata/Items/Gems/SupportGemControlledDestruction" level="1" quality="0" enabled="true"/>
+			</Skill>
+		</SkillSet>
+	</Skills>
+	<Items activeItemSet="1">
+		<Item id="1">
+Rarity: RARE
+Bramble Loop
+Sapphire Ring
+Item Level: 70
+LevelReq: 50
+Implicits: 1
++25% to Cold Resistance
++45 to maximum Life
++40 to maximum Mana
++22% to Lightning Resistance
+</Item>
+		<Item id="2">
+Rarity: RARE
+Dusk Hood
+Wrapped Cap
+Item Level: 72
+LevelReq: 60
+Implicits: 0
++80 to maximum Energy Shield
++30% to Cold Resistance
+</Item>
+		<Item id="3">
+Rarity: MAGIC
+Hale Silk Slippers of the Wind
+Item Level: 60
+LevelReq: 45
+Implicits: 0
++20% increased Movement Speed
++40 to maximum Life
+</Item>
+		<ItemSet id="1">
+			<Slot name="Ring 1" itemId="1"/>
+			<Slot name="Helmet" itemId="2"/>
+			<Slot name="Boots" itemId="3"/>
+		</ItemSet>
+	</Items>
+</PathOfBuilding2>

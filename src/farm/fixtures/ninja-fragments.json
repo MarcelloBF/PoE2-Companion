@@ -1,0 +1,159 @@
+{
+  "core": {
+    "items": [],
+    "rates": {
+      "exalted": 325.7,
+      "chaos": 24.59
+    },
+    "primary": "divine",
+    "secondary": "chaos"
+  },
+  "lines": [
+    {
+      "id": "azmeri-reliquary-key",
+      "primaryValue": 164,
+      "volumePrimaryValue": 355.3,
+      "maxVolumeCurrency": "divine",
+      "maxVolumeRate": 0.006098,
+      "sparkline": {
+        "totalChange": 465.5,
+        "data": [41.38, 107.5, 217, 276.3, 349.6, 387.2, 465.5]
+      }
+    },
+    {
+      "id": "against-the-darkness",
+      "primaryValue": 32,
+      "volumePrimaryValue": 26.67,
+      "maxVolumeCurrency": "divine",
+      "maxVolumeRate": 0.03125,
+      "sparkline": {
+        "totalChange": 113.3,
+        "data": [-49.69, -47.78, -19.58, 1.78, 6.57, 61.85, 113.3]
+      }
+    },
+    {
+      "id": "tangmazus-reliquary-key",
+      "primaryValue": 27.27,
+      "volumePrimaryValue": 168.2,
+      "maxVolumeCurrency": "divine",
+      "maxVolumeRate": 0.03667,
+      "sparkline": {
+        "totalChange": 398.8,
+        "data": [null, 0, 28.96, 382, 518.2, 538.1, 398.8]
+      }
+    },
+    {
+      "id": "the-arbiters-reliquary-key",
+      "primaryValue": 12.77,
+      "volumePrimaryValue": 219.2,
+      "maxVolumeCurrency": "divine",
+      "maxVolumeRate": 0.07833,
+      "sparkline": {
+        "totalChange": 219.2,
+        "data": [52.95, 58.47, 69.53, 86.13, 114.5, 152.7, 219.2]
+      }
+    },
+    {
+      "id": "simulacrum",
+      "primaryValue": 9.74,
+      "volumePrimaryValue": 2870,
+      "maxVolumeCurrency": "divine",
+      "maxVolumeRate": 0.1027,
+      "sparkline": {
+        "totalChange": 1.59,
+        "data": [-5.94, -13.86, -13.42, -18.35, -11.38, -7.24, 1.59]
+      }
+    },
+    {
+      "id": "the-trialmasters-reliquary-key",
+      "primaryValue": 7.49,
+      "volumePrimaryValue": 51.17,
+      "maxVolumeCurrency": "divine",
+      "maxVolumeRate": 0.1336,
+      "sparkline": {
+        "totalChange": 97.05,
+        "data": [-3.79, 0.61, -4.97, 51.23, 292.3, 129.5, 97.05]
+      }
+    },
+    {
+      "id": "xeshts-reliquary-key",
+      "primaryValue": 6.15,
+      "volumePrimaryValue": 42,
+      "maxVolumeCurrency": "divine",
+      "maxVolumeRate": 0.1627,
+      "sparkline": {
+        "totalChange": 155.4,
+        "data": [0, 10.13, 0.91, 74.12, 152.2, 120.8, 155.4]
+      }
+    },
+    {
+      "id": "breachlord-sac",
+      "primaryValue": 5.16,
+      "volumePrimaryValue": 3192,
+      "maxVolumeCurrency": "divine",
+      "maxVolumeRate": 0.1938,
+      "sparkline": {
+        "totalChange": 25.35,
+        "data": [11.3, 4.62, 8.39, 16.31, 27.32, 29.04, 25.35]
+      }
+    }
+  ],
+  "items": [
+    {
+      "id": "azmeri-reliquary-key",
+      "name": "Azmeri Reliquary Key",
+      "image": "https://assets.poe.ninja/poe2/items/vaultkey/twilightorderreliquarykeyazmeri.webp",
+      "category": "Fragments",
+      "detailsId": "azmeri-reliquary-key"
+    },
+    {
+      "id": "breachlord-sac",
+      "name": "Breachlord Sac",
+      "image": "https://assets.poe.ninja/poe2/items/mapfragment/breachlordsac.webp",
+      "category": "Fragments",
+      "detailsId": "breachlord-sac"
+    },
+    {
+      "id": "simulacrum",
+      "name": "Simulacrum",
+      "image": "https://assets.poe.ninja/poe2/items/atlascurrency/deliriumfragment.webp",
+      "category": "Delirium",
+      "detailsId": "simulacrum"
+    },
+    {
+      "id": "tangmazus-reliquary-key",
+      "name": "Tangmazu's Reliquary Key",
+      "image": "https://assets.poe.ninja/poe2/items/vaultkey/twilightorderreliquarykeydelirium.webp",
+      "category": "Fragments",
+      "detailsId": "tangmazus-reliquary-key"
+    },
+    {
+      "id": "the-trialmasters-reliquary-key",
+      "name": "The Trialmaster's Reliquary Key",
+      "image": "https://assets.poe.ninja/poe2/items/vaultkey/twilightorderreliquarykeyultimatum.webp",
+      "category": "Fragments",
+      "detailsId": "the-trialmasters-reliquary-key"
+    },
+    {
+      "id": "against-the-darkness",
+      "name": "Zarokh's Reliquary Key: Against the Darkness",
+      "image": "https://assets.poe.ninja/poe2/items/vaultkey/twilightorderreliquarykeysanctum2.webp",
+      "category": "Fragments",
+      "detailsId": "zarokhs-reliquary-key:-against-the-darkness"
+    },
+    {
+      "id": "the-arbiters-reliquary-key",
+      "name": "The Arbiter's Reliquary Key",
+      "image": "https://assets.poe.ninja/poe2/items/vaultkey/twilightorderreliquarykeypinnacle.webp",
+      "category": "Fragments",
+      "detailsId": "the-arbiters-reliquary-key"
+    },
+    {
+      "id": "xeshts-reliquary-key",
+      "name": "Xesht's Reliquary Key",
+      "image": "https://assets.poe.ninja/poe2/items/vaultkey/twilightorderreliquarykeybreach.webp",
+      "category": "Fragments",
+      "detailsId": "xeshts-reliquary-key"
+    }
+  ]
+}

@@ -1,0 +1,37 @@
+{
+  "$comment": "Trecho do exemplo oficial da documentação da GGG (pathofexile.com/developer/docs/game#buildplanner).",
+  "name": "Titan Warrior",
+  "author": "Grinding Gear Games",
+  "ascendancy": "Warrior1",
+  "passives": [
+    "melee17",
+    { "id": "strength17", "additional_text": "<m>{<red>{Strength +5 is recommended}}" }
+  ],
+  "skills": [
+    {
+      "id": "Metadata/Items/Gems/SkillGemEarthquake",
+      "additional_text": "Intended to be taken <green>{BEFORE} BoneShatter",
+      "support_skills": ["Metadata/Items/Gems/SupportGemFastForward", "Metadata/Items/Gems/SupportGemAftershock"]
+    },
+    {
+      "id": "Metadata/Items/Gems/SkillGemBoneshatter",
+      "support_skills": [
+        { "id": "Metadata/Items/Gems/SupportGemImpactShockwave", "additional_text": "Intended to be taken <green>{BEFORE} Magnified Area I" }
+      ]
+    }
+  ],
+  "inventory_slots": [
+    {
+      "inventory_id": "Weapon1",
+      "additional_text": "<silver>{Any Two Handed Mace}\n\n<grey>{Stat Priority\n-------------------\n1. Prioritize highest physical dps}"
+    },
+    {
+      "inventory_id": "BodyArmour1",
+      "additional_text": "<red>{Armour (Str Base)}\n\n<grey>{Stat Priority\n-------------------\n1. Increased Health\n2. Increased Resistances\n3. Increased Armour}"
+    },
+    {
+      "inventory_id": "Ring1",
+      "additional_text": "<yellow>{<b>{Doom Coil\nSapphire Ring}}\n<rgb(136,136,255)>{+67 to maximum Life}\n<rgb(136,136,255)>{+35% to Fire Resistance}"
+    }
+  ]
+}

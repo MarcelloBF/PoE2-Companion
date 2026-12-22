@@ -1,0 +1,423 @@
+{
+  "dataVersion": {
+    "patch": "1.0.0c",
+    "checkedAt": "2026-12-20",
+    "source": "poe2wiki.net (textos do jogo na tabela items e páginas de cada currency); revisado pelo usuário em 2026-12-20"
+  },
+  "limits": {
+    "magic": {
+      "prefix": 1,
+      "suffix": 1
+    },
+    "rare": {
+      "prefix": 3,
+      "suffix": 3
+    }
+  },
+  "currencies": [
+    {
+      "name": "Orb of Transmutation",
+      "action": "transmute",
+      "rarities": ["normal"],
+      "description": "Transforma um item normal em mágico com 1 mod.",
+      "source": "https://www.poe2wiki.net/wiki/Orb_of_Transmutation"
+    },
+    {
+      "name": "Greater Orb of Transmutation",
+      "action": "transmute",
+      "rarities": ["normal"],
+      "description": "Transforma um item normal em mágico com 1 mod. Mods adicionados com nível mínimo 55.",
+      "source": "https://www.poe2wiki.net/wiki/Greater_Orb_of_Transmutation",
+      "minModLevel": 55
+    },
+    {
+      "name": "Perfect Orb of Transmutation",
+      "action": "transmute",
+      "rarities": ["normal"],
+      "description": "Transforma um item normal em mágico com 1 mod. Mods adicionados com nível mínimo 70.",
+      "source": "https://www.poe2wiki.net/wiki/Perfect_Orb_of_Transmutation",
+      "minModLevel": 70
+    },
+    {
+      "name": "Orb of Augmentation",
+      "action": "augment",
+      "rarities": ["magic"],
+      "description": "Adiciona 1 mod a um item mágico (máximo 1 prefixo + 1 sufixo).",
+      "source": "https://www.poe2wiki.net/wiki/Orb_of_Augmentation"
+    },
+    {
+      "name": "Greater Orb of Augmentation",
+      "action": "augment",
+      "rarities": ["magic"],
+      "description": "Adiciona 1 mod a um item mágico (máximo 1 prefixo + 1 sufixo). Mods adicionados com nível mínimo 55.",
+      "source": "https://www.poe2wiki.net/wiki/Greater_Orb_of_Augmentation",
+      "minModLevel": 55
+    },
+    {
+      "name": "Perfect Orb of Augmentation",
+      "action": "augment",
+      "rarities": ["magic"],
+      "description": "Adiciona 1 mod a um item mágico (máximo 1 prefixo + 1 sufixo). Mods adicionados com nível mínimo 70.",
+      "source": "https://www.poe2wiki.net/wiki/Perfect_Orb_of_Augmentation",
+      "minModLevel": 70
+    },
+    {
+      "name": "Regal Orb",
+      "action": "regal",
+      "rarities": ["magic"],
+      "description": "Transforma um item mágico em raro, mantém os mods e adiciona 1.",
+      "source": "https://www.poe2wiki.net/wiki/Regal_Orb"
+    },
+    {
+      "name": "Greater Regal Orb",
+      "action": "regal",
+      "rarities": ["magic"],
+      "description": "Transforma um item mágico em raro, mantém os mods e adiciona 1. Mods adicionados com nível mínimo 35.",
+      "source": "https://www.poe2wiki.net/wiki/Greater_Regal_Orb",
+      "minModLevel": 35
+    },
+    {
+      "name": "Perfect Regal Orb",
+      "action": "regal",
+      "rarities": ["magic"],
+      "description": "Transforma um item mágico em raro, mantém os mods e adiciona 1. Mods adicionados com nível mínimo 50.",
+      "source": "https://www.poe2wiki.net/wiki/Perfect_Regal_Orb",
+      "minModLevel": 50
+    },
+    {
+      "name": "Orb of Alchemy",
+      "action": "alchemy",
+      "rarities": ["normal", "magic"],
+      "description": "Transforma um item normal ou mágico em raro com 4 mods aleatórios (os mods antigos somem).",
+      "source": "https://www.poe2wiki.net/wiki/Orb_of_Alchemy"
+    },
+    {
+      "name": "Exalted Orb",
+      "action": "exalt",
+      "rarities": ["rare"],
+      "description": "Adiciona 1 mod a um item raro (máximo 3 prefixos + 3 sufixos).",
+      "source": "https://www.poe2wiki.net/wiki/Exalted_Orb"
+    },
+    {
+      "name": "Greater Exalted Orb",
+      "action": "exalt",
+      "rarities": ["rare"],
+      "description": "Adiciona 1 mod a um item raro (máximo 3 prefixos + 3 sufixos). Mods adicionados com nível mínimo 35.",
+      "source": "https://www.poe2wiki.net/wiki/Greater_Exalted_Orb",
+      "minModLevel": 35
+    },
+    {
+      "name": "Perfect Exalted Orb",
+      "action": "exalt",
+      "rarities": ["rare"],
+      "description": "Adiciona 1 mod a um item raro (máximo 3 prefixos + 3 sufixos). Mods adicionados com nível mínimo 50.",
+      "source": "https://www.poe2wiki.net/wiki/Perfect_Exalted_Orb",
+      "minModLevel": 50
+    },
+    {
+      "name": "Chaos Orb",
+      "action": "chaos",
+      "rarities": ["rare"],
+      "description": "Remove 1 mod aleatório e adiciona 1 mod aleatório num item raro.",
+      "source": "https://www.poe2wiki.net/wiki/Chaos_Orb"
+    },
+    {
+      "name": "Greater Chaos Orb",
+      "action": "chaos",
+      "rarities": ["rare"],
+      "description": "Remove 1 mod aleatório e adiciona 1 mod aleatório num item raro. Mods adicionados com nível mínimo 35.",
+      "source": "https://www.poe2wiki.net/wiki/Greater_Chaos_Orb",
+      "minModLevel": 35
+    },
+    {
+      "name": "Perfect Chaos Orb",
+      "action": "chaos",
+      "rarities": ["rare"],
+      "description": "Remove 1 mod aleatório e adiciona 1 mod aleatório num item raro. Mods adicionados com nível mínimo 50.",
+      "source": "https://www.poe2wiki.net/wiki/Perfect_Chaos_Orb",
+      "minModLevel": 50
+    },
+    {
+      "name": "Orb of Annulment",
+      "action": "annul",
+      "rarities": ["magic", "rare"],
+      "description": "Remove 1 mod aleatório de um item mágico ou raro.",
+      "source": "https://www.poe2wiki.net/wiki/Orb_of_Annulment"
+    },
+    {
+      "name": "Fracturing Orb",
+      "action": "fracture",
+      "rarities": ["rare"],
+      "description": "Trava (fratura) 1 mod aleatório de um item raro com pelo menos 4 mods.",
+      "source": "https://www.poe2wiki.net/wiki/Fracturing_Orb",
+      "listOnly": true
+    },
+    {
+      "name": "Divine Orb",
+      "action": "divine",
+      "rarities": ["magic", "rare"],
+      "description": "Rerrola só os valores dos mods; não muda quais mods o item tem.",
+      "source": "https://www.poe2wiki.net/wiki/Divine_Orb",
+      "listOnly": true
+    },
+    {
+      "name": "Vaal Orb",
+      "action": "vaal",
+      "rarities": ["normal", "magic", "rare"],
+      "description": "Resultado imprevisível e corrompe o item (não dá para mexer depois).",
+      "source": "https://www.poe2wiki.net/wiki/Vaal_Orb",
+      "listOnly": true
+    },
+    {
+      "name": "Gnawed Jawbone",
+      "action": "desecrate",
+      "rarities": ["rare"],
+      "description": "Adiciona 1 mod oculto (desecrated) a um item raro (arma ou aljava). No Well of Souls você escolhe 1 de 3 opções; pelo menos 1 é exclusiva.",
+      "source": "https://www.poe2wiki.net/wiki/Gnawed_Jawbone",
+      "itemClasses": [
+        "One Hand Axe",
+        "One Hand Mace",
+        "One Hand Sword",
+        "Dagger",
+        "Flail",
+        "Spear",
+        "Two Hand Axe",
+        "Two Hand Mace",
+        "Two Hand Sword",
+        "Warstaff",
+        "Talisman",
+        "Bow",
+        "Crossbow",
+        "Wand",
+        "Staff",
+        "Sceptre",
+        "TrapTool",
+        "Quiver"
+      ]
+    },
+    {
+      "name": "Preserved Jawbone",
+      "action": "desecrate",
+      "rarities": ["rare"],
+      "description": "Adiciona 1 mod oculto (desecrated) a um item raro (arma ou aljava). No Well of Souls você escolhe 1 de 3 opções; pelo menos 1 é exclusiva.",
+      "source": "https://www.poe2wiki.net/wiki/Preserved_Jawbone",
+      "itemClasses": [
+        "One Hand Axe",
+        "One Hand Mace",
+        "One Hand Sword",
+        "Dagger",
+        "Flail",
+        "Spear",
+        "Two Hand Axe",
+        "Two Hand Mace",
+        "Two Hand Sword",
+        "Warstaff",
+        "Talisman",
+        "Bow",
+        "Crossbow",
+        "Wand",
+        "Staff",
+        "Sceptre",
+        "TrapTool",
+        "Quiver"
+      ]
+    },
+    {
+      "name": "Ancient Jawbone",
+      "action": "desecrate",
+      "rarities": ["rare"],
+      "description": "Adiciona 1 mod oculto (desecrated) a um item raro (arma ou aljava). No Well of Souls você escolhe 1 de 3 opções; pelo menos 1 é exclusiva.",
+      "source": "https://www.poe2wiki.net/wiki/Ancient_Jawbone",
+      "itemClasses": [
+        "One Hand Axe",
+        "One Hand Mace",
+        "One Hand Sword",
+        "Dagger",
+        "Flail",
+        "Spear",
+        "Two Hand Axe",
+        "Two Hand Mace",
+        "Two Hand Sword",
+        "Warstaff",
+        "Talisman",
+        "Bow",
+        "Crossbow",
+        "Wand",
+        "Staff",
+        "Sceptre",
+        "TrapTool",
+        "Quiver"
+      ]
+    },
+    {
+      "name": "Gnawed Rib",
+      "action": "desecrate",
+      "rarities": ["rare"],
+      "description": "Adiciona 1 mod oculto (desecrated) a um item raro (armadura). No Well of Souls você escolhe 1 de 3 opções; pelo menos 1 é exclusiva.",
+      "source": "https://www.poe2wiki.net/wiki/Gnawed_Rib",
+      "itemClasses": ["Body Armour", "Helmet", "Gloves", "Boots", "Shield", "Buckler", "Focus"]
+    },
+    {
+      "name": "Preserved Rib",
+      "action": "desecrate",
+      "rarities": ["rare"],
+      "description": "Adiciona 1 mod oculto (desecrated) a um item raro (armadura). No Well of Souls você escolhe 1 de 3 opções; pelo menos 1 é exclusiva.",
+      "source": "https://www.poe2wiki.net/wiki/Preserved_Rib",
+      "itemClasses": ["Body Armour", "Helmet", "Gloves", "Boots", "Shield", "Buckler", "Focus"]
+    },
+    {
+      "name": "Ancient Rib",
+      "action": "desecrate",
+      "rarities": ["rare"],
+      "description": "Adiciona 1 mod oculto (desecrated) a um item raro (armadura). No Well of Souls você escolhe 1 de 3 opções; pelo menos 1 é exclusiva.",
+      "source": "https://www.poe2wiki.net/wiki/Ancient_Rib",
+      "itemClasses": ["Body Armour", "Helmet", "Gloves", "Boots", "Shield", "Buckler", "Focus"]
+    },
+    {
+      "name": "Gnawed Collarbone",
+      "action": "desecrate",
+      "rarities": ["rare"],
+      "description": "Adiciona 1 mod oculto (desecrated) a um item raro (anel, amuleto ou cinto). No Well of Souls você escolhe 1 de 3 opções; pelo menos 1 é exclusiva.",
+      "source": "https://www.poe2wiki.net/wiki/Gnawed_Collarbone",
+      "itemClasses": ["Ring", "Amulet", "Belt"]
+    },
+    {
+      "name": "Preserved Collarbone",
+      "action": "desecrate",
+      "rarities": ["rare"],
+      "description": "Adiciona 1 mod oculto (desecrated) a um item raro (anel, amuleto ou cinto). No Well of Souls você escolhe 1 de 3 opções; pelo menos 1 é exclusiva.",
+      "source": "https://www.poe2wiki.net/wiki/Preserved_Collarbone",
+      "itemClasses": ["Ring", "Amulet", "Belt"]
+    },
+    {
+      "name": "Ancient Collarbone",
+      "action": "desecrate",
+      "rarities": ["rare"],
+      "description": "Adiciona 1 mod oculto (desecrated) a um item raro (anel, amuleto ou cinto). No Well of Souls você escolhe 1 de 3 opções; pelo menos 1 é exclusiva.",
+      "source": "https://www.poe2wiki.net/wiki/Ancient_Collarbone",
+      "itemClasses": ["Ring", "Amulet", "Belt"]
+    }
+  ],
+  "omens": [
+    {
+      "name": "Omen of Sinistral Exaltation",
+      "appliesTo": "exalt",
+      "effect": "onlyPrefix",
+      "description": "O próximo Exalted adiciona só prefixo."
+    },
+    {
+      "name": "Omen of Dextral Exaltation",
+      "appliesTo": "exalt",
+      "effect": "onlySuffix",
+      "description": "O próximo Exalted adiciona só sufixo."
+    },
+    {
+      "name": "Omen of Greater Exaltation",
+      "appliesTo": "exalt",
+      "effect": "twoMods",
+      "description": "O próximo Exalted adiciona 2 mods."
+    },
+    {
+      "name": "Omen of Catalysing Exaltation",
+      "appliesTo": "exalt",
+      "effect": "catalyst",
+      "description": "O próximo Exalted gasta a qualidade de catalisador para favorecer aquele tipo de mod.",
+      "listOnly": true
+    },
+    {
+      "name": "Omen of Sinistral Annulment",
+      "appliesTo": "annul",
+      "effect": "onlyPrefix",
+      "description": "O próximo Annulment remove só prefixo."
+    },
+    {
+      "name": "Omen of Dextral Annulment",
+      "appliesTo": "annul",
+      "effect": "onlySuffix",
+      "description": "O próximo Annulment remove só sufixo."
+    },
+    {
+      "name": "Omen of Light",
+      "appliesTo": "annul",
+      "effect": "removeOnlyDesecrated",
+      "description": "O próximo Annulment remove só o mod desecrated."
+    },
+    {
+      "name": "Omen of Sinistral Erasure",
+      "appliesTo": "chaos",
+      "effect": "onlyPrefix",
+      "description": "O próximo Chaos remove só prefixo."
+    },
+    {
+      "name": "Omen of Dextral Erasure",
+      "appliesTo": "chaos",
+      "effect": "onlySuffix",
+      "description": "O próximo Chaos remove só sufixo."
+    },
+    {
+      "name": "Omen of Whittling",
+      "appliesTo": "chaos",
+      "effect": "removeLowestLevel",
+      "description": "O próximo Chaos remove o mod de menor nível."
+    },
+    {
+      "name": "Omen of Sinistral Crystallisation",
+      "appliesTo": "essence",
+      "effect": "onlyPrefix",
+      "description": "A próxima essência Perfect/Corrupted remove só prefixo."
+    },
+    {
+      "name": "Omen of Dextral Crystallisation",
+      "appliesTo": "essence",
+      "effect": "onlySuffix",
+      "description": "A próxima essência Perfect/Corrupted remove só sufixo."
+    },
+    {
+      "name": "Omen of Sinistral Necromancy",
+      "appliesTo": "desecrate",
+      "effect": "onlyPrefix",
+      "description": "A próxima desecration adiciona só prefixo."
+    },
+    {
+      "name": "Omen of Dextral Necromancy",
+      "appliesTo": "desecrate",
+      "effect": "onlySuffix",
+      "description": "A próxima desecration adiciona só sufixo."
+    },
+    {
+      "name": "Omen of Abyssal Echoes",
+      "appliesTo": "reveal",
+      "effect": "other",
+      "description": "Ao revelar o mod desecrated, permite rerrolar as 3 opções uma vez.",
+      "listOnly": true
+    },
+    {
+      "name": "Omen of the Liege",
+      "appliesTo": "desecrate",
+      "effect": "other",
+      "description": "A próxima desecration de arma ou joia garante um mod de Amanamu.",
+      "listOnly": true
+    },
+    {
+      "name": "Omen of the Sovereign",
+      "appliesTo": "desecrate",
+      "effect": "other",
+      "description": "A próxima desecration de arma ou joia garante um mod de Ulaman.",
+      "listOnly": true
+    },
+    {
+      "name": "Omen of the Blackblooded",
+      "appliesTo": "desecrate",
+      "effect": "other",
+      "description": "A próxima desecration de arma ou joia garante um mod de Kurgal.",
+      "listOnly": true
+    },
+    {
+      "name": "Omen of Putrefaction",
+      "appliesTo": "desecrate",
+      "effect": "other",
+      "description": "A próxima desecration troca todos os mods por até 6 ocultos e corrompe o item (arriscado).",
+      "listOnly": true
+    }
+  ]
+}

@@ -1,0 +1,12 @@
+Item Class: Rings
+Rarity: Magic
+Hale Ruby Ring of the Volcano
+--------
+Requires: Level 30
+--------
+Item Level: 45
+--------
++22% to Fire Resistance (implicit)
+--------
++42 to maximum Life
++32% to Fire Resistance

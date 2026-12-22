@@ -1,0 +1,19 @@
+Item Class: Body Armours
+Rarity: Unique
+Temporalis
+Silk Robe
+--------
+Energy Shield: 254 (augmented)
+--------
+Requires: Level 64, 37 Int
+--------
+Item Level: 81
+--------
++132 to maximum Energy Shield
++15% to all Elemental Resistances
+22% of Damage taken Recouped as Life
+18% of Damage taken Recouped as Mana
+Skills have -1.5 seconds to Cooldown
+--------
+The final element the tale-women
+mastered was Time itself.

@@ -1,0 +1,18 @@
+Item Class: Waystones
+Rarity: Rare
+Hollow Trail
+Waystone (Tier 15)
+--------
+Waystone Tier: 15
+Revives Available: 0
+Monster Pack Size: +12% (augmented)
+Item Rarity: +34% (augmented)
+Waystone Drop Chance: +120% (augmented)
+--------
+Item Level: 79
+--------
+Area has patches of Ignited Ground
+Monsters deal 30% of Damage as Extra Cold
+25% increased Magic Monsters
+--------
+Corrupted

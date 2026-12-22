@@ -1,0 +1,11 @@
+Item Class: Amulets
+Rarity: Rare
+Gold Amulet
+--------
+Requires: Level 40
+--------
+Item Level: 82
+--------
++12% to Rarity of Items found (implicit)
+--------
+Unidentified

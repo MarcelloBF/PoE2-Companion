@@ -1,0 +1,20 @@
+Item Class: Rings
+Rarity: Rare
+Glyph Whorl
+Emerald Ring
+--------
+Requires: Level 52
+--------
+Item Level: 71
+--------
+{ Implicit Modifier — Attack }
++148(120-160) to Accuracy Rating (implicit)
+--------
+{ Prefix Modifier "Robust" (Tier: 3) — Life }
++89(80-99) to maximum Life
+{ Suffix Modifier "of the Savant" (Tier: 2) — Attribute }
++29(28-30) to Intelligence
+{ Suffix Modifier "of the Kaleidoscope" (Tier: 3) — Elemental, Fire, Cold, Lightning, Resistance }
++9(9-11)% to all Elemental Resistances
+{ Suffix Modifier "of the Volcano" (Tier: 3) — Elemental, Fire, Resistance }
++33(31-35)% to Fire Resistance

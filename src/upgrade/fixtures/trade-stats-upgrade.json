@@ -1,0 +1,377 @@
+{
+  "result": [
+    {
+      "id": "pseudo",
+      "label": "Pseudo",
+      "entries": [
+        {
+          "id": "pseudo.pseudo_total_cold_resistance",
+          "text": "+#% total to Cold Resistance",
+          "type": "pseudo"
+        },
+        {
+          "id": "pseudo.pseudo_total_fire_resistance",
+          "text": "+#% total to Fire Resistance",
+          "type": "pseudo"
+        },
+        {
+          "id": "pseudo.pseudo_total_lightning_resistance",
+          "text": "+#% total to Lightning Resistance",
+          "type": "pseudo"
+        },
+        {
+          "id": "pseudo.pseudo_total_elemental_resistance",
+          "text": "+#% total Elemental Resistance",
+          "type": "pseudo"
+        },
+        {
+          "id": "pseudo.pseudo_total_chaos_resistance",
+          "text": "+#% total to Chaos Resistance",
+          "type": "pseudo"
+        },
+        {
+          "id": "pseudo.pseudo_total_strength",
+          "text": "+# total to Strength",
+          "type": "pseudo"
+        },
+        {
+          "id": "pseudo.pseudo_total_dexterity",
+          "text": "+# total to Dexterity",
+          "type": "pseudo"
+        },
+        {
+          "id": "pseudo.pseudo_total_intelligence",
+          "text": "+# total to Intelligence",
+          "type": "pseudo"
+        },
+        {
+          "id": "pseudo.pseudo_total_life",
+          "text": "+# total maximum Life",
+          "type": "pseudo"
+        },
+        {
+          "id": "pseudo.pseudo_total_mana",
+          "text": "+# total maximum Mana",
+          "type": "pseudo"
+        },
+        {
+          "id": "pseudo.pseudo_total_energy_shield",
+          "text": "+# total maximum Energy Shield",
+          "type": "pseudo"
+        },
+        {
+          "id": "pseudo.pseudo_increased_movement_speed",
+          "text": "#% increased Movement Speed",
+          "type": "pseudo"
+        }
+      ]
+    },
+    {
+      "id": "explicit",
+      "label": "Explicit",
+      "entries": [
+        {
+          "id": "explicit.stat_1050105434",
+          "text": "# to maximum Mana",
+          "type": "explicit"
+        },
+        {
+          "id": "explicit.stat_3299347043",
+          "text": "# to maximum Life",
+          "type": "explicit"
+        },
+        {
+          "id": "explicit.stat_4220027924",
+          "text": "#% to Cold Resistance",
+          "type": "explicit"
+        },
+        {
+          "id": "explicit.stat_3372524247",
+          "text": "#% to Fire Resistance",
+          "type": "explicit"
+        },
+        {
+          "id": "explicit.stat_1671376347",
+          "text": "#% to Lightning Resistance",
+          "type": "explicit"
+        },
+        {
+          "id": "explicit.stat_328541901",
+          "text": "# to Intelligence",
+          "type": "explicit"
+        },
+        {
+          "id": "explicit.stat_3261801346",
+          "text": "# to Dexterity",
+          "type": "explicit"
+        },
+        {
+          "id": "explicit.stat_4080418644",
+          "text": "# to Strength",
+          "type": "explicit"
+        },
+        {
+          "id": "explicit.stat_803737631",
+          "text": "# to Accuracy Rating",
+          "type": "explicit"
+        },
+        {
+          "id": "explicit.stat_2974417149",
+          "text": "#% increased Spell Damage",
+          "type": "explicit"
+        },
+        {
+          "id": "explicit.stat_4015621042",
+          "text": "#% increased Energy Shield",
+          "type": "explicit"
+        },
+        {
+          "id": "explicit.stat_2891184298",
+          "text": "#% increased Cast Speed",
+          "type": "explicit"
+        },
+        {
+          "id": "explicit.stat_2923486259",
+          "text": "#% to Chaos Resistance",
+          "type": "explicit"
+        },
+        {
+          "id": "explicit.stat_2901986750",
+          "text": "#% to all Elemental Resistances",
+          "type": "explicit"
+        },
+        {
+          "id": "explicit.stat_2250533757",
+          "text": "#% increased Movement Speed",
+          "type": "explicit"
+        },
+        {
+          "id": "explicit.stat_2482852589",
+          "text": "#% increased maximum Energy Shield",
+          "type": "explicit"
+        },
+        {
+          "id": "explicit.stat_2231156303",
+          "text": "#% increased Lightning Damage",
+          "type": "explicit"
+        },
+        {
+          "id": "explicit.stat_2144192055",
+          "text": "# to Evasion Rating",
+          "type": "explicit"
+        },
+        {
+          "id": "explicit.stat_3489782002",
+          "text": "# to maximum Energy Shield",
+          "type": "explicit"
+        },
+        {
+          "id": "explicit.stat_3291658075",
+          "text": "#% increased Cold Damage",
+          "type": "explicit"
+        },
+        {
+          "id": "explicit.stat_1379411836",
+          "text": "# to all Attributes",
+          "type": "explicit"
+        },
+        {
+          "id": "explicit.stat_3962278098",
+          "text": "#% increased Fire Damage",
+          "type": "explicit"
+        },
+        {
+          "id": "explicit.stat_737908626",
+          "text": "#% increased Critical Hit Chance for Spells",
+          "type": "explicit"
+        },
+        {
+          "id": "explicit.stat_9187492",
+          "text": "# to Level of all Melee Skills",
+          "type": "explicit"
+        },
+        {
+          "id": "explicit.stat_1202301673",
+          "text": "# to Level of all Projectile Skills",
+          "type": "explicit"
+        },
+        {
+          "id": "explicit.stat_2162097452",
+          "text": "# to Level of all Minion Skills",
+          "type": "explicit"
+        },
+        {
+          "id": "explicit.stat_809229260",
+          "text": "# to Armour",
+          "type": "explicit"
+        },
+        {
+          "id": "explicit.stat_124131830",
+          "text": "# to Level of all Spell Skills",
+          "type": "explicit"
+        },
+        {
+          "id": "explicit.stat_3035140377",
+          "text": "# to Level of all Attack Skills",
+          "type": "explicit"
+        },
+        {
+          "id": "explicit.stat_3465022881",
+          "text": "#% to Lightning and Chaos Resistances",
+          "type": "explicit"
+        },
+        {
+          "id": "explicit.stat_3393628375",
+          "text": "#% to Cold and Chaos Resistances",
+          "type": "explicit"
+        },
+        {
+          "id": "explicit.stat_378817135",
+          "text": "#% to Fire and Chaos Resistances",
+          "type": "explicit"
+        },
+        {
+          "id": "explicit.stat_4283407333",
+          "text": "# to Level of all Skills",
+          "type": "explicit"
+        },
+        {
+          "id": "explicit.stat_174664100",
+          "text": "Minions have #% increased Movement Speed",
+          "type": "explicit"
+        },
+        {
+          "id": "explicit.stat_844449513",
+          "text": "Notable Passive Skills in Radius also grant #% increased Movement Speed",
+          "type": "explicit"
+        },
+        {
+          "id": "explicit.stat_2915988346",
+          "text": "#% to Fire and Cold Resistances",
+          "type": "explicit"
+        },
+        {
+          "id": "explicit.stat_4277795662",
+          "text": "#% to Cold and Lightning Resistances",
+          "type": "explicit"
+        },
+        {
+          "id": "explicit.stat_3441501978",
+          "text": "#% to Fire and Lightning Resistances",
+          "type": "explicit"
+        },
+        {
+          "id": "explicit.stat_2897413282",
+          "text": "# to all Attributes",
+          "type": "explicit"
+        }
+      ]
+    },
+    {
+      "id": "implicit",
+      "label": "Implicit",
+      "entries": [
+        {
+          "id": "implicit.stat_2923486259",
+          "text": "#% to Chaos Resistance",
+          "type": "implicit"
+        },
+        {
+          "id": "implicit.stat_4220027924",
+          "text": "#% to Cold Resistance",
+          "type": "implicit"
+        },
+        {
+          "id": "implicit.stat_2901986750",
+          "text": "#% to all Elemental Resistances",
+          "type": "implicit"
+        },
+        {
+          "id": "implicit.stat_1671376347",
+          "text": "#% to Lightning Resistance",
+          "type": "implicit"
+        },
+        {
+          "id": "implicit.stat_3372524247",
+          "text": "#% to Fire Resistance",
+          "type": "implicit"
+        },
+        {
+          "id": "implicit.stat_1379411836",
+          "text": "# to all Attributes",
+          "type": "implicit"
+        },
+        {
+          "id": "implicit.stat_3299347043",
+          "text": "# to maximum Life",
+          "type": "implicit"
+        },
+        {
+          "id": "implicit.stat_3261801346",
+          "text": "# to Dexterity",
+          "type": "implicit"
+        },
+        {
+          "id": "implicit.stat_328541901",
+          "text": "# to Intelligence",
+          "type": "implicit"
+        },
+        {
+          "id": "implicit.stat_3489782002",
+          "text": "# to maximum Energy Shield",
+          "type": "implicit"
+        },
+        {
+          "id": "implicit.stat_4080418644",
+          "text": "# to Strength",
+          "type": "implicit"
+        },
+        {
+          "id": "implicit.stat_2891184298",
+          "text": "#% increased Cast Speed",
+          "type": "implicit"
+        },
+        {
+          "id": "implicit.stat_1050105434",
+          "text": "# to maximum Mana",
+          "type": "implicit"
+        },
+        {
+          "id": "implicit.stat_803737631",
+          "text": "# to Accuracy Rating",
+          "type": "implicit"
+        },
+        {
+          "id": "implicit.stat_809229260",
+          "text": "# to Armour",
+          "type": "implicit"
+        },
+        {
+          "id": "implicit.stat_2250533757",
+          "text": "#% increased Movement Speed",
+          "type": "implicit"
+        },
+        {
+          "id": "implicit.stat_3441501978",
+          "text": "#% to Fire and Lightning Resistances",
+          "type": "implicit"
+        },
+        {
+          "id": "implicit.stat_2915988346",
+          "text": "#% to Fire and Cold Resistances",
+          "type": "implicit"
+        },
+        {
+          "id": "implicit.stat_4277795662",
+          "text": "#% to Cold and Lightning Resistances",
+          "type": "implicit"
+        },
+        {
+          "id": "implicit.stat_2231156303",
+          "text": "#% increased Lightning Damage",
+          "type": "implicit"
+        }
+      ]
+    }
+  ]
+}

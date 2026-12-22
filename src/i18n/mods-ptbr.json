@@ -1,0 +1,420 @@
+{
+  "$comment": "Dicionário de mods: chave = template em inglês (números trocados por #, sem o sinal +), como o parser gera. 'text' é a tradução (o # recebe o valor; '+#' mostra o sinal). 'explain' é a explicação curta. Edite à vontade: o app recarrega ao reiniciar.",
+  "version": 1,
+  "mods": {
+    "# to maximum Life": {
+      "text": "+# de Vida máxima",
+      "explain": "Aumenta sua vida total. Mais vida = aguenta mais dano antes de morrer."
+    },
+    "#% increased maximum Life": {
+      "text": "#% de aumento de Vida máxima",
+      "explain": "Multiplica a vida que você já tem (de itens, árvore e Força)."
+    },
+    "# to maximum Mana": {
+      "text": "+# de Mana máxima",
+      "explain": "Mais mana para usar habilidades antes de ficar sem."
+    },
+    "#% increased maximum Mana": {
+      "text": "#% de aumento de Mana máxima",
+      "explain": "Multiplica a mana total."
+    },
+    "# to maximum Energy Shield": {
+      "text": "+# de Escudo de Energia máximo",
+      "explain": "Escudo que absorve dano antes da vida e se recarrega sozinho se você não levar dano por um tempo."
+    },
+    "#% increased maximum Energy Shield": {
+      "text": "#% de aumento de Escudo de Energia máximo",
+      "explain": "Multiplica todo o seu Escudo de Energia."
+    },
+    "#% increased Energy Shield": {
+      "text": "#% de aumento de Escudo de Energia",
+      "explain": "Na armadura/escudo, aumenta o Escudo de Energia base deste item."
+    },
+    "# to Armour": {
+      "text": "+# de Armadura",
+      "explain": "Armadura reduz o dano físico de golpes, principalmente de golpes fracos."
+    },
+    "#% increased Armour": {
+      "text": "#% de aumento de Armadura",
+      "explain": "Aumenta a Armadura (neste item, se for peça de armadura)."
+    },
+    "# to Evasion Rating": {
+      "text": "+# de Evasão",
+      "explain": "Chance de desviar de ataques (não funciona contra feitiços)."
+    },
+    "#% increased Evasion Rating": {
+      "text": "#% de aumento de Evasão",
+      "explain": "Aumenta a Evasão (neste item, se for peça de armadura)."
+    },
+    "#% increased Armour and Evasion": {
+      "text": "#% de aumento de Armadura e Evasão",
+      "explain": "Aumenta as duas defesas deste item ao mesmo tempo."
+    },
+    "#% increased Armour and Energy Shield": {
+      "text": "#% de aumento de Armadura e Escudo de Energia",
+      "explain": "Aumenta as duas defesas deste item ao mesmo tempo."
+    },
+    "#% increased Evasion and Energy Shield": {
+      "text": "#% de aumento de Evasão e Escudo de Energia",
+      "explain": "Aumenta as duas defesas deste item ao mesmo tempo."
+    },
+    "#% to Fire Resistance": {
+      "text": "+#% de Resistência a Fogo",
+      "explain": "Reduz o dano de fogo recebido. O limite normal é 75%."
+    },
+    "#% to Cold Resistance": {
+      "text": "+#% de Resistência a Frio",
+      "explain": "Reduz o dano de frio recebido. O limite normal é 75%."
+    },
+    "#% to Lightning Resistance": {
+      "text": "+#% de Resistência a Raio",
+      "explain": "Reduz o dano de raio recebido. O limite normal é 75%."
+    },
+    "#% to Chaos Resistance": {
+      "text": "+#% de Resistência a Caos",
+      "explain": "Reduz o dano de caos (veneno e afins). Também tem limite de 75%."
+    },
+    "#% to all Elemental Resistances": {
+      "text": "+#% a todas as Resistências Elementais",
+      "explain": "Soma o valor em Fogo, Frio e Raio ao mesmo tempo."
+    },
+    "#% to Fire and Cold Resistances": {
+      "text": "+#% de Resistência a Fogo e Frio",
+      "explain": "Soma o valor nas duas resistências."
+    },
+    "#% to Fire and Lightning Resistances": {
+      "text": "+#% de Resistência a Fogo e Raio",
+      "explain": "Soma o valor nas duas resistências."
+    },
+    "#% to Cold and Lightning Resistances": {
+      "text": "+#% de Resistência a Frio e Raio",
+      "explain": "Soma o valor nas duas resistências."
+    },
+    "#% to Maximum Fire Resistance": {
+      "text": "+#% de Resistência Máxima a Fogo",
+      "explain": "Aumenta o limite de 75%. Muito valioso contra chefes de fogo."
+    },
+    "#% to Maximum Cold Resistance": {
+      "text": "+#% de Resistência Máxima a Frio",
+      "explain": "Aumenta o limite de 75% da resistência a frio."
+    },
+    "#% to Maximum Lightning Resistance": {
+      "text": "+#% de Resistência Máxima a Raio",
+      "explain": "Aumenta o limite de 75% da resistência a raio."
+    },
+    "# to Strength": {
+      "text": "+# de Força",
+      "explain": "Atributo: requisito de itens/gemas de Força e dá um pouco de vida."
+    },
+    "# to Dexterity": {
+      "text": "+# de Destreza",
+      "explain": "Atributo: requisito de itens/gemas de Destreza e dá precisão."
+    },
+    "# to Intelligence": {
+      "text": "+# de Inteligência",
+      "explain": "Atributo: requisito de itens/gemas de Inteligência e dá mana."
+    },
+    "# to all Attributes": {
+      "text": "+# a todos os Atributos",
+      "explain": "Soma em Força, Destreza e Inteligência."
+    },
+    "# to Strength and Dexterity": {
+      "text": "+# de Força e Destreza",
+      "explain": "Soma nos dois atributos."
+    },
+    "# to Strength and Intelligence": {
+      "text": "+# de Força e Inteligência",
+      "explain": "Soma nos dois atributos."
+    },
+    "# to Dexterity and Intelligence": {
+      "text": "+# de Destreza e Inteligência",
+      "explain": "Soma nos dois atributos."
+    },
+    "# to Spirit": {
+      "text": "+# de Espírito",
+      "explain": "Espírito é o recurso usado para manter auras, buffs persistentes e lacaios ativos."
+    },
+    "# to Accuracy Rating": {
+      "text": "+# de Precisão",
+      "explain": "Aumenta a chance de seus ataques acertarem. Não afeta feitiços."
+    },
+    "#% increased Movement Speed": {
+      "text": "#% de aumento de Velocidade de Movimento",
+      "explain": "Anda mais rápido. Essencial nas botas para fazer mapas."
+    },
+    "#% increased Attack Speed": {
+      "text": "#% de aumento de Velocidade de Ataque",
+      "explain": "Ataca mais vezes por segundo = mais dano com ataques."
+    },
+    "#% increased Cast Speed": {
+      "text": "#% de aumento de Velocidade de Conjuração",
+      "explain": "Lança feitiços mais rápido = mais dano com feitiços."
+    },
+    "#% increased Critical Hit Chance": {
+      "text": "#% de aumento de Chance de Acerto Crítico",
+      "explain": "Mais chance de causar acertos críticos (dano extra)."
+    },
+    "#% increased Critical Damage Bonus": {
+      "text": "#% de aumento do Bônus de Dano Crítico",
+      "explain": "Os acertos críticos causam ainda mais dano. Só vale se sua build critar bastante."
+    },
+    "#% increased Critical Hit Chance for Spells": {
+      "text": "#% de aumento de Chance de Crítico com Feitiços",
+      "explain": "Mais chance de crítico, só para feitiços."
+    },
+    "#% increased Physical Damage": {
+      "text": "#% de aumento de Dano Físico",
+      "explain": "Na arma, aumenta o dano físico dela. É o principal mod de dano em armas físicas."
+    },
+    "Adds # to # Physical Damage": {
+      "text": "Adiciona # a # de Dano Físico",
+      "explain": "Na arma, soma dano físico em cada golpe."
+    },
+    "Adds # to # Fire Damage": {
+      "text": "Adiciona # a # de Dano de Fogo",
+      "explain": "Na arma, soma dano de fogo em cada golpe."
+    },
+    "Adds # to # Cold Damage": {
+      "text": "Adiciona # a # de Dano de Frio",
+      "explain": "Na arma, soma dano de frio em cada golpe."
+    },
+    "Adds # to # Lightning Damage": {
+      "text": "Adiciona # a # de Dano de Raio",
+      "explain": "Na arma, soma dano de raio em cada golpe."
+    },
+    "Adds # to # Physical Damage to Attacks": {
+      "text": "Adiciona # a # de Dano Físico a Ataques",
+      "explain": "Soma dano físico em todos os seus ataques."
+    },
+    "Adds # to # Fire Damage to Attacks": {
+      "text": "Adiciona # a # de Dano de Fogo a Ataques",
+      "explain": "Soma dano de fogo em todos os seus ataques."
+    },
+    "Adds # to # Cold Damage to Attacks": {
+      "text": "Adiciona # a # de Dano de Frio a Ataques",
+      "explain": "Soma dano de frio em todos os seus ataques."
+    },
+    "Adds # to # Lightning Damage to Attacks": {
+      "text": "Adiciona # a # de Dano de Raio a Ataques",
+      "explain": "Soma dano de raio em todos os seus ataques."
+    },
+    "#% increased Spell Damage": {
+      "text": "#% de aumento de Dano de Feitiço",
+      "explain": "Aumenta o dano de todos os feitiços."
+    },
+    "#% increased Fire Damage": {
+      "text": "#% de aumento de Dano de Fogo",
+      "explain": "Aumenta o dano de fogo (ataques e feitiços)."
+    },
+    "#% increased Cold Damage": {
+      "text": "#% de aumento de Dano de Frio",
+      "explain": "Aumenta o dano de frio (ataques e feitiços)."
+    },
+    "#% increased Lightning Damage": {
+      "text": "#% de aumento de Dano de Raio",
+      "explain": "Aumenta o dano de raio (ataques e feitiços)."
+    },
+    "#% increased Chaos Damage": {
+      "text": "#% de aumento de Dano de Caos",
+      "explain": "Aumenta o dano de caos."
+    },
+    "#% increased Elemental Damage with Attacks": {
+      "text": "#% de aumento de Dano Elemental com Ataques",
+      "explain": "Aumenta fogo, frio e raio, mas só em ataques."
+    },
+    "# to Level of all Spell Skills": {
+      "text": "+# ao Nível de todas as Habilidades de Feitiço",
+      "explain": "Sobe o nível das gemas de feitiço: um dos mods de dano mais fortes para casters."
+    },
+    "# to Level of all Projectile Skills": {
+      "text": "+# ao Nível de todas as Habilidades de Projétil",
+      "explain": "Sobe o nível das gemas de projétil (arcos, lanças etc.)."
+    },
+    "# to Level of all Melee Skills": {
+      "text": "+# ao Nível de todas as Habilidades Corpo a Corpo",
+      "explain": "Sobe o nível das gemas corpo a corpo."
+    },
+    "# to Level of all Minion Skills": {
+      "text": "+# ao Nível de todas as Habilidades de Lacaio",
+      "explain": "Sobe o nível das gemas de lacaio: lacaios mais fortes."
+    },
+    "# to Level of all Fire Spell Skills": {
+      "text": "+# ao Nível de todas as Habilidades de Feitiço de Fogo",
+      "explain": "Sobe o nível só das gemas de feitiço de fogo."
+    },
+    "# to Level of all Cold Spell Skills": {
+      "text": "+# ao Nível de todas as Habilidades de Feitiço de Frio",
+      "explain": "Sobe o nível só das gemas de feitiço de frio."
+    },
+    "# to Level of all Lightning Spell Skills": {
+      "text": "+# ao Nível de todas as Habilidades de Feitiço de Raio",
+      "explain": "Sobe o nível só das gemas de feitiço de raio."
+    },
+    "# to Level of all Chaos Spell Skills": {
+      "text": "+# ao Nível de todas as Habilidades de Feitiço de Caos",
+      "explain": "Sobe o nível só das gemas de feitiço de caos."
+    },
+    "# to Level of all Physical Spell Skills": {
+      "text": "+# ao Nível de todas as Habilidades de Feitiço Físico",
+      "explain": "Sobe o nível só das gemas de feitiço físico."
+    },
+    "#% increased Rarity of Items found": {
+      "text": "#% de aumento de Raridade de Itens encontrados",
+      "explain": "Aumenta a chance de itens melhores caírem (mágicos, raros, únicos)."
+    },
+    "# Life Regeneration per second": {
+      "text": "# de Regeneração de Vida por segundo",
+      "explain": "Recupera vida sozinho, continuamente."
+    },
+    "#% increased Mana Regeneration Rate": {
+      "text": "#% de aumento da Taxa de Regeneração de Mana",
+      "explain": "Recupera mana mais rápido."
+    },
+    "Gain # Life per Enemy Killed": {
+      "text": "Ganha # de Vida por Inimigo Morto",
+      "explain": "Recupera vida a cada inimigo que você mata."
+    },
+    "Gain # Mana per Enemy Killed": {
+      "text": "Ganha # de Mana por Inimigo Morto",
+      "explain": "Recupera mana a cada inimigo que você mata."
+    },
+    "Leeches #% of Physical Damage as Life": {
+      "text": "Drena #% do Dano Físico como Vida",
+      "explain": "Parte do dano físico que você causa volta como vida, ao longo de alguns segundos."
+    },
+    "Leeches #% of Physical Damage as Mana": {
+      "text": "Drena #% do Dano Físico como Mana",
+      "explain": "Parte do dano físico que você causa volta como mana."
+    },
+    "#% increased Stun Threshold": {
+      "text": "#% de aumento do Limiar de Atordoamento",
+      "explain": "Fica mais difícil você ser atordoado (stun)."
+    },
+    "#% increased Block chance": {
+      "text": "#% de aumento da chance de Bloqueio",
+      "explain": "Aumenta a chance do escudo bloquear golpes."
+    },
+    "#% increased Charm Effect Duration": {
+      "text": "#% de aumento da Duração do Efeito de Amuletos (Charms)",
+      "explain": "Os charms duram mais tempo depois de ativados."
+    },
+    "#% increased Flask Effect Duration": {
+      "text": "#% de aumento da Duração do Efeito de Frascos",
+      "explain": "Os frascos duram mais tempo."
+    },
+    "#% increased Life Recovery from Flasks": {
+      "text": "#% de aumento da Recuperação de Vida por Frascos",
+      "explain": "Frascos de vida curam mais."
+    },
+    "#% increased Projectile Speed": {
+      "text": "#% de aumento da Velocidade de Projéteis",
+      "explain": "Projéteis voam mais rápido."
+    },
+    "#% increased Area of Effect": {
+      "text": "#% de aumento da Área de Efeito",
+      "explain": "Habilidades de área ficam maiores."
+    },
+    "#% increased Skill Effect Duration": {
+      "text": "#% de aumento da Duração do Efeito de Habilidades",
+      "explain": "Efeitos com duração duram mais."
+    },
+    "#% increased Global Defences": {
+      "text": "#% de aumento das Defesas Globais",
+      "explain": "Aumenta Armadura, Evasão e Escudo de Energia de todas as fontes."
+    },
+    "#% of Damage taken Recouped as Life": {
+      "text": "#% do Dano recebido é Recuperado como Vida",
+      "explain": "Parte do dano que você leva volta como vida nos 4 segundos seguintes."
+    },
+    "#% of Damage taken Recouped as Mana": {
+      "text": "#% do Dano recebido é Recuperado como Mana",
+      "explain": "Parte do dano que você leva volta como mana."
+    },
+    "Skills have # seconds to Cooldown": {
+      "text": "Habilidades têm # segundos de Tempo de Recarga",
+      "explain": "Altera o tempo de recarga das habilidades (negativo = recarregam mais rápido)."
+    },
+    "#% reduced Attribute Requirements": {
+      "text": "#% de redução dos Requisitos de Atributos",
+      "explain": "Precisa de menos Força/Destreza/Inteligência para usar este item."
+    },
+    "#% increased Attribute Requirements": {
+      "text": "#% de aumento dos Requisitos de Atributos",
+      "explain": "Precisa de mais atributos para usar este item (ruim)."
+    },
+    "Area has patches of Ignited Ground": {
+      "text": "A área tem trechos de Chão em Chamas",
+      "explain": "Mod de mapa: pisar no chão em chamas causa dano de fogo."
+    },
+    "Monsters deal #% of Damage as Extra Cold": {
+      "text": "Monstros causam #% do Dano como Frio adicional",
+      "explain": "Mod de mapa: monstros batem mais forte com dano de frio extra."
+    },
+    "Monsters deal #% of Damage as Extra Fire": {
+      "text": "Monstros causam #% do Dano como Fogo adicional",
+      "explain": "Mod de mapa: monstros batem mais forte com dano de fogo extra."
+    },
+    "Monsters deal #% of Damage as Extra Lightning": {
+      "text": "Monstros causam #% do Dano como Raio adicional",
+      "explain": "Mod de mapa: monstros batem mais forte com dano de raio extra."
+    },
+    "#% increased Magic Monsters": {
+      "text": "#% de aumento de Monstros Mágicos",
+      "explain": "Mod de mapa: mais monstros mágicos (mais loot e mais perigo)."
+    },
+    "#% increased number of Rare Monsters": {
+      "text": "#% de aumento no número de Monstros Raros",
+      "explain": "Mod de mapa: mais monstros raros (mais loot e mais perigo)."
+    },
+    "Monsters have #% increased Critical Hit Chance": {
+      "text": "Monstros têm #% de aumento da Chance de Crítico",
+      "explain": "Mod de mapa: monstros dão mais acertos críticos."
+    },
+    "Monsters are Armoured": {
+      "text": "Monstros são Blindados",
+      "explain": "Mod de mapa: monstros recebem menos dano físico."
+    },
+    "Players have #% less Recovery Rate of Life and Energy Shield": {
+      "text": "Jogadores têm #% menos Taxa de Recuperação de Vida e Escudo de Energia",
+      "explain": "Mod de mapa perigoso: você se cura mais devagar."
+    }
+  },
+  "itemClasses": {
+    "Rings": "Anel",
+    "Amulets": "Amuleto",
+    "Belts": "Cinto",
+    "Helmets": "Elmo",
+    "Body Armours": "Armadura de Corpo",
+    "Gloves": "Luvas",
+    "Boots": "Botas",
+    "Shields": "Escudo",
+    "Bucklers": "Broquel",
+    "Foci": "Foco",
+    "Quivers": "Aljava",
+    "Jewels": "Joia",
+    "Waystones": "Waystone",
+    "Stackable Currency": "Currency",
+    "Skill Gems": "Gema de Habilidade",
+    "Support Gems": "Gema de Suporte",
+    "Life Flasks": "Frasco de Vida",
+    "Mana Flasks": "Frasco de Mana",
+    "Charms": "Charm",
+    "Bows": "Arco",
+    "Crossbows": "Besta",
+    "Wands": "Varinha",
+    "Staves": "Cajado",
+    "Quarterstaves": "Bastão",
+    "Sceptres": "Cetro",
+    "Spears": "Lança",
+    "Talismans": "Talismã"
+  },
+  "rarities": {
+    "Normal": "Normal",
+    "Magic": "Mágico",
+    "Rare": "Raro",
+    "Unique": "Único",
+    "Currency": "Currency",
+    "Gem": "Gema",
+    "Unknown": "Desconhecida"
+  }
+}

@@ -1,0 +1,159 @@
+{
+  "core": {
+    "items": [],
+    "rates": {
+      "exalted": 325.7,
+      "chaos": 24.59
+    },
+    "primary": "divine",
+    "secondary": "chaos"
+  },
+  "lines": [
+    {
+      "id": "omen-of-chaotic-quantity",
+      "primaryValue": 21.7,
+      "volumePrimaryValue": 36.17,
+      "maxVolumeCurrency": "divine",
+      "maxVolumeRate": 0.04608,
+      "sparkline": {
+        "totalChange": 2070,
+        "data": [100, null, 450, 444.4, 765.5, 1447, 2070]
+      }
+    },
+    {
+      "id": "omen-of-light",
+      "primaryValue": 13.08,
+      "volumePrimaryValue": 44457,
+      "maxVolumeCurrency": "divine",
+      "maxVolumeRate": 0.07645,
+      "sparkline": {
+        "totalChange": 173.6,
+        "data": [19.13, 45.75, 81.45, 96.89, 94.66, 142.8, 173.6]
+      }
+    },
+    {
+      "id": "omen-of-chaotic-effectiveness",
+      "primaryValue": 12,
+      "volumePrimaryValue": 8,
+      "maxVolumeCurrency": "divine",
+      "maxVolumeRate": 0.08333,
+      "sparkline": {
+        "totalChange": 500,
+        "data": [0, null, 216.7, 225, 133.3, 381.2, 500]
+      }
+    },
+    {
+      "id": "omen-of-chance",
+      "primaryValue": 9.64,
+      "volumePrimaryValue": 1845,
+      "maxVolumeCurrency": "divine",
+      "maxVolumeRate": 0.1037,
+      "sparkline": {
+        "totalChange": -37.17,
+        "data": [-7.65, -53.63, -61.26, -54.78, -54.3, -51.39, -37.17]
+      }
+    },
+    {
+      "id": "omen-of-the-hunt",
+      "primaryValue": 8,
+      "volumePrimaryValue": 1.33,
+      "maxVolumeCurrency": "divine",
+      "maxVolumeRate": 0.125,
+      "sparkline": {
+        "totalChange": -75.38,
+        "data": [null, null, null, null, null, 0, -75.38]
+      }
+    },
+    {
+      "id": "omen-of-chaotic-monsters",
+      "primaryValue": 7.56,
+      "volumePrimaryValue": 11.33,
+      "maxVolumeCurrency": "divine",
+      "maxVolumeRate": 0.1324,
+      "sparkline": {
+        "totalChange": 655.6,
+        "data": [null, null, null, null, 1892, 509.5, 655.6]
+      }
+    },
+    {
+      "id": "omen-of-chaotic-rarity",
+      "primaryValue": 6.88,
+      "volumePrimaryValue": 19.5,
+      "maxVolumeCurrency": "divine",
+      "maxVolumeRate": 0.1453,
+      "sparkline": {
+        "totalChange": 106.5,
+        "data": [0, -37.92, 39.83, 123.3, 143, 193.5, 106.5]
+      }
+    },
+    {
+      "id": "omen-of-dextral-annulment",
+      "primaryValue": 4.01,
+      "volumePrimaryValue": 4711,
+      "maxVolumeCurrency": "divine",
+      "maxVolumeRate": 0.2491,
+      "sparkline": {
+        "totalChange": 67.08,
+        "data": [8.44, 6.74, 15.24, 40.4, 64, 52, 67.08]
+      }
+    }
+  ],
+  "items": [
+    {
+      "id": "omen-of-chance",
+      "name": "Omen of Chance",
+      "image": "https://assets.poe.ninja/poe2/items/omen/omenonchancenotdestroy.webp",
+      "category": "Ritual",
+      "detailsId": "omen-of-chance"
+    },
+    {
+      "id": "omen-of-dextral-annulment",
+      "name": "Omen of Dextral Annulment",
+      "image": "https://assets.poe.ninja/poe2/items/omen/voodooomens3purple.webp",
+      "category": "Ritual",
+      "detailsId": "omen-of-dextral-annulment"
+    },
+    {
+      "id": "omen-of-light",
+      "name": "Omen of Light",
+      "image": "https://assets.poe.ninja/poe2/items/omen/omenonannulremoveabyssmod.webp",
+      "category": "Ritual",
+      "detailsId": "omen-of-light"
+    },
+    {
+      "id": "omen-of-chaotic-quantity",
+      "name": "Omen of Chaotic Quantity",
+      "image": "https://assets.poe.ninja/poe2/items/omen/omenonchaosmappacksize.webp",
+      "category": "Ritual",
+      "detailsId": "omen-of-chaotic-quantity"
+    },
+    {
+      "id": "omen-of-the-hunt",
+      "name": "Omen of the Hunt",
+      "image": "https://assets.poe.ninja/poe2/items/omen/voodooomens4green.webp",
+      "category": "Ritual",
+      "detailsId": "omen-of-the-hunt"
+    },
+    {
+      "id": "omen-of-chaotic-effectiveness",
+      "name": "Omen of Chaotic Effectiveness",
+      "image": "https://assets.poe.ninja/poe2/items/omen/omenonchaosmapmonstereffectiveness.webp",
+      "category": "Ritual",
+      "detailsId": "omen-of-chaotic-effectiveness"
+    },
+    {
+      "id": "omen-of-chaotic-monsters",
+      "name": "Omen of Chaotic Monsters",
+      "image": "https://assets.poe.ninja/poe2/items/omen/omenonchaosmapitemquantity.webp",
+      "category": "Ritual",
+      "detailsId": "omen-of-chaotic-monsters"
+    },
+    {
+      "id": "omen-of-chaotic-rarity",
+      "name": "Omen of Chaotic Rarity",
+      "image": "https://assets.poe.ninja/poe2/items/omen/omenonchaosmapitemrarity.webp",
+      "category": "Ritual",
+      "detailsId": "omen-of-chaotic-rarity"
+    }
+  ]
+}

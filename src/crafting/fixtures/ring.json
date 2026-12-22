@@ -1,0 +1,8664 @@
+{
+  "dataVersion": {
+    "patch": "1.0.0c",
+    "patchDate": "2026-12-16",
+    "importedAt": "2026-12-21T00:51:01.626Z",
+    "source": "poe2wiki.net (API Cargo: mods, mod_stats, mod_spawn_weights, items, versions)"
+  },
+  "mods": [
+    {
+      "id": "AllAttributes1",
+      "name": "of the Clouds",
+      "affix": "suffix",
+      "family": "AllAttributes",
+      "groups": ["AllAttributes"],
+      "level": 1,
+      "text": "+(2-4) to all Attributes",
+      "tags": ["attribute"],
+      "stats": [
+        {
+          "id": "additional_all_attributes",
+          "min": 2,
+          "max": 4
+        }
+      ],
+      "spawn": [
+        {
+          "tag": "amulet",
+          "weight": 1
+        },
+        {
+          "tag": "ring",
+          "weight": 1
+        }
+      ]
+    },
+    {
+      "id": "AllAttributes2",
+      "name": "of the Sky",
+      "affix": "suffix",
+      "family": "AllAttributes",
+      "groups": ["AllAttributes"],
+      "level": 11,
+      "text": "+(5-7) to all Attributes",
+      "tags": ["attribute"],
+      "stats": [
+        {
+          "id": "additional_all_attributes",
+          "min": 5,
+          "max": 7
+        }
+      ],
+      "spawn": [
+        {
+          "tag": "amulet",
+          "weight": 1
+        },
+        {
+          "tag": "ring",
+          "weight": 1
+        }
+      ]
+    },
+    {
+      "id": "AllAttributes3",
+      "name": "of the Meteor",
+      "affix": "suffix",
+      "family": "AllAttributes",
+      "groups": ["AllAttributes"],
+      "level": 22,
+      "text": "+(8-10) to all Attributes",
+      "tags": ["attribute"],
+      "stats": [
+        {
+          "id": "additional_all_attributes",
+          "min": 8,
+          "max": 10
+        }
+      ],
+      "spawn": [
+        {
+          "tag": "amulet",
+          "weight": 1
+        },
+        {
+          "tag": "ring",
+          "weight": 1
+        }
+      ]
+    },
+    {
+      "id": "AllAttributes4",
+      "name": "of the Comet",
+      "affix": "suffix",
+      "family": "AllAttributes",
+      "groups": ["AllAttributes"],
+      "level": 33,
+      "text": "+(11-13) to all Attributes",
+      "tags": ["attribute"],
+      "stats": [
+        {
+          "id": "additional_all_attributes",
+          "min": 11,
+          "max": 13
+        }
+      ],
+      "spawn": [
+        {
+          "tag": "amulet",
+          "weight": 1
+        },
+        {
+          "tag": "ring",
+          "weight": 1
+        }
+      ]
+    },
+    {
+      "id": "AllResistances1",
+      "name": "of the Crystal",
+      "affix": "suffix",
+      "family": "AllResistances",
+      "groups": ["AllResistances"],
+      "level": 12,
+      "text": "+(3-5)% to all Elemental Resistances",
+      "tags": [
+        "cold_resistance",
+        "elemental_resistance",
+        "fire_resistance",
+        "lightning_resistance",
+        "elemental",
+        "fire",
+        "cold",
+        "lightning",
+        "resistance"
+      ],
+      "stats": [
+        {
+          "id": "base_resist_all_elements_%",
+          "min": 3,
+          "max": 5
+        }
+      ],
+      "spawn": [
+        {
+          "tag": "str_int_shield",
+          "weight": 1
+        },
+        {
+          "tag": "ring",
+          "weight": 1
+        },
+        {
+          "tag": "amulet",
+          "weight": 1
+        }
+      ]
+    },
+    {
+      "id": "AllResistances2",
+      "name": "of the Prism",
+      "affix": "suffix",
+      "family": "AllResistances",
+      "groups": ["AllResistances"],
+      "level": 26,
+      "text": "+(6-8)% to all Elemental Resistances",
+      "tags": [
+        "cold_resistance",
+        "elemental_resistance",
+        "fire_resistance",
+        "lightning_resistance",
+        "elemental",
+        "fire",
+        "cold",
+        "lightning",
+        "resistance"
+      ],
+      "stats": [
+        {
+          "id": "base_resist_all_elements_%",
+          "min": 6,
+          "max": 8
+        }
+      ],
+      "spawn": [
+        {
+          "tag": "str_int_shield",
+          "weight": 1
+        },
+        {
+          "tag": "ring",
+          "weight": 1
+        },
+        {
+          "tag": "amulet",
+          "weight": 1
+        }
+      ]
+    },
+    {
+      "id": "AllResistances3",
+      "name": "of the Kaleidoscope",
+      "affix": "suffix",
+      "family": "AllResistances",
+      "groups": ["AllResistances"],
+      "level": 40,
+      "text": "+(9-11)% to all Elemental Resistances",
+      "tags": [
+        "cold_resistance",
+        "elemental_resistance",
+        "fire_resistance",
+        "lightning_resistance",
+        "elemental",
+        "fire",
+        "cold",
+        "lightning",
+        "resistance"
+      ],
+      "stats": [
+        {
+          "id": "base_resist_all_elements_%",
+          "min": 9,
+          "max": 11
+        }
+      ],
+      "spawn": [
+        {
+          "tag": "str_int_shield",
+          "weight": 1
+        },
+        {
+          "tag": "ring",
+          "weight": 1
+        },
+        {
+          "tag": "amulet",
+          "weight": 1
+        }
+      ]
+    },
+    {
+      "id": "AllResistances4",
+      "name": "of Variegation",
+      "affix": "suffix",
+      "family": "AllResistances",
+      "groups": ["AllResistances"],
+      "level": 54,
+      "text": "+(12-14)% to all Elemental Resistances",
+      "tags": [
+        "cold_resistance",
+        "elemental_resistance",
+        "fire_resistance",
+        "lightning_resistance",
+        "elemental",
+        "fire",
+        "cold",
+        "lightning",
+        "resistance"
+      ],
+      "stats": [
+        {
+          "id": "base_resist_all_elements_%",
+          "min": 12,
+          "max": 14
+        }
+      ],
+      "spawn": [
+        {
+          "tag": "str_int_shield",
+          "weight": 1
+        },
+        {
+          "tag": "ring",
+          "weight": 1
+        },
+        {
+          "tag": "amulet",
+          "weight": 1
+        }
+      ]
+    },
+    {
+      "id": "AllResistances5",
+      "name": "of the Rainbow",
+      "affix": "suffix",
+      "family": "AllResistances",
+      "groups": ["AllResistances"],
+      "level": 68,
+      "text": "+(15-16)% to all Elemental Resistances",
+      "tags": [
+        "cold_resistance",
+        "elemental_resistance",
+        "fire_resistance",
+        "lightning_resistance",
+        "elemental",
+        "fire",
+        "cold",
+        "lightning",
+        "resistance"
+      ],
+      "stats": [
+        {
+          "id": "base_resist_all_elements_%",
+          "min": 15,
+          "max": 16
+        }
+      ],
+      "spawn": [
+        {
+          "tag": "str_int_shield",
+          "weight": 1
+        },
+        {
+          "tag": "ring",
+          "weight": 1
+        },
+        {
+          "tag": "amulet",
+          "weight": 1
+        }
+      ]
+    },
+    {
+      "id": "ChaosResist1",
+      "name": "of the Lost",
+      "affix": "suffix",
+      "family": "ChaosResistance",
+      "groups": ["ChaosResistance"],
+      "level": 16,
+      "text": "+(4-7)% to Chaos Resistance",
+      "tags": ["chaos_resistance", "chaos", "resistance"],
+      "stats": [
+        {
+          "id": "base_chaos_damage_resistance_%",
+          "min": 4,
+          "max": 7
+        }
+      ],
+      "spawn": [
+        {
+          "tag": "armour",
+          "weight": 1
+        },
+        {
+          "tag": "ring",
+          "weight": 1
+        },
+        {
+          "tag": "amulet",
+          "weight": 1
+        },
+        {
+          "tag": "belt",
+          "weight": 1
+        }
+      ]
+    },
+    {
+      "id": "ChaosResist2",
+      "name": "of Banishment",
+      "affix": "suffix",
+      "family": "ChaosResistance",
+      "groups": ["ChaosResistance"],
+      "level": 30,
+      "text": "+(8-11)% to Chaos Resistance",
+      "tags": ["chaos_resistance", "chaos", "resistance"],
+      "stats": [
+        {
+          "id": "base_chaos_damage_resistance_%",
+          "min": 8,
+          "max": 11
+        }
+      ],
+      "spawn": [
+        {
+          "tag": "armour",
+          "weight": 1
+        },
+        {
+          "tag": "ring",
+          "weight": 1
+        },
+        {
+          "tag": "amulet",
+          "weight": 1
+        },
+        {
+          "tag": "belt",
+          "weight": 1
+        }
+      ]
+    },
+    {
+      "id": "ChaosResist3",
+      "name": "of Eviction",
+      "affix": "suffix",
+      "family": "ChaosResistance",
+      "groups": ["ChaosResistance"],
+      "level": 44,
+      "text": "+(12-15)% to Chaos Resistance",
+      "tags": ["chaos_resistance", "chaos", "resistance"],
+      "stats": [
+        {
+          "id": "base_chaos_damage_resistance_%",
+          "min": 12,
+          "max": 15
+        }
+      ],
+      "spawn": [
+        {
+          "tag": "armour",
+          "weight": 1
+        },
+        {
+          "tag": "ring",
+          "weight": 1
+        },
+        {
+          "tag": "amulet",
+          "weight": 1
+        },
+        {
+          "tag": "belt",
+          "weight": 1
+        }
+      ]
+    },
+    {
+      "id": "ChaosResist4",
+      "name": "of Expulsion",
+      "affix": "suffix",
+      "family": "ChaosResistance",
+      "groups": ["ChaosResistance"],
+      "level": 56,
+      "text": "+(16-19)% to Chaos Resistance",
+      "tags": ["chaos_resistance", "chaos", "resistance"],
+      "stats": [
+        {
+          "id": "base_chaos_damage_resistance_%",
+          "min": 16,
+          "max": 19
+        }
+      ],
+      "spawn": [
+        {
+          "tag": "armour",
+          "weight": 1
+        },
+        {
+          "tag": "ring",
+          "weight": 1
+        },
+        {
+          "tag": "amulet",
+          "weight": 1
+        },
+        {
+          "tag": "belt",
+          "weight": 1
+        }
+      ]
+    },
+    {
+      "id": "ChaosResist5",
+      "name": "of Exile",
+      "affix": "suffix",
+      "family": "ChaosResistance",
+      "groups": ["ChaosResistance"],
+      "level": 68,
+      "text": "+(20-23)% to Chaos Resistance",
+      "tags": ["chaos_resistance", "chaos", "resistance"],
+      "stats": [
+        {
+          "id": "base_chaos_damage_resistance_%",
+          "min": 20,
+          "max": 23
+        }
+      ],
+      "spawn": [
+        {
+          "tag": "armour",
+          "weight": 1
+        },
+        {
+          "tag": "ring",
+          "weight": 1
+        },
+        {
+          "tag": "amulet",
+          "weight": 1
+        },
+        {
+          "tag": "belt",
+          "weight": 1
+        }
+      ]
+    },
+    {
+      "id": "ChaosResist6",
+      "name": "of Bameth",
+      "affix": "suffix",
+      "family": "ChaosResistance",
+      "groups": ["ChaosResistance"],
+      "level": 81,
+      "text": "+(24-27)% to Chaos Resistance",
+      "tags": ["chaos_resistance", "chaos", "resistance"],
+      "stats": [
+        {
+          "id": "base_chaos_damage_resistance_%",
+          "min": 24,
+          "max": 27
+        }
+      ],
+      "spawn": [
+        {
+          "tag": "armour",
+          "weight": 1
+        },
+        {
+          "tag": "ring",
+          "weight": 1
+        },
+        {
+          "tag": "amulet",
+          "weight": 1
+        },
+        {
+          "tag": "belt",
+          "weight": 1
+        }
+      ]
+    },
+    {
+      "id": "AddedColdDamage1",
+      "name": "Frosted",
+      "affix": "prefix",
+      "family": "ColdDamage",
+      "groups": ["ColdDamage"],
+      "level": 1,
+      "text": "Adds 1 to (2-3) Cold damage to Attacks",
+      "tags": ["elemental_damage", "damage", "elemental", "cold", "attack"],
+      "stats": [
+        {
+          "id": "attack_minimum_added_cold_damage",
+          "min": 1,
+          "max": 1
+        },
+        {
+          "id": "attack_maximum_added_cold_damage",
+          "min": 2,
+          "max": 3
+        }
+      ],
+      "spawn": [
+        {
+          "tag": "ring",
+          "weight": 1
+        },
+        {
+          "tag": "gloves",
+          "weight": 1
+        },
+        {
+          "tag": "quiver",
+          "weight": 1
+        }
+      ]
+    },
+    {
+      "id": "AddedColdDamage2",
+      "name": "Chilled",
+      "affix": "prefix",
+      "family": "ColdDamage",
+      "groups": ["ColdDamage"],
+      "level": 8,
+      "text": "Adds (3-4) to (5-8) Cold damage to Attacks",
+      "tags": ["elemental_damage", "damage", "elemental", "cold", "attack"],
+      "stats": [
+        {
+          "id": "attack_minimum_added_cold_damage",
+          "min": 3,
+          "max": 4
+        },
+        {
+          "id": "attack_maximum_added_cold_damage",
+          "min": 5,
+          "max": 8
+        }
+      ],
+      "spawn": [
+        {
+          "tag": "ring",
+          "weight": 1
+        },
+        {
+          "tag": "gloves",
+          "weight": 1
+        },
+        {
+          "tag": "quiver",
+          "weight": 1
+        }
+      ]
+    },
+    {
+      "id": "AddedColdDamage3",
+      "name": "Icy",
+      "affix": "prefix",
+      "family": "ColdDamage",
+      "groups": ["ColdDamage"],
+      "level": 16,
+      "text": "Adds (5-6) to (9-11) Cold damage to Attacks",
+      "tags": ["elemental_damage", "damage", "elemental", "cold", "attack"],
+      "stats": [
+        {
+          "id": "attack_minimum_added_cold_damage",
+          "min": 5,
+          "max": 6
+        },
+        {
+          "id": "attack_maximum_added_cold_damage",
+          "min": 9,
+          "max": 11
+        }
+      ],
+      "spawn": [
+        {
+          "tag": "ring",
+          "weight": 1
+        },
+        {
+          "tag": "gloves",
+          "weight": 1
+        },
+        {
+          "tag": "quiver",
+          "weight": 1
+        }
+      ]
+    },
+    {
+      "id": "AddedColdDamage4",
+      "name": "Frigid",
+      "affix": "prefix",
+      "family": "ColdDamage",
+      "groups": ["ColdDamage"],
+      "level": 33,
+      "text": "Adds (7-8) to (12-14) Cold damage to Attacks",
+      "tags": ["elemental_damage", "damage", "elemental", "cold", "attack"],
+      "stats": [
+        {
+          "id": "attack_minimum_added_cold_damage",
+          "min": 7,
+          "max": 8
+        },
+        {
+          "id": "attack_maximum_added_cold_damage",
+          "min": 12,
+          "max": 14
+        }
+      ],
+      "spawn": [
+        {
+          "tag": "ring",
+          "weight": 1
+        },
+        {
+          "tag": "gloves",
+          "weight": 1
+        },
+        {
+          "tag": "quiver",
+          "weight": 1
+        }
+      ]
+    },
+    {
+      "id": "AddedColdDamage5",
+      "name": "Freezing",
+      "affix": "prefix",
+      "family": "ColdDamage",
+      "groups": ["ColdDamage"],
+      "level": 46,
+      "text": "Adds (9-10) to (15-17) Cold damage to Attacks",
+      "tags": ["elemental_damage", "damage", "elemental", "cold", "attack"],
+      "stats": [
+        {
+          "id": "attack_minimum_added_cold_damage",
+          "min": 9,
+          "max": 10
+        },
+        {
+          "id": "attack_maximum_added_cold_damage",
+          "min": 15,
+          "max": 17
+        }
+      ],
+      "spawn": [
+        {
+          "tag": "ring",
+          "weight": 1
+        },
+        {
+          "tag": "gloves",
+          "weight": 1
+        },
+        {
+          "tag": "quiver",
+          "weight": 1
+        }
+      ]
+    },
+    {
+      "id": "AddedColdDamage6",
+      "name": "Frozen",
+      "affix": "prefix",
+      "family": "ColdDamage",
+      "groups": ["ColdDamage"],
+      "level": 54,
+      "text": "Adds (11-13) to (18-21) Cold damage to Attacks",
+      "tags": ["elemental_damage", "damage", "elemental", "cold", "attack"],
+      "stats": [
+        {
+          "id": "attack_minimum_added_cold_damage",
+          "min": 11,
+          "max": 13
+        },
+        {
+          "id": "attack_maximum_added_cold_damage",
+          "min": 18,
+          "max": 21
+        }
+      ],
+      "spawn": [
+        {
+          "tag": "ring",
+          "weight": 1
+        },
+        {
+          "tag": "gloves",
+          "weight": 1
+        },
+        {
+          "tag": "quiver",
+          "weight": 1
+        }
+      ]
+    },
+    {
+      "id": "AddedColdDamage7",
+      "name": "Glaciated",
+      "affix": "prefix",
+      "family": "ColdDamage",
+      "groups": ["ColdDamage"],
+      "level": 60,
+      "text": "Adds (14-15) to (22-24) Cold damage to Attacks",
+      "tags": ["elemental_damage", "damage", "elemental", "cold", "attack"],
+      "stats": [
+        {
+          "id": "attack_minimum_added_cold_damage",
+          "min": 14,
+          "max": 15
+        },
+        {
+          "id": "attack_maximum_added_cold_damage",
+          "min": 22,
+          "max": 24
+        }
+      ],
+      "spawn": [
+        {
+          "tag": "ring",
+          "weight": 1
+        },
+        {
+          "tag": "gloves",
+          "weight": 1
+        },
+        {
+          "tag": "quiver",
+          "weight": 1
+        }
+      ]
+    },
+    {
+      "id": "AddedColdDamage8",
+      "name": "Polar",
+      "affix": "prefix",
+      "family": "ColdDamage",
+      "groups": ["ColdDamage"],
+      "level": 65,
+      "text": "Adds (16-20) to (25-31) Cold damage to Attacks",
+      "tags": ["elemental_damage", "damage", "elemental", "cold", "attack"],
+      "stats": [
+        {
+          "id": "attack_minimum_added_cold_damage",
+          "min": 16,
+          "max": 20
+        },
+        {
+          "id": "attack_maximum_added_cold_damage",
+          "min": 25,
+          "max": 31
+        }
+      ],
+      "spawn": [
+        {
+          "tag": "ring",
+          "weight": 1
+        },
+        {
+          "tag": "gloves",
+          "weight": 1
+        },
+        {
+          "tag": "quiver",
+          "weight": 1
+        }
+      ]
+    },
+    {
+      "id": "AddedColdDamage9",
+      "name": "Entombing",
+      "affix": "prefix",
+      "family": "ColdDamage",
+      "groups": ["ColdDamage"],
+      "level": 75,
+      "text": "Adds (21-24) to (32-37) Cold damage to Attacks",
+      "tags": ["elemental_damage", "damage", "elemental", "cold", "attack"],
+      "stats": [
+        {
+          "id": "attack_minimum_added_cold_damage",
+          "min": 21,
+          "max": 24
+        },
+        {
+          "id": "attack_maximum_added_cold_damage",
+          "min": 32,
+          "max": 37
+        }
+      ],
+      "spawn": [
+        {
+          "tag": "ring",
+          "weight": 1
+        },
+        {
+          "tag": "gloves",
+          "weight": 1
+        },
+        {
+          "tag": "quiver",
+          "weight": 0
+        }
+      ]
+    },
+    {
+      "id": "ColdDamagePercent1",
+      "name": "Bitter",
+      "affix": "prefix",
+      "family": "ColdDamagePercentage",
+      "groups": ["ColdDamagePercentage"],
+      "level": 8,
+      "text": "(8-12)% increased Cold Damage",
+      "tags": ["elemental_damage", "damage", "elemental", "cold"],
+      "stats": [
+        {
+          "id": "cold_damage_+%",
+          "min": 8,
+          "max": 12
+        }
+      ],
+      "spawn": [
+        {
+          "tag": "ring",
+          "weight": 1
+        }
+      ]
+    },
+    {
+      "id": "ColdDamagePercent2",
+      "name": "Biting",
+      "affix": "prefix",
+      "family": "ColdDamagePercentage",
+      "groups": ["ColdDamagePercentage"],
+      "level": 16,
+      "text": "(13-17)% increased Cold Damage",
+      "tags": ["elemental_damage", "damage", "elemental", "cold"],
+      "stats": [
+        {
+          "id": "cold_damage_+%",
+          "min": 13,
+          "max": 17
+        }
+      ],
+      "spawn": [
+        {
+          "tag": "ring",
+          "weight": 1
+        }
+      ]
+    },
+    {
+      "id": "ColdDamagePercent3",
+      "name": "Alpine",
+      "affix": "prefix",
+      "family": "ColdDamagePercentage",
+      "groups": ["ColdDamagePercentage"],
+      "level": 33,
+      "text": "(18-22)% increased Cold Damage",
+      "tags": ["elemental_damage", "damage", "elemental", "cold"],
+      "stats": [
+        {
+          "id": "cold_damage_+%",
+          "min": 18,
+          "max": 22
+        }
+      ],
+      "spawn": [
+        {
+          "tag": "ring",
+          "weight": 1
+        }
+      ]
+    },
+    {
+      "id": "ColdDamagePercent4",
+      "name": "Snowy",
+      "affix": "prefix",
+      "family": "ColdDamagePercentage",
+      "groups": ["ColdDamagePercentage"],
+      "level": 46,
+      "text": "(23-28)% increased Cold Damage",
+      "tags": ["elemental_damage", "damage", "elemental", "cold"],
+      "stats": [
+        {
+          "id": "cold_damage_+%",
+          "min": 23,
+          "max": 28
+        }
+      ],
+      "spawn": [
+        {
+          "tag": "ring",
+          "weight": 1
+        }
+      ]
+    },
+    {
+      "id": "ColdDamagePercent5",
+      "name": "Hailing",
+      "affix": "prefix",
+      "family": "ColdDamagePercentage",
+      "groups": ["ColdDamagePercentage"],
+      "level": 65,
+      "text": "(29-34)% increased Cold Damage",
+      "tags": ["elemental_damage", "damage", "elemental", "cold"],
+      "stats": [
+        {
+          "id": "cold_damage_+%",
+          "min": 29,
+          "max": 34
+        }
+      ],
+      "spawn": [
+        {
+          "tag": "ring",
+          "weight": 1
+        }
+      ]
+    },
+    {
+      "id": "ColdDamagePercent6",
+      "name": "Crystalline",
+      "affix": "prefix",
+      "family": "ColdDamagePercentage",
+      "groups": ["ColdDamagePercentage"],
+      "level": 75,
+      "text": "(35-40)% increased Cold Damage",
+      "tags": ["elemental_damage", "damage", "elemental", "cold"],
+      "stats": [
+        {
+          "id": "cold_damage_+%",
+          "min": 35,
+          "max": 40
+        }
+      ],
+      "spawn": [
+        {
+          "tag": "ring",
+          "weight": 1
+        }
+      ]
+    },
+    {
+      "id": "ColdResist1",
+      "name": "of the Seal",
+      "affix": "suffix",
+      "family": "ColdResistance",
+      "groups": ["ColdResistance"],
+      "level": 1,
+      "text": "+(6-10)% to Cold Resistance",
+      "tags": ["cold_resistance", "elemental_resistance", "elemental", "cold", "resistance"],
+      "stats": [
+        {
+          "id": "base_cold_damage_resistance_%",
+          "min": 6,
+          "max": 10
+        }
+      ],
+      "spawn": [
+        {
+          "tag": "armour",
+          "weight": 1
+        },
+        {
+          "tag": "ring",
+          "weight": 1
+        },
+        {
+          "tag": "amulet",
+          "weight": 1
+        },
+        {
+          "tag": "belt",
+          "weight": 1
+        }
+      ]
+    },
+    {
+      "id": "ColdResist2",
+      "name": "of the Penguin",
+      "affix": "suffix",
+      "family": "ColdResistance",
+      "groups": ["ColdResistance"],
+      "level": 14,
+      "text": "+(11-15)% to Cold Resistance",
+      "tags": ["cold_resistance", "elemental_resistance", "elemental", "cold", "resistance"],
+      "stats": [
+        {
+          "id": "base_cold_damage_resistance_%",
+          "min": 11,
+          "max": 15
+        }
+      ],
+      "spawn": [
+        {
+          "tag": "armour",
+          "weight": 1
+        },
+        {
+          "tag": "ring",
+          "weight": 1
+        },
+        {
+          "tag": "amulet",
+          "weight": 1
+        },
+        {
+          "tag": "belt",
+          "weight": 1
+        }
+      ]
+    },
+    {
+      "id": "ColdResist3",
+      "name": "of the Narwhal",
+      "affix": "suffix",
+      "family": "ColdResistance",
+      "groups": ["ColdResistance"],
+      "level": 26,
+      "text": "+(16-20)% to Cold Resistance",
+      "tags": ["cold_resistance", "elemental_resistance", "elemental", "cold", "resistance"],
+      "stats": [
+        {
+          "id": "base_cold_damage_resistance_%",
+          "min": 16,
+          "max": 20
+        }
+      ],
+      "spawn": [
+        {
+          "tag": "armour",
+          "weight": 1
+        },
+        {
+          "tag": "ring",
+          "weight": 1
+        },
+        {
+          "tag": "amulet",
+          "weight": 1
+        },
+        {
+          "tag": "belt",
+          "weight": 1
+        }
+      ]
+    },
+    {
+      "id": "ColdResist4",
+      "name": "of the Yeti",
+      "affix": "suffix",
+      "family": "ColdResistance",
+      "groups": ["ColdResistance"],
+      "level": 38,
+      "text": "+(21-25)% to Cold Resistance",
+      "tags": ["cold_resistance", "elemental_resistance", "elemental", "cold", "resistance"],
+      "stats": [
+        {
+          "id": "base_cold_damage_resistance_%",
+          "min": 21,
+          "max": 25
+        }
+      ],
+      "spawn": [
+        {
+          "tag": "armour",
+          "weight": 1
+        },
+        {
+          "tag": "ring",
+          "weight": 1
+        },
+        {
+          "tag": "amulet",
+          "weight": 1
+        },
+        {
+          "tag": "belt",
+          "weight": 1
+        }
+      ]
+    },
+    {
+      "id": "ColdResist5",
+      "name": "of the Walrus",
+      "affix": "suffix",
+      "family": "ColdResistance",
+      "groups": ["ColdResistance"],
+      "level": 50,
+      "text": "+(26-30)% to Cold Resistance",
+      "tags": ["cold_resistance", "elemental_resistance", "elemental", "cold", "resistance"],
+      "stats": [
+        {
+          "id": "base_cold_damage_resistance_%",
+          "min": 26,
+          "max": 30
+        }
+      ],
+      "spawn": [
+        {
+          "tag": "armour",
+          "weight": 1
+        },
+        {
+          "tag": "ring",
+          "weight": 1
+        },
+        {
+          "tag": "amulet",
+          "weight": 1
+        },
+        {
+          "tag": "belt",
+          "weight": 1
+        }
+      ]
+    },
+    {
+      "id": "ColdResist6",
+      "name": "of the Polar Bear",
+      "affix": "suffix",
+      "family": "ColdResistance",
+      "groups": ["ColdResistance"],
+      "level": 60,
+      "text": "+(31-35)% to Cold Resistance",
+      "tags": ["cold_resistance", "elemental_resistance", "elemental", "cold", "resistance"],
+      "stats": [
+        {
+          "id": "base_cold_damage_resistance_%",
+          "min": 31,
+          "max": 35
+        }
+      ],
+      "spawn": [
+        {
+          "tag": "armour",
+          "weight": 1
+        },
+        {
+          "tag": "ring",
+          "weight": 1
+        },
+        {
+          "tag": "amulet",
+          "weight": 1
+        },
+        {
+          "tag": "belt",
+          "weight": 1
+        }
+      ]
+    },
+    {
+      "id": "ColdResist7",
+      "name": "of the Ice",
+      "affix": "suffix",
+      "family": "ColdResistance",
+      "groups": ["ColdResistance"],
+      "level": 71,
+      "text": "+(36-40)% to Cold Resistance",
+      "tags": ["cold_resistance", "elemental_resistance", "elemental", "cold", "resistance"],
+      "stats": [
+        {
+          "id": "base_cold_damage_resistance_%",
+          "min": 36,
+          "max": 40
+        }
+      ],
+      "spawn": [
+        {
+          "tag": "armour",
+          "weight": 1
+        },
+        {
+          "tag": "ring",
+          "weight": 1
+        },
+        {
+          "tag": "amulet",
+          "weight": 1
+        },
+        {
+          "tag": "belt",
+          "weight": 1
+        }
+      ]
+    },
+    {
+      "id": "ColdResist8",
+      "name": "of Haast",
+      "affix": "suffix",
+      "family": "ColdResistance",
+      "groups": ["ColdResistance"],
+      "level": 82,
+      "text": "+(41-45)% to Cold Resistance",
+      "tags": ["cold_resistance", "elemental_resistance", "elemental", "cold", "resistance"],
+      "stats": [
+        {
+          "id": "base_cold_damage_resistance_%",
+          "min": 41,
+          "max": 45
+        }
+      ],
+      "spawn": [
+        {
+          "tag": "armour",
+          "weight": 1
+        },
+        {
+          "tag": "ring",
+          "weight": 1
+        },
+        {
+          "tag": "amulet",
+          "weight": 1
+        },
+        {
+          "tag": "belt",
+          "weight": 1
+        }
+      ]
+    },
+    {
+      "id": "Dexterity1",
+      "name": "of the Mongoose",
+      "affix": "suffix",
+      "family": "Dexterity",
+      "groups": ["Dexterity"],
+      "level": 1,
+      "text": "+(5-8) to Dexterity",
+      "tags": ["attribute"],
+      "stats": [
+        {
+          "id": "additional_dexterity",
+          "min": 5,
+          "max": 8
+        }
+      ],
+      "spawn": [
+        {
+          "tag": "ring",
+          "weight": 1
+        },
+        {
+          "tag": "amulet",
+          "weight": 1
+        },
+        {
+          "tag": "gloves",
+          "weight": 1
+        },
+        {
+          "tag": "quiver",
+          "weight": 1
+        },
+        {
+          "tag": "dex_armour",
+          "weight": 1
+        },
+        {
+          "tag": "dex_int_armour",
+          "weight": 1
+        },
+        {
+          "tag": "str_dex_armour",
+          "weight": 1
+        },
+        {
+          "tag": "str_dex_int_armour",
+          "weight": 1
+        },
+        {
+          "tag": "sword",
+          "weight": 1
+        },
+        {
+          "tag": "spear",
+          "weight": 1
+        },
+        {
+          "tag": "claw",
+          "weight": 1
+        },
+        {
+          "tag": "warstaff",
+          "weight": 1
+        },
+        {
+          "tag": "dagger",
+          "weight": 1
+        },
+        {
+          "tag": "bow",
+          "weight": 1
+        },
+        {
+          "tag": "crossbow",
+          "weight": 1
+        },
+        {
+          "tag": "trap",
+          "weight": 1
+        }
+      ]
+    },
+    {
+      "id": "Dexterity2",
+      "name": "of the Lynx",
+      "affix": "suffix",
+      "family": "Dexterity",
+      "groups": ["Dexterity"],
+      "level": 11,
+      "text": "+(9-12) to Dexterity",
+      "tags": ["attribute"],
+      "stats": [
+        {
+          "id": "additional_dexterity",
+          "min": 9,
+          "max": 12
+        }
+      ],
+      "spawn": [
+        {
+          "tag": "ring",
+          "weight": 1
+        },
+        {
+          "tag": "amulet",
+          "weight": 1
+        },
+        {
+          "tag": "gloves",
+          "weight": 1
+        },
+        {
+          "tag": "quiver",
+          "weight": 1
+        },
+        {
+          "tag": "dex_armour",
+          "weight": 1
+        },
+        {
+          "tag": "dex_int_armour",
+          "weight": 1
+        },
+        {
+          "tag": "str_dex_armour",
+          "weight": 1
+        },
+        {
+          "tag": "str_dex_int_armour",
+          "weight": 1
+        },
+        {
+          "tag": "sword",
+          "weight": 1
+        },
+        {
+          "tag": "spear",
+          "weight": 1
+        },
+        {
+          "tag": "claw",
+          "weight": 1
+        },
+        {
+          "tag": "warstaff",
+          "weight": 1
+        },
+        {
+          "tag": "dagger",
+          "weight": 1
+        },
+        {
+          "tag": "bow",
+          "weight": 1
+        },
+        {
+          "tag": "crossbow",
+          "weight": 1
+        },
+        {
+          "tag": "trap",
+          "weight": 1
+        }
+      ]
+    },
+    {
+      "id": "Dexterity3",
+      "name": "of the Fox",
+      "affix": "suffix",
+      "family": "Dexterity",
+      "groups": ["Dexterity"],
+      "level": 22,
+      "text": "+(13-16) to Dexterity",
+      "tags": ["attribute"],
+      "stats": [
+        {
+          "id": "additional_dexterity",
+          "min": 13,
+          "max": 16
+        }
+      ],
+      "spawn": [
+        {
+          "tag": "ring",
+          "weight": 1
+        },
+        {
+          "tag": "amulet",
+          "weight": 1
+        },
+        {
+          "tag": "gloves",
+          "weight": 1
+        },
+        {
+          "tag": "quiver",
+          "weight": 1
+        },
+        {
+          "tag": "dex_armour",
+          "weight": 1
+        },
+        {
+          "tag": "dex_int_armour",
+          "weight": 1
+        },
+        {
+          "tag": "str_dex_armour",
+          "weight": 1
+        },
+        {
+          "tag": "str_dex_int_armour",
+          "weight": 1
+        },
+        {
+          "tag": "sword",
+          "weight": 1
+        },
+        {
+          "tag": "spear",
+          "weight": 1
+        },
+        {
+          "tag": "claw",
+          "weight": 1
+        },
+        {
+          "tag": "warstaff",
+          "weight": 1
+        },
+        {
+          "tag": "dagger",
+          "weight": 1
+        },
+        {
+          "tag": "bow",
+          "weight": 1
+        },
+        {
+          "tag": "crossbow",
+          "weight": 1
+        },
+        {
+          "tag": "trap",
+          "weight": 1
+        }
+      ]
+    },
+    {
+      "id": "Dexterity4",
+      "name": "of the Falcon",
+      "affix": "suffix",
+      "family": "Dexterity",
+      "groups": ["Dexterity"],
+      "level": 33,
+      "text": "+(17-20) to Dexterity",
+      "tags": ["attribute"],
+      "stats": [
+        {
+          "id": "additional_dexterity",
+          "min": 17,
+          "max": 20
+        }
+      ],
+      "spawn": [
+        {
+          "tag": "ring",
+          "weight": 1
+        },
+        {
+          "tag": "amulet",
+          "weight": 1
+        },
+        {
+          "tag": "gloves",
+          "weight": 1
+        },
+        {
+          "tag": "quiver",
+          "weight": 1
+        },
+        {
+          "tag": "dex_armour",
+          "weight": 1
+        },
+        {
+          "tag": "dex_int_armour",
+          "weight": 1
+        },
+        {
+          "tag": "str_dex_armour",
+          "weight": 1
+        },
+        {
+          "tag": "str_dex_int_armour",
+          "weight": 1
+        },
+        {
+          "tag": "sword",
+          "weight": 1
+        },
+        {
+          "tag": "spear",
+          "weight": 1
+        },
+        {
+          "tag": "claw",
+          "weight": 1
+        },
+        {
+          "tag": "warstaff",
+          "weight": 1
+        },
+        {
+          "tag": "dagger",
+          "weight": 1
+        },
+        {
+          "tag": "bow",
+          "weight": 1
+        },
+        {
+          "tag": "crossbow",
+          "weight": 1
+        },
+        {
+          "tag": "trap",
+          "weight": 1
+        }
+      ]
+    },
+    {
+      "id": "Dexterity5",
+      "name": "of the Panther",
+      "affix": "suffix",
+      "family": "Dexterity",
+      "groups": ["Dexterity"],
+      "level": 44,
+      "text": "+(21-24) to Dexterity",
+      "tags": ["attribute"],
+      "stats": [
+        {
+          "id": "additional_dexterity",
+          "min": 21,
+          "max": 24
+        }
+      ],
+      "spawn": [
+        {
+          "tag": "ring",
+          "weight": 1
+        },
+        {
+          "tag": "amulet",
+          "weight": 1
+        },
+        {
+          "tag": "gloves",
+          "weight": 1
+        },
+        {
+          "tag": "quiver",
+          "weight": 1
+        },
+        {
+          "tag": "dex_armour",
+          "weight": 1
+        },
+        {
+          "tag": "dex_int_armour",
+          "weight": 1
+        },
+        {
+          "tag": "str_dex_armour",
+          "weight": 1
+        },
+        {
+          "tag": "str_dex_int_armour",
+          "weight": 1
+        },
+        {
+          "tag": "sword",
+          "weight": 1
+        },
+        {
+          "tag": "spear",
+          "weight": 1
+        },
+        {
+          "tag": "claw",
+          "weight": 1
+        },
+        {
+          "tag": "warstaff",
+          "weight": 1
+        },
+        {
+          "tag": "dagger",
+          "weight": 1
+        },
+        {
+          "tag": "bow",
+          "weight": 1
+        },
+        {
+          "tag": "crossbow",
+          "weight": 1
+        },
+        {
+          "tag": "trap",
+          "weight": 1
+        }
+      ]
+    },
+    {
+      "id": "Dexterity6",
+      "name": "of the Leopard",
+      "affix": "suffix",
+      "family": "Dexterity",
+      "groups": ["Dexterity"],
+      "level": 55,
+      "text": "+(25-27) to Dexterity",
+      "tags": ["attribute"],
+      "stats": [
+        {
+          "id": "additional_dexterity",
+          "min": 25,
+          "max": 27
+        }
+      ],
+      "spawn": [
+        {
+          "tag": "ring",
+          "weight": 1
+        },
+        {
+          "tag": "amulet",
+          "weight": 1
+        },
+        {
+          "tag": "gloves",
+          "weight": 1
+        },
+        {
+          "tag": "quiver",
+          "weight": 1
+        },
+        {
+          "tag": "dex_armour",
+          "weight": 1
+        },
+        {
+          "tag": "dex_int_armour",
+          "weight": 1
+        },
+        {
+          "tag": "str_dex_armour",
+          "weight": 1
+        },
+        {
+          "tag": "str_dex_int_armour",
+          "weight": 1
+        },
+        {
+          "tag": "sword",
+          "weight": 1
+        },
+        {
+          "tag": "spear",
+          "weight": 1
+        },
+        {
+          "tag": "claw",
+          "weight": 1
+        },
+        {
+          "tag": "warstaff",
+          "weight": 1
+        },
+        {
+          "tag": "dagger",
+          "weight": 1
+        },
+        {
+          "tag": "bow",
+          "weight": 1
+        },
+        {
+          "tag": "crossbow",
+          "weight": 1
+        },
+        {
+          "tag": "trap",
+          "weight": 1
+        }
+      ]
+    },
+    {
+      "id": "Dexterity7",
+      "name": "of the Jaguar",
+      "affix": "suffix",
+      "family": "Dexterity",
+      "groups": ["Dexterity"],
+      "level": 66,
+      "text": "+(28-30) to Dexterity",
+      "tags": ["attribute"],
+      "stats": [
+        {
+          "id": "additional_dexterity",
+          "min": 28,
+          "max": 30
+        }
+      ],
+      "spawn": [
+        {
+          "tag": "ring",
+          "weight": 1
+        },
+        {
+          "tag": "amulet",
+          "weight": 1
+        },
+        {
+          "tag": "gloves",
+          "weight": 1
+        },
+        {
+          "tag": "quiver",
+          "weight": 1
+        },
+        {
+          "tag": "dex_armour",
+          "weight": 1
+        },
+        {
+          "tag": "dex_int_armour",
+          "weight": 1
+        },
+        {
+          "tag": "str_dex_armour",
+          "weight": 1
+        },
+        {
+          "tag": "str_dex_int_armour",
+          "weight": 1
+        },
+        {
+          "tag": "sword",
+          "weight": 1
+        },
+        {
+          "tag": "spear",
+          "weight": 1
+        },
+        {
+          "tag": "claw",
+          "weight": 1
+        },
+        {
+          "tag": "warstaff",
+          "weight": 1
+        },
+        {
+          "tag": "dagger",
+          "weight": 1
+        },
+        {
+          "tag": "bow",
+          "weight": 1
+        },
+        {
+          "tag": "crossbow",
+          "weight": 1
+        },
+        {
+          "tag": "trap",
+          "weight": 1
+        }
+      ]
+    },
+    {
+      "id": "Dexterity8",
+      "name": "of the Phantom",
+      "affix": "suffix",
+      "family": "Dexterity",
+      "groups": ["Dexterity"],
+      "level": 74,
+      "text": "+(31-33) to Dexterity",
+      "tags": ["attribute"],
+      "stats": [
+        {
+          "id": "additional_dexterity",
+          "min": 31,
+          "max": 33
+        }
+      ],
+      "spawn": [
+        {
+          "tag": "ring",
+          "weight": 1
+        },
+        {
+          "tag": "amulet",
+          "weight": 1
+        },
+        {
+          "tag": "gloves",
+          "weight": 1
+        },
+        {
+          "tag": "quiver",
+          "weight": 1
+        },
+        {
+          "tag": "dex_armour",
+          "weight": 1
+        },
+        {
+          "tag": "dex_int_armour",
+          "weight": 1
+        },
+        {
+          "tag": "str_dex_armour",
+          "weight": 1
+        },
+        {
+          "tag": "str_dex_int_armour",
+          "weight": 1
+        },
+        {
+          "tag": "sword",
+          "weight": 1
+        },
+        {
+          "tag": "spear",
+          "weight": 1
+        },
+        {
+          "tag": "claw",
+          "weight": 1
+        },
+        {
+          "tag": "warstaff",
+          "weight": 1
+        },
+        {
+          "tag": "dagger",
+          "weight": 1
+        },
+        {
+          "tag": "bow",
+          "weight": 1
+        },
+        {
+          "tag": "crossbow",
+          "weight": 1
+        },
+        {
+          "tag": "trap",
+          "weight": 1
+        }
+      ]
+    },
+    {
+      "id": "IncreasedEvasionRating1",
+      "name": "Agile",
+      "affix": "prefix",
+      "family": "EvasionRating",
+      "groups": ["IncreasedEvasionRating"],
+      "level": 1,
+      "text": "+(8-17) to Evasion Rating",
+      "tags": ["evasion", "defences"],
+      "stats": [
+        {
+          "id": "base_evasion_rating",
+          "min": 8,
+          "max": 17
+        }
+      ],
+      "spawn": [
+        {
+          "tag": "body_armour",
+          "weight": 0
+        },
+        {
+          "tag": "ring",
+          "weight": 1
+        }
+      ]
+    },
+    {
+      "id": "IncreasedEvasionRating2",
+      "name": "Dancer&#039;s",
+      "affix": "prefix",
+      "family": "EvasionRating",
+      "groups": ["IncreasedEvasionRating"],
+      "level": 11,
+      "text": "+(18-38) to Evasion Rating",
+      "tags": ["evasion", "defences"],
+      "stats": [
+        {
+          "id": "base_evasion_rating",
+          "min": 18,
+          "max": 38
+        }
+      ],
+      "spawn": [
+        {
+          "tag": "body_armour",
+          "weight": 0
+        },
+        {
+          "tag": "ring",
+          "weight": 1
+        }
+      ]
+    },
+    {
+      "id": "IncreasedEvasionRating3",
+      "name": "Acrobat&#039;s",
+      "affix": "prefix",
+      "family": "EvasionRating",
+      "groups": ["IncreasedEvasionRating"],
+      "level": 16,
+      "text": "+(39-51) to Evasion Rating",
+      "tags": ["evasion", "defences"],
+      "stats": [
+        {
+          "id": "base_evasion_rating",
+          "min": 39,
+          "max": 51
+        }
+      ],
+      "spawn": [
+        {
+          "tag": "body_armour",
+          "weight": 0
+        },
+        {
+          "tag": "ring",
+          "weight": 1
+        }
+      ]
+    },
+    {
+      "id": "IncreasedEvasionRating4",
+      "name": "Fleet",
+      "affix": "prefix",
+      "family": "EvasionRating",
+      "groups": ["IncreasedEvasionRating"],
+      "level": 25,
+      "text": "+(52-79) to Evasion Rating",
+      "tags": ["evasion", "defences"],
+      "stats": [
+        {
+          "id": "base_evasion_rating",
+          "min": 52,
+          "max": 79
+        }
+      ],
+      "spawn": [
+        {
+          "tag": "body_armour",
+          "weight": 0
+        },
+        {
+          "tag": "ring",
+          "weight": 1
+        }
+      ]
+    },
+    {
+      "id": "IncreasedEvasionRating5",
+      "name": "Blurred",
+      "affix": "prefix",
+      "family": "EvasionRating",
+      "groups": ["IncreasedEvasionRating"],
+      "level": 33,
+      "text": "+(80-107) to Evasion Rating",
+      "tags": ["evasion", "defences"],
+      "stats": [
+        {
+          "id": "base_evasion_rating",
+          "min": 80,
+          "max": 107
+        }
+      ],
+      "spawn": [
+        {
+          "tag": "body_armour",
+          "weight": 0
+        },
+        {
+          "tag": "ring",
+          "weight": 1
+        }
+      ]
+    },
+    {
+      "id": "IncreasedEvasionRating6",
+      "name": "Phased",
+      "affix": "prefix",
+      "family": "EvasionRating",
+      "groups": ["IncreasedEvasionRating"],
+      "level": 46,
+      "text": "+(108-141) to Evasion Rating",
+      "tags": ["evasion", "defences"],
+      "stats": [
+        {
+          "id": "base_evasion_rating",
+          "min": 108,
+          "max": 141
+        }
+      ],
+      "spawn": [
+        {
+          "tag": "body_armour",
+          "weight": 0
+        },
+        {
+          "tag": "ring",
+          "weight": 1
+        }
+      ]
+    },
+    {
+      "id": "IncreasedEvasionRating7",
+      "name": "Vaporous",
+      "affix": "prefix",
+      "family": "EvasionRating",
+      "groups": ["IncreasedEvasionRating"],
+      "level": 54,
+      "text": "+(142-174) to Evasion Rating",
+      "tags": ["evasion", "defences"],
+      "stats": [
+        {
+          "id": "base_evasion_rating",
+          "min": 142,
+          "max": 174
+        }
+      ],
+      "spawn": [
+        {
+          "tag": "body_armour",
+          "weight": 0
+        },
+        {
+          "tag": "ring",
+          "weight": 1
+        }
+      ]
+    },
+    {
+      "id": "IncreasedEvasionRating8",
+      "name": "Elusory",
+      "affix": "prefix",
+      "family": "EvasionRating",
+      "groups": ["IncreasedEvasionRating"],
+      "level": 65,
+      "text": "+(175-202) to Evasion Rating",
+      "tags": ["evasion", "defences"],
+      "stats": [
+        {
+          "id": "base_evasion_rating",
+          "min": 175,
+          "max": 202
+        }
+      ],
+      "spawn": [
+        {
+          "tag": "body_armour",
+          "weight": 0
+        },
+        {
+          "tag": "ring",
+          "weight": 1
+        }
+      ]
+    },
+    {
+      "id": "IncreasedEvasionRating9",
+      "name": "Adroit",
+      "affix": "prefix",
+      "family": "EvasionRating",
+      "groups": ["IncreasedEvasionRating"],
+      "level": 70,
+      "text": "+(203-233) to Evasion Rating",
+      "tags": ["evasion", "defences"],
+      "stats": [
+        {
+          "id": "base_evasion_rating",
+          "min": 203,
+          "max": 233
+        }
+      ],
+      "spawn": [
+        {
+          "tag": "body_armour",
+          "weight": 0
+        },
+        {
+          "tag": "ring",
+          "weight": 1
+        }
+      ]
+    },
+    {
+      "id": "AddedFireDamage1",
+      "name": "Heated",
+      "affix": "prefix",
+      "family": "FireDamage",
+      "groups": ["FireDamage"],
+      "level": 1,
+      "text": "Adds (1-2) to 3 Fire damage to Attacks",
+      "tags": ["elemental_damage", "damage", "elemental", "fire", "attack"],
+      "stats": [
+        {
+          "id": "attack_minimum_added_fire_damage",
+          "min": 1,
+          "max": 2
+        },
+        {
+          "id": "attack_maximum_added_fire_damage",
+          "min": 3,
+          "max": 3
+        }
+      ],
+      "spawn": [
+        {
+          "tag": "ring",
+          "weight": 1
+        },
+        {
+          "tag": "gloves",
+          "weight": 1
+        },
+        {
+          "tag": "quiver",
+          "weight": 1
+        }
+      ]
+    },
+    {
+      "id": "AddedFireDamage2",
+      "name": "Smouldering",
+      "affix": "prefix",
+      "family": "FireDamage",
+      "groups": ["FireDamage"],
+      "level": 8,
+      "text": "Adds (3-5) to (6-9) Fire damage to Attacks",
+      "tags": ["elemental_damage", "damage", "elemental", "fire", "attack"],
+      "stats": [
+        {
+          "id": "attack_minimum_added_fire_damage",
+          "min": 3,
+          "max": 5
+        },
+        {
+          "id": "attack_maximum_added_fire_damage",
+          "min": 6,
+          "max": 9
+        }
+      ],
+      "spawn": [
+        {
+          "tag": "ring",
+          "weight": 1
+        },
+        {
+          "tag": "gloves",
+          "weight": 1
+        },
+        {
+          "tag": "quiver",
+          "weight": 1
+        }
+      ]
+    },
+    {
+      "id": "AddedFireDamage3",
+      "name": "Smoking",
+      "affix": "prefix",
+      "family": "FireDamage",
+      "groups": ["FireDamage"],
+      "level": 16,
+      "text": "Adds (6-8) to (10-13) Fire damage to Attacks",
+      "tags": ["elemental_damage", "damage", "elemental", "fire", "attack"],
+      "stats": [
+        {
+          "id": "attack_minimum_added_fire_damage",
+          "min": 6,
+          "max": 8
+        },
+        {
+          "id": "attack_maximum_added_fire_damage",
+          "min": 10,
+          "max": 13
+        }
+      ],
+      "spawn": [
+        {
+          "tag": "ring",
+          "weight": 1
+        },
+        {
+          "tag": "gloves",
+          "weight": 1
+        },
+        {
+          "tag": "quiver",
+          "weight": 1
+        }
+      ]
+    },
+    {
+      "id": "AddedFireDamage4",
+      "name": "Burning",
+      "affix": "prefix",
+      "family": "FireDamage",
+      "groups": ["FireDamage"],
+      "level": 33,
+      "text": "Adds (9-11) to (14-17) Fire damage to Attacks",
+      "tags": ["elemental_damage", "damage", "elemental", "fire", "attack"],
+      "stats": [
+        {
+          "id": "attack_minimum_added_fire_damage",
+          "min": 9,
+          "max": 11
+        },
+        {
+          "id": "attack_maximum_added_fire_damage",
+          "min": 14,
+          "max": 17
+        }
+      ],
+      "spawn": [
+        {
+          "tag": "ring",
+          "weight": 1
+        },
+        {
+          "tag": "gloves",
+          "weight": 1
+        },
+        {
+          "tag": "quiver",
+          "weight": 1
+        }
+      ]
+    },
+    {
+      "id": "AddedFireDamage5",
+      "name": "Flaming",
+      "affix": "prefix",
+      "family": "FireDamage",
+      "groups": ["FireDamage"],
+      "level": 46,
+      "text": "Adds (12-13) to (18-20) Fire damage to Attacks",
+      "tags": ["elemental_damage", "damage", "elemental", "fire", "attack"],
+      "stats": [
+        {
+          "id": "attack_minimum_added_fire_damage",
+          "min": 12,
+          "max": 13
+        },
+        {
+          "id": "attack_maximum_added_fire_damage",
+          "min": 18,
+          "max": 20
+        }
+      ],
+      "spawn": [
+        {
+          "tag": "ring",
+          "weight": 1
+        },
+        {
+          "tag": "gloves",
+          "weight": 1
+        },
+        {
+          "tag": "quiver",
+          "weight": 1
+        }
+      ]
+    },
+    {
+      "id": "AddedFireDamage6",
+      "name": "Scorching",
+      "affix": "prefix",
+      "family": "FireDamage",
+      "groups": ["FireDamage"],
+      "level": 54,
+      "text": "Adds (11-16) to (21-26) Fire damage to Attacks",
+      "tags": ["elemental_damage", "damage", "elemental", "fire", "attack"],
+      "stats": [
+        {
+          "id": "attack_minimum_added_fire_damage",
+          "min": 11,
+          "max": 16
+        },
+        {
+          "id": "attack_maximum_added_fire_damage",
+          "min": 21,
+          "max": 26
+        }
+      ],
+      "spawn": [
+        {
+          "tag": "ring",
+          "weight": 1
+        },
+        {
+          "tag": "gloves",
+          "weight": 1
+        },
+        {
+          "tag": "quiver",
+          "weight": 1
+        }
+      ]
+    },
+    {
+      "id": "AddedFireDamage7",
+      "name": "Incinerating",
+      "affix": "prefix",
+      "family": "FireDamage",
+      "groups": ["FireDamage"],
+      "level": 60,
+      "text": "Adds (13-19) to (27-32) Fire damage to Attacks",
+      "tags": ["elemental_damage", "damage", "elemental", "fire", "attack"],
+      "stats": [
+        {
+          "id": "attack_minimum_added_fire_damage",
+          "min": 13,
+          "max": 19
+        },
+        {
+          "id": "attack_maximum_added_fire_damage",
+          "min": 27,
+          "max": 32
+        }
+      ],
+      "spawn": [
+        {
+          "tag": "ring",
+          "weight": 1
+        },
+        {
+          "tag": "gloves",
+          "weight": 1
+        },
+        {
+          "tag": "quiver",
+          "weight": 1
+        }
+      ]
+    },
+    {
+      "id": "AddedFireDamage8",
+      "name": "Blasting",
+      "affix": "prefix",
+      "family": "FireDamage",
+      "groups": ["FireDamage"],
+      "level": 65,
+      "text": "Adds (20-24) to (33-36) Fire damage to Attacks",
+      "tags": ["elemental_damage", "damage", "elemental", "fire", "attack"],
+      "stats": [
+        {
+          "id": "attack_minimum_added_fire_damage",
+          "min": 20,
+          "max": 24
+        },
+        {
+          "id": "attack_maximum_added_fire_damage",
+          "min": 33,
+          "max": 36
+        }
+      ],
+      "spawn": [
+        {
+          "tag": "ring",
+          "weight": 1
+        },
+        {
+          "tag": "gloves",
+          "weight": 1
+        },
+        {
+          "tag": "quiver",
+          "weight": 1
+        }
+      ]
+    },
+    {
+      "id": "AddedFireDamage9",
+      "name": "Cremating",
+      "affix": "prefix",
+      "family": "FireDamage",
+      "groups": ["FireDamage"],
+      "level": 75,
+      "text": "Adds (25-29) to (37-45) Fire damage to Attacks",
+      "tags": ["elemental_damage", "damage", "elemental", "fire", "attack"],
+      "stats": [
+        {
+          "id": "attack_minimum_added_fire_damage",
+          "min": 25,
+          "max": 29
+        },
+        {
+          "id": "attack_maximum_added_fire_damage",
+          "min": 37,
+          "max": 45
+        }
+      ],
+      "spawn": [
+        {
+          "tag": "ring",
+          "weight": 1
+        },
+        {
+          "tag": "gloves",
+          "weight": 1
+        },
+        {
+          "tag": "quiver",
+          "weight": 0
+        }
+      ]
+    },
+    {
+      "id": "FireDamagePercent1",
+      "name": "Searing",
+      "affix": "prefix",
+      "family": "FireDamagePercentage",
+      "groups": ["FireDamagePercentage"],
+      "level": 8,
+      "text": "(8-12)% increased Fire Damage",
+      "tags": ["elemental_damage", "damage", "elemental", "fire"],
+      "stats": [
+        {
+          "id": "fire_damage_+%",
+          "min": 8,
+          "max": 12
+        }
+      ],
+      "spawn": [
+        {
+          "tag": "ring",
+          "weight": 1
+        }
+      ]
+    },
+    {
+      "id": "FireDamagePercent2",
+      "name": "Sizzling",
+      "affix": "prefix",
+      "family": "FireDamagePercentage",
+      "groups": ["FireDamagePercentage"],
+      "level": 16,
+      "text": "(13-17)% increased Fire Damage",
+      "tags": ["elemental_damage", "damage", "elemental", "fire"],
+      "stats": [
+        {
+          "id": "fire_damage_+%",
+          "min": 13,
+          "max": 17
+        }
+      ],
+      "spawn": [
+        {
+          "tag": "ring",
+          "weight": 1
+        }
+      ]
+    },
+    {
+      "id": "FireDamagePercent3",
+      "name": "Blistering",
+      "affix": "prefix",
+      "family": "FireDamagePercentage",
+      "groups": ["FireDamagePercentage"],
+      "level": 33,
+      "text": "(18-22)% increased Fire Damage",
+      "tags": ["elemental_damage", "damage", "elemental", "fire"],
+      "stats": [
+        {
+          "id": "fire_damage_+%",
+          "min": 18,
+          "max": 22
+        }
+      ],
+      "spawn": [
+        {
+          "tag": "ring",
+          "weight": 1
+        }
+      ]
+    },
+    {
+      "id": "FireDamagePercent4",
+      "name": "Cauterising",
+      "affix": "prefix",
+      "family": "FireDamagePercentage",
+      "groups": ["FireDamagePercentage"],
+      "level": 46,
+      "text": "(23-28)% increased Fire Damage",
+      "tags": ["elemental_damage", "damage", "elemental", "fire"],
+      "stats": [
+        {
+          "id": "fire_damage_+%",
+          "min": 23,
+          "max": 28
+        }
+      ],
+      "spawn": [
+        {
+          "tag": "ring",
+          "weight": 1
+        }
+      ]
+    },
+    {
+      "id": "FireDamagePercent5",
+      "name": "Volcanic",
+      "affix": "prefix",
+      "family": "FireDamagePercentage",
+      "groups": ["FireDamagePercentage"],
+      "level": 65,
+      "text": "(29-34)% increased Fire Damage",
+      "tags": ["elemental_damage", "damage", "elemental", "fire"],
+      "stats": [
+        {
+          "id": "fire_damage_+%",
+          "min": 29,
+          "max": 34
+        }
+      ],
+      "spawn": [
+        {
+          "tag": "ring",
+          "weight": 1
+        }
+      ]
+    },
+    {
+      "id": "FireDamagePercent6",
+      "name": "Magmatic",
+      "affix": "prefix",
+      "family": "FireDamagePercentage",
+      "groups": ["FireDamagePercentage"],
+      "level": 75,
+      "text": "(35-40)% increased Fire Damage",
+      "tags": ["elemental_damage", "damage", "elemental", "fire"],
+      "stats": [
+        {
+          "id": "fire_damage_+%",
+          "min": 35,
+          "max": 40
+        }
+      ],
+      "spawn": [
+        {
+          "tag": "ring",
+          "weight": 1
+        }
+      ]
+    },
+    {
+      "id": "FireResist1",
+      "name": "of the Whelpling",
+      "affix": "suffix",
+      "family": "FireResistance",
+      "groups": ["FireResistance"],
+      "level": 1,
+      "text": "+(6-10)% to Fire Resistance",
+      "tags": ["elemental_resistance", "fire_resistance", "elemental", "fire", "resistance"],
+      "stats": [
+        {
+          "id": "base_fire_damage_resistance_%",
+          "min": 6,
+          "max": 10
+        }
+      ],
+      "spawn": [
+        {
+          "tag": "armour",
+          "weight": 1
+        },
+        {
+          "tag": "ring",
+          "weight": 1
+        },
+        {
+          "tag": "amulet",
+          "weight": 1
+        },
+        {
+          "tag": "belt",
+          "weight": 1
+        }
+      ]
+    },
+    {
+      "id": "FireResist2",
+      "name": "of the Salamander",
+      "affix": "suffix",
+      "family": "FireResistance",
+      "groups": ["FireResistance"],
+      "level": 12,
+      "text": "+(11-15)% to Fire Resistance",
+      "tags": ["elemental_resistance", "fire_resistance", "elemental", "fire", "resistance"],
+      "stats": [
+        {
+          "id": "base_fire_damage_resistance_%",
+          "min": 11,
+          "max": 15
+        }
+      ],
+      "spawn": [
+        {
+          "tag": "armour",
+          "weight": 1
+        },
+        {
+          "tag": "ring",
+          "weight": 1
+        },
+        {
+          "tag": "amulet",
+          "weight": 1
+        },
+        {
+          "tag": "belt",
+          "weight": 1
+        }
+      ]
+    },
+    {
+      "id": "FireResist3",
+      "name": "of the Drake",
+      "affix": "suffix",
+      "family": "FireResistance",
+      "groups": ["FireResistance"],
+      "level": 24,
+      "text": "+(16-20)% to Fire Resistance",
+      "tags": ["elemental_resistance", "fire_resistance", "elemental", "fire", "resistance"],
+      "stats": [
+        {
+          "id": "base_fire_damage_resistance_%",
+          "min": 16,
+          "max": 20
+        }
+      ],
+      "spawn": [
+        {
+          "tag": "armour",
+          "weight": 1
+        },
+        {
+          "tag": "ring",
+          "weight": 1
+        },
+        {
+          "tag": "amulet",
+          "weight": 1
+        },
+        {
+          "tag": "belt",
+          "weight": 1
+        }
+      ]
+    },
+    {
+      "id": "FireResist4",
+      "name": "of the Kiln",
+      "affix": "suffix",
+      "family": "FireResistance",
+      "groups": ["FireResistance"],
+      "level": 36,
+      "text": "+(21-25)% to Fire Resistance",
+      "tags": ["elemental_resistance", "fire_resistance", "elemental", "fire", "resistance"],
+      "stats": [
+        {
+          "id": "base_fire_damage_resistance_%",
+          "min": 21,
+          "max": 25
+        }
+      ],
+      "spawn": [
+        {
+          "tag": "armour",
+          "weight": 1
+        },
+        {
+          "tag": "ring",
+          "weight": 1
+        },
+        {
+          "tag": "amulet",
+          "weight": 1
+        },
+        {
+          "tag": "belt",
+          "weight": 1
+        }
+      ]
+    },
+    {
+      "id": "FireResist5",
+      "name": "of the Furnace",
+      "affix": "suffix",
+      "family": "FireResistance",
+      "groups": ["FireResistance"],
+      "level": 48,
+      "text": "+(26-30)% to Fire Resistance",
+      "tags": ["elemental_resistance", "fire_resistance", "elemental", "fire", "resistance"],
+      "stats": [
+        {
+          "id": "base_fire_damage_resistance_%",
+          "min": 26,
+          "max": 30
+        }
+      ],
+      "spawn": [
+        {
+          "tag": "armour",
+          "weight": 1
+        },
+        {
+          "tag": "ring",
+          "weight": 1
+        },
+        {
+          "tag": "amulet",
+          "weight": 1
+        },
+        {
+          "tag": "belt",
+          "weight": 1
+        }
+      ]
+    },
+    {
+      "id": "FireResist6",
+      "name": "of the Volcano",
+      "affix": "suffix",
+      "family": "FireResistance",
+      "groups": ["FireResistance"],
+      "level": 60,
+      "text": "+(31-35)% to Fire Resistance",
+      "tags": ["elemental_resistance", "fire_resistance", "elemental", "fire", "resistance"],
+      "stats": [
+        {
+          "id": "base_fire_damage_resistance_%",
+          "min": 31,
+          "max": 35
+        }
+      ],
+      "spawn": [
+        {
+          "tag": "armour",
+          "weight": 1
+        },
+        {
+          "tag": "ring",
+          "weight": 1
+        },
+        {
+          "tag": "amulet",
+          "weight": 1
+        },
+        {
+          "tag": "belt",
+          "weight": 1
+        }
+      ]
+    },
+    {
+      "id": "FireResist7",
+      "name": "of Magma",
+      "affix": "suffix",
+      "family": "FireResistance",
+      "groups": ["FireResistance"],
+      "level": 71,
+      "text": "+(36-40)% to Fire Resistance",
+      "tags": ["elemental_resistance", "fire_resistance", "elemental", "fire", "resistance"],
+      "stats": [
+        {
+          "id": "base_fire_damage_resistance_%",
+          "min": 36,
+          "max": 40
+        }
+      ],
+      "spawn": [
+        {
+          "tag": "armour",
+          "weight": 1
+        },
+        {
+          "tag": "ring",
+          "weight": 1
+        },
+        {
+          "tag": "amulet",
+          "weight": 1
+        },
+        {
+          "tag": "belt",
+          "weight": 1
+        }
+      ]
+    },
+    {
+      "id": "FireResist8",
+      "name": "of Tzteosh",
+      "affix": "suffix",
+      "family": "FireResistance",
+      "groups": ["FireResistance"],
+      "level": 82,
+      "text": "+(41-45)% to Fire Resistance",
+      "tags": ["elemental_resistance", "fire_resistance", "elemental", "fire", "resistance"],
+      "stats": [
+        {
+          "id": "base_fire_damage_resistance_%",
+          "min": 41,
+          "max": 45
+        }
+      ],
+      "spawn": [
+        {
+          "tag": "armour",
+          "weight": 1
+        },
+        {
+          "tag": "ring",
+          "weight": 1
+        },
+        {
+          "tag": "amulet",
+          "weight": 1
+        },
+        {
+          "tag": "belt",
+          "weight": 1
+        }
+      ]
+    },
+    {
+      "id": "IncreasedAccuracy1",
+      "name": "Precise",
+      "affix": "prefix",
+      "family": "IncreasedAccuracy",
+      "groups": ["IncreasedAccuracy"],
+      "level": 1,
+      "text": "+(11-32) to Accuracy Rating",
+      "tags": ["attack"],
+      "stats": [
+        {
+          "id": "accuracy_rating",
+          "min": 11,
+          "max": 32
+        }
+      ],
+      "spawn": [
+        {
+          "tag": "gloves",
+          "weight": 1
+        },
+        {
+          "tag": "helmet",
+          "weight": 1
+        },
+        {
+          "tag": "ring",
+          "weight": 1
+        },
+        {
+          "tag": "amulet",
+          "weight": 1
+        },
+        {
+          "tag": "quiver",
+          "weight": 1
+        }
+      ]
+    },
+    {
+      "id": "IncreasedAccuracy2",
+      "name": "Reliable",
+      "affix": "prefix",
+      "family": "IncreasedAccuracy",
+      "groups": ["IncreasedAccuracy"],
+      "level": 11,
+      "text": "+(33-60) to Accuracy Rating",
+      "tags": ["attack"],
+      "stats": [
+        {
+          "id": "accuracy_rating",
+          "min": 33,
+          "max": 60
+        }
+      ],
+      "spawn": [
+        {
+          "tag": "gloves",
+          "weight": 1
+        },
+        {
+          "tag": "helmet",
+          "weight": 1
+        },
+        {
+          "tag": "ring",
+          "weight": 1
+        },
+        {
+          "tag": "amulet",
+          "weight": 1
+        },
+        {
+          "tag": "quiver",
+          "weight": 1
+        }
+      ]
+    },
+    {
+      "id": "IncreasedAccuracy3",
+      "name": "Focused",
+      "affix": "prefix",
+      "family": "IncreasedAccuracy",
+      "groups": ["IncreasedAccuracy"],
+      "level": 18,
+      "text": "+(61-84) to Accuracy Rating",
+      "tags": ["attack"],
+      "stats": [
+        {
+          "id": "accuracy_rating",
+          "min": 61,
+          "max": 84
+        }
+      ],
+      "spawn": [
+        {
+          "tag": "gloves",
+          "weight": 1
+        },
+        {
+          "tag": "helmet",
+          "weight": 1
+        },
+        {
+          "tag": "ring",
+          "weight": 1
+        },
+        {
+          "tag": "amulet",
+          "weight": 1
+        },
+        {
+          "tag": "quiver",
+          "weight": 1
+        }
+      ]
+    },
+    {
+      "id": "IncreasedAccuracy4",
+      "name": "Deliberate",
+      "affix": "prefix",
+      "family": "IncreasedAccuracy",
+      "groups": ["IncreasedAccuracy"],
+      "level": 26,
+      "text": "+(85-123) to Accuracy Rating",
+      "tags": ["attack"],
+      "stats": [
+        {
+          "id": "accuracy_rating",
+          "min": 85,
+          "max": 123
+        }
+      ],
+      "spawn": [
+        {
+          "tag": "gloves",
+          "weight": 1
+        },
+        {
+          "tag": "helmet",
+          "weight": 1
+        },
+        {
+          "tag": "ring",
+          "weight": 1
+        },
+        {
+          "tag": "amulet",
+          "weight": 1
+        },
+        {
+          "tag": "quiver",
+          "weight": 1
+        }
+      ]
+    },
+    {
+      "id": "IncreasedAccuracy5",
+      "name": "Consistent",
+      "affix": "prefix",
+      "family": "IncreasedAccuracy",
+      "groups": ["IncreasedAccuracy"],
+      "level": 36,
+      "text": "+(124-167) to Accuracy Rating",
+      "tags": ["attack"],
+      "stats": [
+        {
+          "id": "accuracy_rating",
+          "min": 124,
+          "max": 167
+        }
+      ],
+      "spawn": [
+        {
+          "tag": "gloves",
+          "weight": 1
+        },
+        {
+          "tag": "helmet",
+          "weight": 1
+        },
+        {
+          "tag": "ring",
+          "weight": 1
+        },
+        {
+          "tag": "amulet",
+          "weight": 1
+        },
+        {
+          "tag": "quiver",
+          "weight": 1
+        }
+      ]
+    },
+    {
+      "id": "IncreasedAccuracy6",
+      "name": "Steady",
+      "affix": "prefix",
+      "family": "IncreasedAccuracy",
+      "groups": ["IncreasedAccuracy"],
+      "level": 48,
+      "text": "+(168-236) to Accuracy Rating",
+      "tags": ["attack"],
+      "stats": [
+        {
+          "id": "accuracy_rating",
+          "min": 168,
+          "max": 236
+        }
+      ],
+      "spawn": [
+        {
+          "tag": "gloves",
+          "weight": 1
+        },
+        {
+          "tag": "helmet",
+          "weight": 1
+        },
+        {
+          "tag": "ring",
+          "weight": 1
+        },
+        {
+          "tag": "amulet",
+          "weight": 1
+        },
+        {
+          "tag": "quiver",
+          "weight": 1
+        }
+      ]
+    },
+    {
+      "id": "IncreasedAccuracy7",
+      "name": "Hunter&#039;s",
+      "affix": "prefix",
+      "family": "IncreasedAccuracy",
+      "groups": ["IncreasedAccuracy"],
+      "level": 58,
+      "text": "+(237-346) to Accuracy Rating",
+      "tags": ["attack"],
+      "stats": [
+        {
+          "id": "accuracy_rating",
+          "min": 237,
+          "max": 346
+        }
+      ],
+      "spawn": [
+        {
+          "tag": "gloves",
+          "weight": 1
+        },
+        {
+          "tag": "helmet",
+          "weight": 1
+        },
+        {
+          "tag": "ring",
+          "weight": 1
+        },
+        {
+          "tag": "amulet",
+          "weight": 1
+        },
+        {
+          "tag": "quiver",
+          "weight": 1
+        }
+      ]
+    },
+    {
+      "id": "IncreasedAccuracy8",
+      "name": "Ranger&#039;s",
+      "affix": "prefix",
+      "family": "IncreasedAccuracy",
+      "groups": ["IncreasedAccuracy"],
+      "level": 67,
+      "text": "+(347-450) to Accuracy Rating",
+      "tags": ["attack"],
+      "stats": [
+        {
+          "id": "accuracy_rating",
+          "min": 347,
+          "max": 450
+        }
+      ],
+      "spawn": [
+        {
+          "tag": "gloves",
+          "weight": 1
+        },
+        {
+          "tag": "helmet",
+          "weight": 1
+        },
+        {
+          "tag": "ring",
+          "weight": 1
+        },
+        {
+          "tag": "amulet",
+          "weight": 1
+        },
+        {
+          "tag": "quiver",
+          "weight": 1
+        }
+      ]
+    },
+    {
+      "id": "CastSpeedJewellery1",
+      "name": "of Talent",
+      "affix": "suffix",
+      "family": "IncreasedCastSpeed",
+      "groups": ["IncreasedCastSpeed"],
+      "level": 1,
+      "text": "(9-12)% increased Cast Speed",
+      "tags": ["caster_speed", "caster", "speed"],
+      "stats": [
+        {
+          "id": "base_cast_speed_+%",
+          "min": 9,
+          "max": 12
+        }
+      ],
+      "spawn": [
+        {
+          "tag": "ring",
+          "weight": 1
+        },
+        {
+          "tag": "amulet",
+          "weight": 1
+        }
+      ]
+    },
+    {
+      "id": "CastSpeedJewellery2",
+      "name": "of Nimbleness",
+      "affix": "suffix",
+      "family": "IncreasedCastSpeed",
+      "groups": ["IncreasedCastSpeed"],
+      "level": 18,
+      "text": "(13-14)% increased Cast Speed",
+      "tags": ["caster_speed", "caster", "speed"],
+      "stats": [
+        {
+          "id": "base_cast_speed_+%",
+          "min": 13,
+          "max": 14
+        }
+      ],
+      "spawn": [
+        {
+          "tag": "ring",
+          "weight": 1
+        },
+        {
+          "tag": "amulet",
+          "weight": 1
+        }
+      ]
+    },
+    {
+      "id": "CastSpeedJewellery3",
+      "name": "of Expertise",
+      "affix": "suffix",
+      "family": "IncreasedCastSpeed",
+      "groups": ["IncreasedCastSpeed"],
+      "level": 35,
+      "text": "(15-16)% increased Cast Speed",
+      "tags": ["caster_speed", "caster", "speed"],
+      "stats": [
+        {
+          "id": "base_cast_speed_+%",
+          "min": 15,
+          "max": 16
+        }
+      ],
+      "spawn": [
+        {
+          "tag": "ring",
+          "weight": 1
+        },
+        {
+          "tag": "amulet",
+          "weight": 1
+        }
+      ]
+    },
+    {
+      "id": "CastSpeedJewellery4",
+      "name": "of Sortilege",
+      "affix": "suffix",
+      "family": "IncreasedCastSpeed",
+      "groups": ["IncreasedCastSpeed"],
+      "level": 51,
+      "text": "(17-18)% increased Cast Speed",
+      "tags": ["caster_speed", "caster", "speed"],
+      "stats": [
+        {
+          "id": "base_cast_speed_+%",
+          "min": 17,
+          "max": 18
+        }
+      ],
+      "spawn": [
+        {
+          "tag": "ring",
+          "weight": 1
+        },
+        {
+          "tag": "amulet",
+          "weight": 1
+        }
+      ]
+    },
+    {
+      "id": "CastSpeedJewellery5",
+      "name": "of Legerdemain",
+      "affix": "suffix",
+      "family": "IncreasedCastSpeed",
+      "groups": ["IncreasedCastSpeed"],
+      "level": 60,
+      "text": "(19-20)% increased Cast Speed",
+      "tags": ["caster_speed", "caster", "speed"],
+      "stats": [
+        {
+          "id": "base_cast_speed_+%",
+          "min": 19,
+          "max": 20
+        }
+      ],
+      "spawn": [
+        {
+          "tag": "ring",
+          "weight": 1
+        },
+        {
+          "tag": "amulet",
+          "weight": 1
+        }
+      ]
+    },
+    {
+      "id": "ChaosDamagePercent1",
+      "name": "Impure",
+      "affix": "prefix",
+      "family": "IncreasedChaosDamage",
+      "groups": ["IncreasedChaosDamage"],
+      "level": 8,
+      "text": "(8-12)% increased Chaos Damage",
+      "tags": ["chaos_damage", "damage", "chaos"],
+      "stats": [
+        {
+          "id": "chaos_damage_+%",
+          "min": 8,
+          "max": 12
+        }
+      ],
+      "spawn": [
+        {
+          "tag": "ring",
+          "weight": 1
+        }
+      ]
+    },
+    {
+      "id": "ChaosDamagePercent2",
+      "name": "Tainted",
+      "affix": "prefix",
+      "family": "IncreasedChaosDamage",
+      "groups": ["IncreasedChaosDamage"],
+      "level": 16,
+      "text": "(13-17)% increased Chaos Damage",
+      "tags": ["chaos_damage", "damage", "chaos"],
+      "stats": [
+        {
+          "id": "chaos_damage_+%",
+          "min": 13,
+          "max": 17
+        }
+      ],
+      "spawn": [
+        {
+          "tag": "ring",
+          "weight": 1
+        }
+      ]
+    },
+    {
+      "id": "ChaosDamagePercent3",
+      "name": "Clouded",
+      "affix": "prefix",
+      "family": "IncreasedChaosDamage",
+      "groups": ["IncreasedChaosDamage"],
+      "level": 33,
+      "text": "(18-22)% increased Chaos Damage",
+      "tags": ["chaos_damage", "damage", "chaos"],
+      "stats": [
+        {
+          "id": "chaos_damage_+%",
+          "min": 18,
+          "max": 22
+        }
+      ],
+      "spawn": [
+        {
+          "tag": "ring",
+          "weight": 1
+        }
+      ]
+    },
+    {
+      "id": "ChaosDamagePercent4",
+      "name": "Darkened",
+      "affix": "prefix",
+      "family": "IncreasedChaosDamage",
+      "groups": ["IncreasedChaosDamage"],
+      "level": 46,
+      "text": "(23-28)% increased Chaos Damage",
+      "tags": ["chaos_damage", "damage", "chaos"],
+      "stats": [
+        {
+          "id": "chaos_damage_+%",
+          "min": 23,
+          "max": 28
+        }
+      ],
+      "spawn": [
+        {
+          "tag": "ring",
+          "weight": 1
+        }
+      ]
+    },
+    {
+      "id": "ChaosDamagePercent5",
+      "name": "Malignant",
+      "affix": "prefix",
+      "family": "IncreasedChaosDamage",
+      "groups": ["IncreasedChaosDamage"],
+      "level": 65,
+      "text": "(29-34)% increased Chaos Damage",
+      "tags": ["chaos_damage", "damage", "chaos"],
+      "stats": [
+        {
+          "id": "chaos_damage_+%",
+          "min": 29,
+          "max": 34
+        }
+      ],
+      "spawn": [
+        {
+          "tag": "ring",
+          "weight": 1
+        }
+      ]
+    },
+    {
+      "id": "ChaosDamagePercent6",
+      "name": "Vile",
+      "affix": "prefix",
+      "family": "IncreasedChaosDamage",
+      "groups": ["IncreasedChaosDamage"],
+      "level": 75,
+      "text": "(35-40)% increased Chaos Damage",
+      "tags": ["chaos_damage", "damage", "chaos"],
+      "stats": [
+        {
+          "id": "chaos_damage_+%",
+          "min": 35,
+          "max": 40
+        }
+      ],
+      "spawn": [
+        {
+          "tag": "ring",
+          "weight": 1
+        }
+      ]
+    },
+    {
+      "id": "IncreasedLife1",
+      "name": "Hale",
+      "affix": "prefix",
+      "family": "IncreasedLife",
+      "groups": ["IncreasedLife"],
+      "level": 1,
+      "text": "+(10-19) to maximum Life",
+      "tags": ["resource", "life"],
+      "stats": [
+        {
+          "id": "base_maximum_life",
+          "min": 10,
+          "max": 19
+        }
+      ],
+      "spawn": [
+        {
+          "tag": "body_armour",
+          "weight": 1
+        },
+        {
+          "tag": "shield",
+          "weight": 1
+        },
+        {
+          "tag": "helmet",
+          "weight": 1
+        },
+        {
+          "tag": "gloves",
+          "weight": 1
+        },
+        {
+          "tag": "boots",
+          "weight": 1
+        },
+        {
+          "tag": "belt",
+          "weight": 1
+        },
+        {
+          "tag": "amulet",
+          "weight": 1
+        },
+        {
+          "tag": "ring",
+          "weight": 1
+        }
+      ]
+    },
+    {
+      "id": "IncreasedLife2",
+      "name": "Healthy",
+      "affix": "prefix",
+      "family": "IncreasedLife",
+      "groups": ["IncreasedLife"],
+      "level": 6,
+      "text": "+(20-29) to maximum Life",
+      "tags": ["resource", "life"],
+      "stats": [
+        {
+          "id": "base_maximum_life",
+          "min": 20,
+          "max": 29
+        }
+      ],
+      "spawn": [
+        {
+          "tag": "body_armour",
+          "weight": 1
+        },
+        {
+          "tag": "shield",
+          "weight": 1
+        },
+        {
+          "tag": "helmet",
+          "weight": 1
+        },
+        {
+          "tag": "gloves",
+          "weight": 1
+        },
+        {
+          "tag": "boots",
+          "weight": 1
+        },
+        {
+          "tag": "belt",
+          "weight": 1
+        },
+        {
+          "tag": "amulet",
+          "weight": 1
+        },
+        {
+          "tag": "ring",
+          "weight": 1
+        }
+      ]
+    },
+    {
+      "id": "IncreasedLife3",
+      "name": "Sanguine",
+      "affix": "prefix",
+      "family": "IncreasedLife",
+      "groups": ["IncreasedLife"],
+      "level": 16,
+      "text": "+(30-39) to maximum Life",
+      "tags": ["resource", "life"],
+      "stats": [
+        {
+          "id": "base_maximum_life",
+          "min": 30,
+          "max": 39
+        }
+      ],
+      "spawn": [
+        {
+          "tag": "body_armour",
+          "weight": 1
+        },
+        {
+          "tag": "shield",
+          "weight": 1
+        },
+        {
+          "tag": "helmet",
+          "weight": 1
+        },
+        {
+          "tag": "gloves",
+          "weight": 1
+        },
+        {
+          "tag": "boots",
+          "weight": 1
+        },
+        {
+          "tag": "belt",
+          "weight": 1
+        },
+        {
+          "tag": "amulet",
+          "weight": 1
+        },
+        {
+          "tag": "ring",
+          "weight": 1
+        }
+      ]
+    },
+    {
+      "id": "IncreasedLife4",
+      "name": "Stalwart",
+      "affix": "prefix",
+      "family": "IncreasedLife",
+      "groups": ["IncreasedLife"],
+      "level": 24,
+      "text": "+(40-59) to maximum Life",
+      "tags": ["resource", "life"],
+      "stats": [
+        {
+          "id": "base_maximum_life",
+          "min": 40,
+          "max": 59
+        }
+      ],
+      "spawn": [
+        {
+          "tag": "body_armour",
+          "weight": 1
+        },
+        {
+          "tag": "shield",
+          "weight": 1
+        },
+        {
+          "tag": "helmet",
+          "weight": 1
+        },
+        {
+          "tag": "gloves",
+          "weight": 1
+        },
+        {
+          "tag": "boots",
+          "weight": 1
+        },
+        {
+          "tag": "belt",
+          "weight": 1
+        },
+        {
+          "tag": "amulet",
+          "weight": 1
+        },
+        {
+          "tag": "ring",
+          "weight": 1
+        }
+      ]
+    },
+    {
+      "id": "IncreasedLife5",
+      "name": "Stout",
+      "affix": "prefix",
+      "family": "IncreasedLife",
+      "groups": ["IncreasedLife"],
+      "level": 33,
+      "text": "+(60-79) to maximum Life",
+      "tags": ["resource", "life"],
+      "stats": [
+        {
+          "id": "base_maximum_life",
+          "min": 60,
+          "max": 79
+        }
+      ],
+      "spawn": [
+        {
+          "tag": "body_armour",
+          "weight": 1
+        },
+        {
+          "tag": "shield",
+          "weight": 1
+        },
+        {
+          "tag": "helmet",
+          "weight": 1
+        },
+        {
+          "tag": "gloves",
+          "weight": 1
+        },
+        {
+          "tag": "boots",
+          "weight": 1
+        },
+        {
+          "tag": "belt",
+          "weight": 1
+        },
+        {
+          "tag": "amulet",
+          "weight": 1
+        },
+        {
+          "tag": "ring",
+          "weight": 1
+        }
+      ]
+    },
+    {
+      "id": "IncreasedLife6",
+      "name": "Robust",
+      "affix": "prefix",
+      "family": "IncreasedLife",
+      "groups": ["IncreasedLife"],
+      "level": 38,
+      "text": "+(80-99) to maximum Life",
+      "tags": ["resource", "life"],
+      "stats": [
+        {
+          "id": "base_maximum_life",
+          "min": 80,
+          "max": 99
+        }
+      ],
+      "spawn": [
+        {
+          "tag": "body_armour",
+          "weight": 1
+        },
+        {
+          "tag": "shield",
+          "weight": 1
+        },
+        {
+          "tag": "helmet",
+          "weight": 1
+        },
+        {
+          "tag": "gloves",
+          "weight": 1
+        },
+        {
+          "tag": "boots",
+          "weight": 1
+        },
+        {
+          "tag": "belt",
+          "weight": 1
+        },
+        {
+          "tag": "amulet",
+          "weight": 1
+        },
+        {
+          "tag": "ring",
+          "weight": 1
+        }
+      ]
+    },
+    {
+      "id": "IncreasedLife7",
+      "name": "Rotund",
+      "affix": "prefix",
+      "family": "IncreasedLife",
+      "groups": ["IncreasedLife"],
+      "level": 46,
+      "text": "+(100-119) to maximum Life",
+      "tags": ["resource", "life"],
+      "stats": [
+        {
+          "id": "base_maximum_life",
+          "min": 100,
+          "max": 119
+        }
+      ],
+      "spawn": [
+        {
+          "tag": "body_armour",
+          "weight": 1
+        },
+        {
+          "tag": "shield",
+          "weight": 1
+        },
+        {
+          "tag": "helmet",
+          "weight": 1
+        },
+        {
+          "tag": "gloves",
+          "weight": 1
+        },
+        {
+          "tag": "boots",
+          "weight": 1
+        },
+        {
+          "tag": "belt",
+          "weight": 1
+        },
+        {
+          "tag": "amulet",
+          "weight": 1
+        },
+        {
+          "tag": "ring",
+          "weight": 1
+        }
+      ]
+    },
+    {
+      "id": "IncreasedLife8",
+      "name": "Virile",
+      "affix": "prefix",
+      "family": "IncreasedLife",
+      "groups": ["IncreasedLife"],
+      "level": 54,
+      "text": "+(120-139) to maximum Life",
+      "tags": ["resource", "life"],
+      "stats": [
+        {
+          "id": "base_maximum_life",
+          "min": 120,
+          "max": 139
+        }
+      ],
+      "spawn": [
+        {
+          "tag": "body_armour",
+          "weight": 1
+        },
+        {
+          "tag": "shield",
+          "weight": 1
+        },
+        {
+          "tag": "helmet",
+          "weight": 1
+        },
+        {
+          "tag": "gloves",
+          "weight": 1
+        },
+        {
+          "tag": "boots",
+          "weight": 1
+        },
+        {
+          "tag": "belt",
+          "weight": 1
+        },
+        {
+          "tag": "amulet",
+          "weight": 1
+        },
+        {
+          "tag": "ring",
+          "weight": 1
+        }
+      ]
+    },
+    {
+      "id": "IncreasedMana1",
+      "name": "Beryl",
+      "affix": "prefix",
+      "family": "IncreasedMana",
+      "groups": ["IncreasedMana"],
+      "level": 1,
+      "text": "+(10-14) to maximum Mana",
+      "tags": ["resource", "mana"],
+      "stats": [
+        {
+          "id": "base_maximum_mana",
+          "min": 10,
+          "max": 14
+        }
+      ],
+      "spawn": [
+        {
+          "tag": "ring",
+          "weight": 1
+        },
+        {
+          "tag": "amulet",
+          "weight": 1
+        },
+        {
+          "tag": "belt",
+          "weight": 1
+        },
+        {
+          "tag": "helmet",
+          "weight": 1
+        },
+        {
+          "tag": "gloves",
+          "weight": 1
+        },
+        {
+          "tag": "boots",
+          "weight": 1
+        },
+        {
+          "tag": "focus",
+          "weight": 1
+        },
+        {
+          "tag": "sceptre",
+          "weight": 1
+        },
+        {
+          "tag": "wand",
+          "weight": 1
+        }
+      ]
+    },
+    {
+      "id": "IncreasedMana2",
+      "name": "Cobalt",
+      "affix": "prefix",
+      "family": "IncreasedMana",
+      "groups": ["IncreasedMana"],
+      "level": 6,
+      "text": "+(15-24) to maximum Mana",
+      "tags": ["resource", "mana"],
+      "stats": [
+        {
+          "id": "base_maximum_mana",
+          "min": 15,
+          "max": 24
+        }
+      ],
+      "spawn": [
+        {
+          "tag": "ring",
+          "weight": 1
+        },
+        {
+          "tag": "amulet",
+          "weight": 1
+        },
+        {
+          "tag": "belt",
+          "weight": 1
+        },
+        {
+          "tag": "helmet",
+          "weight": 1
+        },
+        {
+          "tag": "gloves",
+          "weight": 1
+        },
+        {
+          "tag": "boots",
+          "weight": 1
+        },
+        {
+          "tag": "focus",
+          "weight": 1
+        },
+        {
+          "tag": "sceptre",
+          "weight": 1
+        },
+        {
+          "tag": "wand",
+          "weight": 1
+        }
+      ]
+    },
+    {
+      "id": "IncreasedMana3",
+      "name": "Azure",
+      "affix": "prefix",
+      "family": "IncreasedMana",
+      "groups": ["IncreasedMana"],
+      "level": 16,
+      "text": "+(25-34) to maximum Mana",
+      "tags": ["resource", "mana"],
+      "stats": [
+        {
+          "id": "base_maximum_mana",
+          "min": 25,
+          "max": 34
+        }
+      ],
+      "spawn": [
+        {
+          "tag": "ring",
+          "weight": 1
+        },
+        {
+          "tag": "amulet",
+          "weight": 1
+        },
+        {
+          "tag": "belt",
+          "weight": 1
+        },
+        {
+          "tag": "helmet",
+          "weight": 1
+        },
+        {
+          "tag": "gloves",
+          "weight": 1
+        },
+        {
+          "tag": "boots",
+          "weight": 1
+        },
+        {
+          "tag": "focus",
+          "weight": 1
+        },
+        {
+          "tag": "sceptre",
+          "weight": 1
+        },
+        {
+          "tag": "wand",
+          "weight": 1
+        }
+      ]
+    },
+    {
+      "id": "IncreasedMana4",
+      "name": "Teal",
+      "affix": "prefix",
+      "family": "IncreasedMana",
+      "groups": ["IncreasedMana"],
+      "level": 25,
+      "text": "+(35-54) to maximum Mana",
+      "tags": ["resource", "mana"],
+      "stats": [
+        {
+          "id": "base_maximum_mana",
+          "min": 35,
+          "max": 54
+        }
+      ],
+      "spawn": [
+        {
+          "tag": "ring",
+          "weight": 1
+        },
+        {
+          "tag": "amulet",
+          "weight": 1
+        },
+        {
+          "tag": "belt",
+          "weight": 1
+        },
+        {
+          "tag": "helmet",
+          "weight": 1
+        },
+        {
+          "tag": "gloves",
+          "weight": 1
+        },
+        {
+          "tag": "boots",
+          "weight": 1
+        },
+        {
+          "tag": "focus",
+          "weight": 1
+        },
+        {
+          "tag": "sceptre",
+          "weight": 1
+        },
+        {
+          "tag": "wand",
+          "weight": 1
+        }
+      ]
+    },
+    {
+      "id": "IncreasedMana5",
+      "name": "Cerulean",
+      "affix": "prefix",
+      "family": "IncreasedMana",
+      "groups": ["IncreasedMana"],
+      "level": 33,
+      "text": "+(55-64) to maximum Mana",
+      "tags": ["resource", "mana"],
+      "stats": [
+        {
+          "id": "base_maximum_mana",
+          "min": 55,
+          "max": 64
+        }
+      ],
+      "spawn": [
+        {
+          "tag": "ring",
+          "weight": 1
+        },
+        {
+          "tag": "amulet",
+          "weight": 1
+        },
+        {
+          "tag": "belt",
+          "weight": 1
+        },
+        {
+          "tag": "helmet",
+          "weight": 1
+        },
+        {
+          "tag": "gloves",
+          "weight": 1
+        },
+        {
+          "tag": "boots",
+          "weight": 1
+        },
+        {
+          "tag": "focus",
+          "weight": 1
+        },
+        {
+          "tag": "sceptre",
+          "weight": 1
+        },
+        {
+          "tag": "wand",
+          "weight": 1
+        }
+      ]
+    },
+    {
+      "id": "IncreasedMana6",
+      "name": "Aqua",
+      "affix": "prefix",
+      "family": "IncreasedMana",
+      "groups": ["IncreasedMana"],
+      "level": 38,
+      "text": "+(65-79) to maximum Mana",
+      "tags": ["resource", "mana"],
+      "stats": [
+        {
+          "id": "base_maximum_mana",
+          "min": 65,
+          "max": 79
+        }
+      ],
+      "spawn": [
+        {
+          "tag": "ring",
+          "weight": 1
+        },
+        {
+          "tag": "amulet",
+          "weight": 1
+        },
+        {
+          "tag": "belt",
+          "weight": 1
+        },
+        {
+          "tag": "helmet",
+          "weight": 1
+        },
+        {
+          "tag": "gloves",
+          "weight": 1
+        },
+        {
+          "tag": "boots",
+          "weight": 1
+        },
+        {
+          "tag": "focus",
+          "weight": 1
+        },
+        {
+          "tag": "sceptre",
+          "weight": 1
+        },
+        {
+          "tag": "wand",
+          "weight": 1
+        }
+      ]
+    },
+    {
+      "id": "IncreasedMana7",
+      "name": "Opalescent",
+      "affix": "prefix",
+      "family": "IncreasedMana",
+      "groups": ["IncreasedMana"],
+      "level": 46,
+      "text": "+(80-89) to maximum Mana",
+      "tags": ["resource", "mana"],
+      "stats": [
+        {
+          "id": "base_maximum_mana",
+          "min": 80,
+          "max": 89
+        }
+      ],
+      "spawn": [
+        {
+          "tag": "ring",
+          "weight": 1
+        },
+        {
+          "tag": "amulet",
+          "weight": 1
+        },
+        {
+          "tag": "belt",
+          "weight": 1
+        },
+        {
+          "tag": "helmet",
+          "weight": 1
+        },
+        {
+          "tag": "gloves",
+          "weight": 1
+        },
+        {
+          "tag": "boots",
+          "weight": 1
+        },
+        {
+          "tag": "focus",
+          "weight": 1
+        },
+        {
+          "tag": "sceptre",
+          "weight": 1
+        },
+        {
+          "tag": "wand",
+          "weight": 1
+        }
+      ]
+    },
+    {
+      "id": "IncreasedMana8",
+      "name": "Gentian",
+      "affix": "prefix",
+      "family": "IncreasedMana",
+      "groups": ["IncreasedMana"],
+      "level": 54,
+      "text": "+(90-104) to maximum Mana",
+      "tags": ["resource", "mana"],
+      "stats": [
+        {
+          "id": "base_maximum_mana",
+          "min": 90,
+          "max": 104
+        }
+      ],
+      "spawn": [
+        {
+          "tag": "ring",
+          "weight": 1
+        },
+        {
+          "tag": "amulet",
+          "weight": 1
+        },
+        {
+          "tag": "belt",
+          "weight": 1
+        },
+        {
+          "tag": "helmet",
+          "weight": 1
+        },
+        {
+          "tag": "gloves",
+          "weight": 1
+        },
+        {
+          "tag": "boots",
+          "weight": 1
+        },
+        {
+          "tag": "focus",
+          "weight": 1
+        },
+        {
+          "tag": "sceptre",
+          "weight": 1
+        },
+        {
+          "tag": "wand",
+          "weight": 1
+        }
+      ]
+    },
+    {
+      "id": "IncreasedMana9",
+      "name": "Chalybeous",
+      "affix": "prefix",
+      "family": "IncreasedMana",
+      "groups": ["IncreasedMana"],
+      "level": 60,
+      "text": "+(105-124) to maximum Mana",
+      "tags": ["resource", "mana"],
+      "stats": [
+        {
+          "id": "base_maximum_mana",
+          "min": 105,
+          "max": 124
+        }
+      ],
+      "spawn": [
+        {
+          "tag": "ring",
+          "weight": 1
+        },
+        {
+          "tag": "amulet",
+          "weight": 1
+        },
+        {
+          "tag": "belt",
+          "weight": 1
+        },
+        {
+          "tag": "helmet",
+          "weight": 1
+        },
+        {
+          "tag": "gloves",
+          "weight": 1
+        },
+        {
+          "tag": "boots",
+          "weight": 1
+        },
+        {
+          "tag": "focus",
+          "weight": 1
+        },
+        {
+          "tag": "sceptre",
+          "weight": 1
+        },
+        {
+          "tag": "wand",
+          "weight": 1
+        }
+      ]
+    },
+    {
+      "id": "IncreasedMana10",
+      "name": "Mazarine",
+      "affix": "prefix",
+      "family": "IncreasedMana",
+      "groups": ["IncreasedMana"],
+      "level": 65,
+      "text": "+(125-149) to maximum Mana",
+      "tags": ["resource", "mana"],
+      "stats": [
+        {
+          "id": "base_maximum_mana",
+          "min": 125,
+          "max": 149
+        }
+      ],
+      "spawn": [
+        {
+          "tag": "ring",
+          "weight": 1
+        },
+        {
+          "tag": "amulet",
+          "weight": 1
+        },
+        {
+          "tag": "helmet",
+          "weight": 1
+        },
+        {
+          "tag": "focus",
+          "weight": 1
+        },
+        {
+          "tag": "sceptre",
+          "weight": 1
+        },
+        {
+          "tag": "wand",
+          "weight": 1
+        }
+      ]
+    },
+    {
+      "id": "IncreasedMana11",
+      "name": "Blue",
+      "affix": "prefix",
+      "family": "IncreasedMana",
+      "groups": ["IncreasedMana"],
+      "level": 70,
+      "text": "+(150-164) to maximum Mana",
+      "tags": ["resource", "mana"],
+      "stats": [
+        {
+          "id": "base_maximum_mana",
+          "min": 150,
+          "max": 164
+        }
+      ],
+      "spawn": [
+        {
+          "tag": "ring",
+          "weight": 1
+        },
+        {
+          "tag": "amulet",
+          "weight": 1
+        },
+        {
+          "tag": "focus",
+          "weight": 1
+        },
+        {
+          "tag": "sceptre",
+          "weight": 1
+        },
+        {
+          "tag": "wand",
+          "weight": 1
+        }
+      ]
+    },
+    {
+      "id": "IncreasedMana12",
+      "name": "Zaffre",
+      "affix": "prefix",
+      "family": "IncreasedMana",
+      "groups": ["IncreasedMana"],
+      "level": 75,
+      "text": "+(165-179) to maximum Mana",
+      "tags": ["resource", "mana"],
+      "stats": [
+        {
+          "id": "base_maximum_mana",
+          "min": 165,
+          "max": 179
+        }
+      ],
+      "spawn": [
+        {
+          "tag": "ring",
+          "weight": 1
+        },
+        {
+          "tag": "amulet",
+          "weight": 1
+        }
+      ]
+    },
+    {
+      "id": "Intelligence1",
+      "name": "of the Pupil",
+      "affix": "suffix",
+      "family": "Intelligence",
+      "groups": ["Intelligence"],
+      "level": 1,
+      "text": "+(5-8) to Intelligence",
+      "tags": ["attribute"],
+      "stats": [
+        {
+          "id": "additional_intelligence",
+          "min": 5,
+          "max": 8
+        }
+      ],
+      "spawn": [
+        {
+          "tag": "ring",
+          "weight": 1
+        },
+        {
+          "tag": "amulet",
+          "weight": 1
+        },
+        {
+          "tag": "helmet",
+          "weight": 1
+        },
+        {
+          "tag": "int_armour",
+          "weight": 1
+        },
+        {
+          "tag": "str_int_armour",
+          "weight": 1
+        },
+        {
+          "tag": "dex_int_armour",
+          "weight": 1
+        },
+        {
+          "tag": "str_dex_int_armour",
+          "weight": 1
+        },
+        {
+          "tag": "dagger",
+          "weight": 1
+        },
+        {
+          "tag": "warstaff",
+          "weight": 1
+        },
+        {
+          "tag": "flail",
+          "weight": 1
+        },
+        {
+          "tag": "wand",
+          "weight": 1
+        },
+        {
+          "tag": "staff",
+          "weight": 1
+        },
+        {
+          "tag": "sceptre",
+          "weight": 1
+        },
+        {
+          "tag": "trap",
+          "weight": 1
+        },
+        {
+          "tag": "talisman",
+          "weight": 1
+        }
+      ]
+    },
+    {
+      "id": "Intelligence2",
+      "name": "of the Student",
+      "affix": "suffix",
+      "family": "Intelligence",
+      "groups": ["Intelligence"],
+      "level": 11,
+      "text": "+(9-12) to Intelligence",
+      "tags": ["attribute"],
+      "stats": [
+        {
+          "id": "additional_intelligence",
+          "min": 9,
+          "max": 12
+        }
+      ],
+      "spawn": [
+        {
+          "tag": "ring",
+          "weight": 1
+        },
+        {
+          "tag": "amulet",
+          "weight": 1
+        },
+        {
+          "tag": "helmet",
+          "weight": 1
+        },
+        {
+          "tag": "int_armour",
+          "weight": 1
+        },
+        {
+          "tag": "str_int_armour",
+          "weight": 1
+        },
+        {
+          "tag": "dex_int_armour",
+          "weight": 1
+        },
+        {
+          "tag": "str_dex_int_armour",
+          "weight": 1
+        },
+        {
+          "tag": "dagger",
+          "weight": 1
+        },
+        {
+          "tag": "warstaff",
+          "weight": 1
+        },
+        {
+          "tag": "flail",
+          "weight": 1
+        },
+        {
+          "tag": "wand",
+          "weight": 1
+        },
+        {
+          "tag": "staff",
+          "weight": 1
+        },
+        {
+          "tag": "sceptre",
+          "weight": 1
+        },
+        {
+          "tag": "trap",
+          "weight": 1
+        },
+        {
+          "tag": "talisman",
+          "weight": 1
+        }
+      ]
+    },
+    {
+      "id": "Intelligence3",
+      "name": "of the Prodigy",
+      "affix": "suffix",
+      "family": "Intelligence",
+      "groups": ["Intelligence"],
+      "level": 22,
+      "text": "+(13-16) to Intelligence",
+      "tags": ["attribute"],
+      "stats": [
+        {
+          "id": "additional_intelligence",
+          "min": 13,
+          "max": 16
+        }
+      ],
+      "spawn": [
+        {
+          "tag": "ring",
+          "weight": 1
+        },
+        {
+          "tag": "amulet",
+          "weight": 1
+        },
+        {
+          "tag": "helmet",
+          "weight": 1
+        },
+        {
+          "tag": "int_armour",
+          "weight": 1
+        },
+        {
+          "tag": "str_int_armour",
+          "weight": 1
+        },
+        {
+          "tag": "dex_int_armour",
+          "weight": 1
+        },
+        {
+          "tag": "str_dex_int_armour",
+          "weight": 1
+        },
+        {
+          "tag": "dagger",
+          "weight": 1
+        },
+        {
+          "tag": "warstaff",
+          "weight": 1
+        },
+        {
+          "tag": "flail",
+          "weight": 1
+        },
+        {
+          "tag": "wand",
+          "weight": 1
+        },
+        {
+          "tag": "staff",
+          "weight": 1
+        },
+        {
+          "tag": "sceptre",
+          "weight": 1
+        },
+        {
+          "tag": "trap",
+          "weight": 1
+        },
+        {
+          "tag": "talisman",
+          "weight": 1
+        }
+      ]
+    },
+    {
+      "id": "Intelligence4",
+      "name": "of the Augur",
+      "affix": "suffix",
+      "family": "Intelligence",
+      "groups": ["Intelligence"],
+      "level": 33,
+      "text": "+(17-20) to Intelligence",
+      "tags": ["attribute"],
+      "stats": [
+        {
+          "id": "additional_intelligence",
+          "min": 17,
+          "max": 20
+        }
+      ],
+      "spawn": [
+        {
+          "tag": "ring",
+          "weight": 1
+        },
+        {
+          "tag": "amulet",
+          "weight": 1
+        },
+        {
+          "tag": "helmet",
+          "weight": 1
+        },
+        {
+          "tag": "int_armour",
+          "weight": 1
+        },
+        {
+          "tag": "str_int_armour",
+          "weight": 1
+        },
+        {
+          "tag": "dex_int_armour",
+          "weight": 1
+        },
+        {
+          "tag": "str_dex_int_armour",
+          "weight": 1
+        },
+        {
+          "tag": "dagger",
+          "weight": 1
+        },
+        {
+          "tag": "warstaff",
+          "weight": 1
+        },
+        {
+          "tag": "flail",
+          "weight": 1
+        },
+        {
+          "tag": "wand",
+          "weight": 1
+        },
+        {
+          "tag": "staff",
+          "weight": 1
+        },
+        {
+          "tag": "sceptre",
+          "weight": 1
+        },
+        {
+          "tag": "trap",
+          "weight": 1
+        },
+        {
+          "tag": "talisman",
+          "weight": 1
+        }
+      ]
+    },
+    {
+      "id": "Intelligence5",
+      "name": "of the Philosopher",
+      "affix": "suffix",
+      "family": "Intelligence",
+      "groups": ["Intelligence"],
+      "level": 44,
+      "text": "+(21-24) to Intelligence",
+      "tags": ["attribute"],
+      "stats": [
+        {
+          "id": "additional_intelligence",
+          "min": 21,
+          "max": 24
+        }
+      ],
+      "spawn": [
+        {
+          "tag": "ring",
+          "weight": 1
+        },
+        {
+          "tag": "amulet",
+          "weight": 1
+        },
+        {
+          "tag": "helmet",
+          "weight": 1
+        },
+        {
+          "tag": "int_armour",
+          "weight": 1
+        },
+        {
+          "tag": "str_int_armour",
+          "weight": 1
+        },
+        {
+          "tag": "dex_int_armour",
+          "weight": 1
+        },
+        {
+          "tag": "str_dex_int_armour",
+          "weight": 1
+        },
+        {
+          "tag": "dagger",
+          "weight": 1
+        },
+        {
+          "tag": "warstaff",
+          "weight": 1
+        },
+        {
+          "tag": "flail",
+          "weight": 1
+        },
+        {
+          "tag": "wand",
+          "weight": 1
+        },
+        {
+          "tag": "staff",
+          "weight": 1
+        },
+        {
+          "tag": "sceptre",
+          "weight": 1
+        },
+        {
+          "tag": "trap",
+          "weight": 1
+        },
+        {
+          "tag": "talisman",
+          "weight": 1
+        }
+      ]
+    },
+    {
+      "id": "Intelligence6",
+      "name": "of the Sage",
+      "affix": "suffix",
+      "family": "Intelligence",
+      "groups": ["Intelligence"],
+      "level": 55,
+      "text": "+(25-27) to Intelligence",
+      "tags": ["attribute"],
+      "stats": [
+        {
+          "id": "additional_intelligence",
+          "min": 25,
+          "max": 27
+        }
+      ],
+      "spawn": [
+        {
+          "tag": "ring",
+          "weight": 1
+        },
+        {
+          "tag": "amulet",
+          "weight": 1
+        },
+        {
+          "tag": "helmet",
+          "weight": 1
+        },
+        {
+          "tag": "int_armour",
+          "weight": 1
+        },
+        {
+          "tag": "str_int_armour",
+          "weight": 1
+        },
+        {
+          "tag": "dex_int_armour",
+          "weight": 1
+        },
+        {
+          "tag": "str_dex_int_armour",
+          "weight": 1
+        },
+        {
+          "tag": "dagger",
+          "weight": 1
+        },
+        {
+          "tag": "warstaff",
+          "weight": 1
+        },
+        {
+          "tag": "flail",
+          "weight": 1
+        },
+        {
+          "tag": "wand",
+          "weight": 1
+        },
+        {
+          "tag": "staff",
+          "weight": 1
+        },
+        {
+          "tag": "sceptre",
+          "weight": 1
+        },
+        {
+          "tag": "trap",
+          "weight": 1
+        },
+        {
+          "tag": "talisman",
+          "weight": 1
+        }
+      ]
+    },
+    {
+      "id": "Intelligence7",
+      "name": "of the Savant",
+      "affix": "suffix",
+      "family": "Intelligence",
+      "groups": ["Intelligence"],
+      "level": 66,
+      "text": "+(28-30) to Intelligence",
+      "tags": ["attribute"],
+      "stats": [
+        {
+          "id": "additional_intelligence",
+          "min": 28,
+          "max": 30
+        }
+      ],
+      "spawn": [
+        {
+          "tag": "ring",
+          "weight": 1
+        },
+        {
+          "tag": "amulet",
+          "weight": 1
+        },
+        {
+          "tag": "helmet",
+          "weight": 1
+        },
+        {
+          "tag": "int_armour",
+          "weight": 1
+        },
+        {
+          "tag": "str_int_armour",
+          "weight": 1
+        },
+        {
+          "tag": "dex_int_armour",
+          "weight": 1
+        },
+        {
+          "tag": "str_dex_int_armour",
+          "weight": 1
+        },
+        {
+          "tag": "dagger",
+          "weight": 1
+        },
+        {
+          "tag": "warstaff",
+          "weight": 1
+        },
+        {
+          "tag": "flail",
+          "weight": 1
+        },
+        {
+          "tag": "wand",
+          "weight": 1
+        },
+        {
+          "tag": "staff",
+          "weight": 1
+        },
+        {
+          "tag": "sceptre",
+          "weight": 1
+        },
+        {
+          "tag": "trap",
+          "weight": 1
+        },
+        {
+          "tag": "talisman",
+          "weight": 1
+        }
+      ]
+    },
+    {
+      "id": "Intelligence8",
+      "name": "of the Virtuoso",
+      "affix": "suffix",
+      "family": "Intelligence",
+      "groups": ["Intelligence"],
+      "level": 74,
+      "text": "+(31-33) to Intelligence",
+      "tags": ["attribute"],
+      "stats": [
+        {
+          "id": "additional_intelligence",
+          "min": 31,
+          "max": 33
+        }
+      ],
+      "spawn": [
+        {
+          "tag": "ring",
+          "weight": 1
+        },
+        {
+          "tag": "amulet",
+          "weight": 1
+        },
+        {
+          "tag": "helmet",
+          "weight": 1
+        },
+        {
+          "tag": "int_armour",
+          "weight": 1
+        },
+        {
+          "tag": "str_int_armour",
+          "weight": 1
+        },
+        {
+          "tag": "dex_int_armour",
+          "weight": 1
+        },
+        {
+          "tag": "str_dex_int_armour",
+          "weight": 1
+        },
+        {
+          "tag": "dagger",
+          "weight": 1
+        },
+        {
+          "tag": "warstaff",
+          "weight": 1
+        },
+        {
+          "tag": "flail",
+          "weight": 1
+        },
+        {
+          "tag": "wand",
+          "weight": 1
+        },
+        {
+          "tag": "staff",
+          "weight": 1
+        },
+        {
+          "tag": "sceptre",
+          "weight": 1
+        },
+        {
+          "tag": "trap",
+          "weight": 1
+        },
+        {
+          "tag": "talisman",
+          "weight": 1
+        }
+      ]
+    },
+    {
+      "id": "ItemFoundRarityIncrease1",
+      "name": "of Plunder",
+      "affix": "suffix",
+      "family": "ItemFoundRarityIncrease",
+      "groups": ["ItemFoundRarityIncrease"],
+      "level": 3,
+      "text": "(6-10)% increased Rarity of Items found",
+      "tags": ["drop"],
+      "stats": [
+        {
+          "id": "base_item_found_rarity_+%",
+          "min": 6,
+          "max": 10
+        }
+      ],
+      "spawn": [
+        {
+          "tag": "ring",
+          "weight": 1
+        },
+        {
+          "tag": "amulet",
+          "weight": 1
+        },
+        {
+          "tag": "gloves",
+          "weight": 1
+        },
+        {
+          "tag": "boots",
+          "weight": 1
+        },
+        {
+          "tag": "helmet",
+          "weight": 1
+        }
+      ]
+    },
+    {
+      "id": "ItemFoundRarityIncrease2",
+      "name": "of Raiding",
+      "affix": "suffix",
+      "family": "ItemFoundRarityIncrease",
+      "groups": ["ItemFoundRarityIncrease"],
+      "level": 24,
+      "text": "(11-14)% increased Rarity of Items found",
+      "tags": ["drop"],
+      "stats": [
+        {
+          "id": "base_item_found_rarity_+%",
+          "min": 11,
+          "max": 14
+        }
+      ],
+      "spawn": [
+        {
+          "tag": "ring",
+          "weight": 1
+        },
+        {
+          "tag": "amulet",
+          "weight": 1
+        },
+        {
+          "tag": "gloves",
+          "weight": 1
+        },
+        {
+          "tag": "boots",
+          "weight": 1
+        },
+        {
+          "tag": "helmet",
+          "weight": 1
+        }
+      ]
+    },
+    {
+      "id": "ItemFoundRarityIncrease3",
+      "name": "of Archaeology",
+      "affix": "suffix",
+      "family": "ItemFoundRarityIncrease",
+      "groups": ["ItemFoundRarityIncrease"],
+      "level": 40,
+      "text": "(15-18)% increased Rarity of Items found",
+      "tags": ["drop"],
+      "stats": [
+        {
+          "id": "base_item_found_rarity_+%",
+          "min": 15,
+          "max": 18
+        }
+      ],
+      "spawn": [
+        {
+          "tag": "ring",
+          "weight": 1
+        },
+        {
+          "tag": "amulet",
+          "weight": 1
+        },
+        {
+          "tag": "gloves",
+          "weight": 1
+        },
+        {
+          "tag": "boots",
+          "weight": 1
+        },
+        {
+          "tag": "helmet",
+          "weight": 1
+        }
+      ]
+    },
+    {
+      "id": "ItemFoundRarityIncreasePrefix1",
+      "name": "Magpie&#039;s",
+      "affix": "prefix",
+      "family": "ItemFoundRarityIncreasePrefix",
+      "groups": ["ItemFoundRarityIncreasePrefix"],
+      "level": 10,
+      "text": "(8-11)% increased Rarity of Items found",
+      "tags": ["drop"],
+      "stats": [
+        {
+          "id": "base_item_found_rarity_+%",
+          "min": 8,
+          "max": 11
+        }
+      ],
+      "spawn": [
+        {
+          "tag": "ring",
+          "weight": 1
+        },
+        {
+          "tag": "amulet",
+          "weight": 1
+        },
+        {
+          "tag": "helmet",
+          "weight": 1
+        }
+      ]
+    },
+    {
+      "id": "ItemFoundRarityIncreasePrefix2",
+      "name": "Collector&#039;s",
+      "affix": "prefix",
+      "family": "ItemFoundRarityIncreasePrefix",
+      "groups": ["ItemFoundRarityIncreasePrefix"],
+      "level": 29,
+      "text": "(12-15)% increased Rarity of Items found",
+      "tags": ["drop"],
+      "stats": [
+        {
+          "id": "base_item_found_rarity_+%",
+          "min": 12,
+          "max": 15
+        }
+      ],
+      "spawn": [
+        {
+          "tag": "ring",
+          "weight": 1
+        },
+        {
+          "tag": "amulet",
+          "weight": 1
+        },
+        {
+          "tag": "helmet",
+          "weight": 1
+        }
+      ]
+    },
+    {
+      "id": "ItemFoundRarityIncreasePrefix3",
+      "name": "Hoarder&#039;s",
+      "affix": "prefix",
+      "family": "ItemFoundRarityIncreasePrefix",
+      "groups": ["ItemFoundRarityIncreasePrefix"],
+      "level": 47,
+      "text": "(16-19)% increased Rarity of Items found",
+      "tags": ["drop"],
+      "stats": [
+        {
+          "id": "base_item_found_rarity_+%",
+          "min": 16,
+          "max": 19
+        }
+      ],
+      "spawn": [
+        {
+          "tag": "ring",
+          "weight": 1
+        },
+        {
+          "tag": "amulet",
+          "weight": 1
+        },
+        {
+          "tag": "helmet",
+          "weight": 1
+        }
+      ]
+    },
+    {
+      "id": "LifeGainedFromEnemyDeath1",
+      "name": "of Success",
+      "affix": "suffix",
+      "family": "LifeGainedFromEnemyDeath",
+      "groups": ["LifeGainedFromEnemyDeath"],
+      "level": 1,
+      "text": "Gain (4-6) Life per enemy killed",
+      "tags": ["resource", "life"],
+      "stats": [
+        {
+          "id": "base_life_gained_on_enemy_death",
+          "min": 4,
+          "max": 6
+        }
+      ],
+      "spawn": [
+        {
+          "tag": "weapon",
+          "weight": 1
+        },
+        {
+          "tag": "wand",
+          "weight": 1
+        },
+        {
+          "tag": "staff",
+          "weight": 1
+        },
+        {
+          "tag": "ring",
+          "weight": 1
+        },
+        {
+          "tag": "gloves",
+          "weight": 1
+        },
+        {
+          "tag": "quiver",
+          "weight": 1
+        }
+      ]
+    },
+    {
+      "id": "LifeGainedFromEnemyDeath2",
+      "name": "of Victory",
+      "affix": "suffix",
+      "family": "LifeGainedFromEnemyDeath",
+      "groups": ["LifeGainedFromEnemyDeath"],
+      "level": 11,
+      "text": "Gain (7-9) Life per enemy killed",
+      "tags": ["resource", "life"],
+      "stats": [
+        {
+          "id": "base_life_gained_on_enemy_death",
+          "min": 7,
+          "max": 9
+        }
+      ],
+      "spawn": [
+        {
+          "tag": "weapon",
+          "weight": 1
+        },
+        {
+          "tag": "wand",
+          "weight": 1
+        },
+        {
+          "tag": "staff",
+          "weight": 1
+        },
+        {
+          "tag": "ring",
+          "weight": 1
+        },
+        {
+          "tag": "gloves",
+          "weight": 1
+        },
+        {
+          "tag": "quiver",
+          "weight": 1
+        }
+      ]
+    },
+    {
+      "id": "LifeGainedFromEnemyDeath3",
+      "name": "of Triumph",
+      "affix": "suffix",
+      "family": "LifeGainedFromEnemyDeath",
+      "groups": ["LifeGainedFromEnemyDeath"],
+      "level": 22,
+      "text": "Gain (10-18) Life per enemy killed",
+      "tags": ["resource", "life"],
+      "stats": [
+        {
+          "id": "base_life_gained_on_enemy_death",
+          "min": 10,
+          "max": 18
+        }
+      ],
+      "spawn": [
+        {
+          "tag": "weapon",
+          "weight": 1
+        },
+        {
+          "tag": "wand",
+          "weight": 1
+        },
+        {
+          "tag": "staff",
+          "weight": 1
+        },
+        {
+          "tag": "ring",
+          "weight": 1
+        },
+        {
+          "tag": "gloves",
+          "weight": 1
+        },
+        {
+          "tag": "quiver",
+          "weight": 1
+        }
+      ]
+    },
+    {
+      "id": "LifeGainedFromEnemyDeath4",
+      "name": "of Conquest",
+      "affix": "suffix",
+      "family": "LifeGainedFromEnemyDeath",
+      "groups": ["LifeGainedFromEnemyDeath"],
+      "level": 33,
+      "text": "Gain (19-28) Life per enemy killed",
+      "tags": ["resource", "life"],
+      "stats": [
+        {
+          "id": "base_life_gained_on_enemy_death",
+          "min": 19,
+          "max": 28
+        }
+      ],
+      "spawn": [
+        {
+          "tag": "weapon",
+          "weight": 1
+        },
+        {
+          "tag": "wand",
+          "weight": 1
+        },
+        {
+          "tag": "staff",
+          "weight": 1
+        },
+        {
+          "tag": "ring",
+          "weight": 1
+        },
+        {
+          "tag": "gloves",
+          "weight": 1
+        },
+        {
+          "tag": "quiver",
+          "weight": 1
+        }
+      ]
+    },
+    {
+      "id": "LifeGainedFromEnemyDeath5",
+      "name": "of Vanquishing",
+      "affix": "suffix",
+      "family": "LifeGainedFromEnemyDeath",
+      "groups": ["LifeGainedFromEnemyDeath"],
+      "level": 44,
+      "text": "Gain (29-40) Life per enemy killed",
+      "tags": ["resource", "life"],
+      "stats": [
+        {
+          "id": "base_life_gained_on_enemy_death",
+          "min": 29,
+          "max": 40
+        }
+      ],
+      "spawn": [
+        {
+          "tag": "weapon",
+          "weight": 1
+        },
+        {
+          "tag": "wand",
+          "weight": 1
+        },
+        {
+          "tag": "staff",
+          "weight": 1
+        },
+        {
+          "tag": "ring",
+          "weight": 1
+        },
+        {
+          "tag": "gloves",
+          "weight": 1
+        },
+        {
+          "tag": "quiver",
+          "weight": 1
+        }
+      ]
+    },
+    {
+      "id": "LifeGainedFromEnemyDeath6",
+      "name": "of Valour",
+      "affix": "suffix",
+      "family": "LifeGainedFromEnemyDeath",
+      "groups": ["LifeGainedFromEnemyDeath"],
+      "level": 55,
+      "text": "Gain (41-53) Life per enemy killed",
+      "tags": ["resource", "life"],
+      "stats": [
+        {
+          "id": "base_life_gained_on_enemy_death",
+          "min": 41,
+          "max": 53
+        }
+      ],
+      "spawn": [
+        {
+          "tag": "weapon",
+          "weight": 1
+        },
+        {
+          "tag": "wand",
+          "weight": 1
+        },
+        {
+          "tag": "staff",
+          "weight": 1
+        },
+        {
+          "tag": "ring",
+          "weight": 1
+        },
+        {
+          "tag": "gloves",
+          "weight": 1
+        },
+        {
+          "tag": "quiver",
+          "weight": 1
+        }
+      ]
+    },
+    {
+      "id": "LifeLeech2",
+      "name": "of the Locust",
+      "affix": "suffix",
+      "family": "LifeLeechPermyriad",
+      "groups": ["LifeLeech"],
+      "level": 21,
+      "text": "Leech (6-6.9)% of Physical Attack Damage as Life",
+      "tags": ["resource", "life", "physical", "attack"],
+      "stats": [
+        {
+          "id": "base_life_leech_from_physical_attack_damage_permyriad",
+          "min": 600,
+          "max": 690
+        }
+      ],
+      "spawn": [
+        {
+          "tag": "gloves",
+          "weight": 1
+        },
+        {
+          "tag": "ring",
+          "weight": 1
+        }
+      ]
+    },
+    {
+      "id": "LifeLeech3",
+      "name": "of the Remora",
+      "affix": "suffix",
+      "family": "LifeLeechPermyriad",
+      "groups": ["LifeLeech"],
+      "level": 38,
+      "text": "Leech (7-7.9)% of Physical Attack Damage as Life",
+      "tags": ["resource", "life", "physical", "attack"],
+      "stats": [
+        {
+          "id": "base_life_leech_from_physical_attack_damage_permyriad",
+          "min": 700,
+          "max": 790
+        }
+      ],
+      "spawn": [
+        {
+          "tag": "gloves",
+          "weight": 1
+        },
+        {
+          "tag": "ring",
+          "weight": 1
+        }
+      ]
+    },
+    {
+      "id": "LifeRegeneration1",
+      "name": "of the Newt",
+      "affix": "suffix",
+      "family": "LifeRegeneration",
+      "groups": ["LifeRegeneration"],
+      "level": 1,
+      "text": "(1-2) Life Regeneration per second",
+      "tags": ["flat_life_regen", "resource", "life"],
+      "stats": [
+        {
+          "id": "base_life_regeneration_rate_per_minute",
+          "min": 60,
+          "max": 120
+        }
+      ],
+      "spawn": [
+        {
+          "tag": "body_armour",
+          "weight": 1
+        },
+        {
+          "tag": "helmet",
+          "weight": 1
+        },
+        {
+          "tag": "boots",
+          "weight": 1
+        },
+        {
+          "tag": "belt",
+          "weight": 1
+        },
+        {
+          "tag": "amulet",
+          "weight": 1
+        },
+        {
+          "tag": "ring",
+          "weight": 1
+        }
+      ]
+    },
+    {
+      "id": "LifeRegeneration2",
+      "name": "of the Lizard",
+      "affix": "suffix",
+      "family": "LifeRegeneration",
+      "groups": ["LifeRegeneration"],
+      "level": 5,
+      "text": "(2.1-3) Life Regeneration per second",
+      "tags": ["flat_life_regen", "resource", "life"],
+      "stats": [
+        {
+          "id": "base_life_regeneration_rate_per_minute",
+          "min": 126,
+          "max": 180
+        }
+      ],
+      "spawn": [
+        {
+          "tag": "body_armour",
+          "weight": 1
+        },
+        {
+          "tag": "helmet",
+          "weight": 1
+        },
+        {
+          "tag": "boots",
+          "weight": 1
+        },
+        {
+          "tag": "belt",
+          "weight": 1
+        },
+        {
+          "tag": "amulet",
+          "weight": 1
+        },
+        {
+          "tag": "ring",
+          "weight": 1
+        }
+      ]
+    },
+    {
+      "id": "LifeRegeneration3",
+      "name": "of the Flatworm",
+      "affix": "suffix",
+      "family": "LifeRegeneration",
+      "groups": ["LifeRegeneration"],
+      "level": 11,
+      "text": "(3.1-4) Life Regeneration per second",
+      "tags": ["flat_life_regen", "resource", "life"],
+      "stats": [
+        {
+          "id": "base_life_regeneration_rate_per_minute",
+          "min": 186,
+          "max": 240
+        }
+      ],
+      "spawn": [
+        {
+          "tag": "body_armour",
+          "weight": 1
+        },
+        {
+          "tag": "helmet",
+          "weight": 1
+        },
+        {
+          "tag": "boots",
+          "weight": 1
+        },
+        {
+          "tag": "belt",
+          "weight": 1
+        },
+        {
+          "tag": "amulet",
+          "weight": 1
+        },
+        {
+          "tag": "ring",
+          "weight": 1
+        }
+      ]
+    },
+    {
+      "id": "LifeRegeneration4",
+      "name": "of the Starfish",
+      "affix": "suffix",
+      "family": "LifeRegeneration",
+      "groups": ["LifeRegeneration"],
+      "level": 17,
+      "text": "(4.1-6) Life Regeneration per second",
+      "tags": ["flat_life_regen", "resource", "life"],
+      "stats": [
+        {
+          "id": "base_life_regeneration_rate_per_minute",
+          "min": 246,
+          "max": 360
+        }
+      ],
+      "spawn": [
+        {
+          "tag": "body_armour",
+          "weight": 1
+        },
+        {
+          "tag": "helmet",
+          "weight": 1
+        },
+        {
+          "tag": "boots",
+          "weight": 1
+        },
+        {
+          "tag": "belt",
+          "weight": 1
+        },
+        {
+          "tag": "amulet",
+          "weight": 1
+        },
+        {
+          "tag": "ring",
+          "weight": 1
+        }
+      ]
+    },
+    {
+      "id": "LifeRegeneration5",
+      "name": "of the Hydra",
+      "affix": "suffix",
+      "family": "LifeRegeneration",
+      "groups": ["LifeRegeneration"],
+      "level": 26,
+      "text": "(6.1-9) Life Regeneration per second",
+      "tags": ["flat_life_regen", "resource", "life"],
+      "stats": [
+        {
+          "id": "base_life_regeneration_rate_per_minute",
+          "min": 366,
+          "max": 540
+        }
+      ],
+      "spawn": [
+        {
+          "tag": "body_armour",
+          "weight": 1
+        },
+        {
+          "tag": "helmet",
+          "weight": 1
+        },
+        {
+          "tag": "boots",
+          "weight": 1
+        },
+        {
+          "tag": "belt",
+          "weight": 1
+        },
+        {
+          "tag": "amulet",
+          "weight": 1
+        },
+        {
+          "tag": "ring",
+          "weight": 1
+        }
+      ]
+    },
+    {
+      "id": "LifeRegeneration6",
+      "name": "of the Troll",
+      "affix": "suffix",
+      "family": "LifeRegeneration",
+      "groups": ["LifeRegeneration"],
+      "level": 35,
+      "text": "(9.1-13) Life Regeneration per second",
+      "tags": ["flat_life_regen", "resource", "life"],
+      "stats": [
+        {
+          "id": "base_life_regeneration_rate_per_minute",
+          "min": 546,
+          "max": 780
+        }
+      ],
+      "spawn": [
+        {
+          "tag": "body_armour",
+          "weight": 1
+        },
+        {
+          "tag": "helmet",
+          "weight": 1
+        },
+        {
+          "tag": "boots",
+          "weight": 1
+        },
+        {
+          "tag": "belt",
+          "weight": 1
+        },
+        {
+          "tag": "amulet",
+          "weight": 1
+        },
+        {
+          "tag": "ring",
+          "weight": 1
+        }
+      ]
+    },
+    {
+      "id": "LifeRegeneration7",
+      "name": "of Convalescence",
+      "affix": "suffix",
+      "family": "LifeRegeneration",
+      "groups": ["LifeRegeneration"],
+      "level": 47,
+      "text": "(13.1-18) Life Regeneration per second",
+      "tags": ["flat_life_regen", "resource", "life"],
+      "stats": [
+        {
+          "id": "base_life_regeneration_rate_per_minute",
+          "min": 786,
+          "max": 1080
+        }
+      ],
+      "spawn": [
+        {
+          "tag": "body_armour",
+          "weight": 1
+        },
+        {
+          "tag": "helmet",
+          "weight": 1
+        },
+        {
+          "tag": "boots",
+          "weight": 1
+        },
+        {
+          "tag": "belt",
+          "weight": 1
+        },
+        {
+          "tag": "amulet",
+          "weight": 1
+        },
+        {
+          "tag": "ring",
+          "weight": 1
+        }
+      ]
+    },
+    {
+      "id": "AddedLightningDamage1",
+      "name": "Humming",
+      "affix": "prefix",
+      "family": "LightningDamage",
+      "groups": ["LightningDamage"],
+      "level": 1,
+      "text": "Adds 1 to (4-6) Lightning damage to Attacks",
+      "tags": ["elemental_damage", "damage", "elemental", "lightning", "attack"],
+      "stats": [
+        {
+          "id": "attack_minimum_added_lightning_damage",
+          "min": 1,
+          "max": 1
+        },
+        {
+          "id": "attack_maximum_added_lightning_damage",
+          "min": 4,
+          "max": 6
+        }
+      ],
+      "spawn": [
+        {
+          "tag": "ring",
+          "weight": 1
+        },
+        {
+          "tag": "gloves",
+          "weight": 1
+        },
+        {
+          "tag": "quiver",
+          "weight": 1
+        }
+      ]
+    },
+    {
+      "id": "AddedLightningDamage2",
+      "name": "Buzzing",
+      "affix": "prefix",
+      "family": "LightningDamage",
+      "groups": ["LightningDamage"],
+      "level": 8,
+      "text": "Adds 1 to (10-15) Lightning damage to Attacks",
+      "tags": ["elemental_damage", "damage", "elemental", "lightning", "attack"],
+      "stats": [
+        {
+          "id": "attack_minimum_added_lightning_damage",
+          "min": 1,
+          "max": 1
+        },
+        {
+          "id": "attack_maximum_added_lightning_damage",
+          "min": 10,
+          "max": 15
+        }
+      ],
+      "spawn": [
+        {
+          "tag": "ring",
+          "weight": 1
+        },
+        {
+          "tag": "gloves",
+          "weight": 1
+        },
+        {
+          "tag": "quiver",
+          "weight": 1
+        }
+      ]
+    },
+    {
+      "id": "AddedLightningDamage3",
+      "name": "Snapping",
+      "affix": "prefix",
+      "family": "LightningDamage",
+      "groups": ["LightningDamage"],
+      "level": 16,
+      "text": "Adds 1 to (16-22) Lightning damage to Attacks",
+      "tags": ["elemental_damage", "damage", "elemental", "lightning", "attack"],
+      "stats": [
+        {
+          "id": "attack_minimum_added_lightning_damage",
+          "min": 1,
+          "max": 1
+        },
+        {
+          "id": "attack_maximum_added_lightning_damage",
+          "min": 16,
+          "max": 22
+        }
+      ],
+      "spawn": [
+        {
+          "tag": "ring",
+          "weight": 1
+        },
+        {
+          "tag": "gloves",
+          "weight": 1
+        },
+        {
+          "tag": "quiver",
+          "weight": 1
+        }
+      ]
+    },
+    {
+      "id": "AddedLightningDamage4",
+      "name": "Crackling",
+      "affix": "prefix",
+      "family": "LightningDamage",
+      "groups": ["LightningDamage"],
+      "level": 33,
+      "text": "Adds 1 to (23-27) Lightning damage to Attacks",
+      "tags": ["elemental_damage", "damage", "elemental", "lightning", "attack"],
+      "stats": [
+        {
+          "id": "attack_minimum_added_lightning_damage",
+          "min": 1,
+          "max": 1
+        },
+        {
+          "id": "attack_maximum_added_lightning_damage",
+          "min": 23,
+          "max": 27
+        }
+      ],
+      "spawn": [
+        {
+          "tag": "ring",
+          "weight": 1
+        },
+        {
+          "tag": "gloves",
+          "weight": 1
+        },
+        {
+          "tag": "quiver",
+          "weight": 1
+        }
+      ]
+    },
+    {
+      "id": "AddedLightningDamage5",
+      "name": "Sparking",
+      "affix": "prefix",
+      "family": "LightningDamage",
+      "groups": ["LightningDamage"],
+      "level": 46,
+      "text": "Adds 1 to (28-32) Lightning damage to Attacks",
+      "tags": ["elemental_damage", "damage", "elemental", "lightning", "attack"],
+      "stats": [
+        {
+          "id": "attack_minimum_added_lightning_damage",
+          "min": 1,
+          "max": 1
+        },
+        {
+          "id": "attack_maximum_added_lightning_damage",
+          "min": 28,
+          "max": 32
+        }
+      ],
+      "spawn": [
+        {
+          "tag": "ring",
+          "weight": 1
+        },
+        {
+          "tag": "gloves",
+          "weight": 1
+        },
+        {
+          "tag": "quiver",
+          "weight": 1
+        }
+      ]
+    },
+    {
+      "id": "AddedLightningDamage6",
+      "name": "Arcing",
+      "affix": "prefix",
+      "family": "LightningDamage",
+      "groups": ["LightningDamage"],
+      "level": 54,
+      "text": "Adds (1-2) to (33-40) Lightning damage to Attacks",
+      "tags": ["elemental_damage", "damage", "elemental", "lightning", "attack"],
+      "stats": [
+        {
+          "id": "attack_minimum_added_lightning_damage",
+          "min": 1,
+          "max": 2
+        },
+        {
+          "id": "attack_maximum_added_lightning_damage",
+          "min": 33,
+          "max": 40
+        }
+      ],
+      "spawn": [
+        {
+          "tag": "ring",
+          "weight": 1
+        },
+        {
+          "tag": "gloves",
+          "weight": 1
+        },
+        {
+          "tag": "quiver",
+          "weight": 1
+        }
+      ]
+    },
+    {
+      "id": "AddedLightningDamage7",
+      "name": "Shocking",
+      "affix": "prefix",
+      "family": "LightningDamage",
+      "groups": ["LightningDamage"],
+      "level": 60,
+      "text": "Adds (1-2) to (41-47) Lightning damage to Attacks",
+      "tags": ["elemental_damage", "damage", "elemental", "lightning", "attack"],
+      "stats": [
+        {
+          "id": "attack_minimum_added_lightning_damage",
+          "min": 1,
+          "max": 2
+        },
+        {
+          "id": "attack_maximum_added_lightning_damage",
+          "min": 41,
+          "max": 47
+        }
+      ],
+      "spawn": [
+        {
+          "tag": "ring",
+          "weight": 1
+        },
+        {
+          "tag": "gloves",
+          "weight": 1
+        },
+        {
+          "tag": "quiver",
+          "weight": 1
+        }
+      ]
+    },
+    {
+      "id": "AddedLightningDamage8",
+      "name": "Discharging",
+      "affix": "prefix",
+      "family": "LightningDamage",
+      "groups": ["LightningDamage"],
+      "level": 65,
+      "text": "Adds (1-3) to (48-59) Lightning damage to Attacks",
+      "tags": ["elemental_damage", "damage", "elemental", "lightning", "attack"],
+      "stats": [
+        {
+          "id": "attack_minimum_added_lightning_damage",
+          "min": 1,
+          "max": 3
+        },
+        {
+          "id": "attack_maximum_added_lightning_damage",
+          "min": 48,
+          "max": 59
+        }
+      ],
+      "spawn": [
+        {
+          "tag": "ring",
+          "weight": 1
+        },
+        {
+          "tag": "gloves",
+          "weight": 1
+        },
+        {
+          "tag": "quiver",
+          "weight": 1
+        }
+      ]
+    },
+    {
+      "id": "AddedLightningDamage9",
+      "name": "Electrocuting",
+      "affix": "prefix",
+      "family": "LightningDamage",
+      "groups": ["LightningDamage"],
+      "level": 75,
+      "text": "Adds (1-4) to (60-71) Lightning damage to Attacks",
+      "tags": ["elemental_damage", "damage", "elemental", "lightning", "attack"],
+      "stats": [
+        {
+          "id": "attack_minimum_added_lightning_damage",
+          "min": 1,
+          "max": 4
+        },
+        {
+          "id": "attack_maximum_added_lightning_damage",
+          "min": 60,
+          "max": 71
+        }
+      ],
+      "spawn": [
+        {
+          "tag": "ring",
+          "weight": 1
+        },
+        {
+          "tag": "gloves",
+          "weight": 1
+        },
+        {
+          "tag": "quiver",
+          "weight": 0
+        }
+      ]
+    },
+    {
+      "id": "LightningDamagePercent1",
+      "name": "Charged",
+      "affix": "prefix",
+      "family": "LightningDamagePercentage",
+      "groups": ["LightningDamagePercentage"],
+      "level": 8,
+      "text": "(8-12)% increased Lightning Damage",
+      "tags": ["elemental_damage", "damage", "elemental", "lightning"],
+      "stats": [
+        {
+          "id": "lightning_damage_+%",
+          "min": 8,
+          "max": 12
+        }
+      ],
+      "spawn": [
+        {
+          "tag": "ring",
+          "weight": 1
+        }
+      ]
+    },
+    {
+      "id": "LightningDamagePercent2",
+      "name": "Hissing",
+      "affix": "prefix",
+      "family": "LightningDamagePercentage",
+      "groups": ["LightningDamagePercentage"],
+      "level": 16,
+      "text": "(13-17)% increased Lightning Damage",
+      "tags": ["elemental_damage", "damage", "elemental", "lightning"],
+      "stats": [
+        {
+          "id": "lightning_damage_+%",
+          "min": 13,
+          "max": 17
+        }
+      ],
+      "spawn": [
+        {
+          "tag": "ring",
+          "weight": 1
+        }
+      ]
+    },
+    {
+      "id": "LightningDamagePercent3",
+      "name": "Bolting",
+      "affix": "prefix",
+      "family": "LightningDamagePercentage",
+      "groups": ["LightningDamagePercentage"],
+      "level": 33,
+      "text": "(18-22)% increased Lightning Damage",
+      "tags": ["elemental_damage", "damage", "elemental", "lightning"],
+      "stats": [
+        {
+          "id": "lightning_damage_+%",
+          "min": 18,
+          "max": 22
+        }
+      ],
+      "spawn": [
+        {
+          "tag": "ring",
+          "weight": 1
+        }
+      ]
+    },
+    {
+      "id": "LightningDamagePercent4",
+      "name": "Coursing",
+      "affix": "prefix",
+      "family": "LightningDamagePercentage",
+      "groups": ["LightningDamagePercentage"],
+      "level": 46,
+      "text": "(23-28)% increased Lightning Damage",
+      "tags": ["elemental_damage", "damage", "elemental", "lightning"],
+      "stats": [
+        {
+          "id": "lightning_damage_+%",
+          "min": 23,
+          "max": 28
+        }
+      ],
+      "spawn": [
+        {
+          "tag": "ring",
+          "weight": 1
+        }
+      ]
+    },
+    {
+      "id": "LightningDamagePercent5",
+      "name": "Striking",
+      "affix": "prefix",
+      "family": "LightningDamagePercentage",
+      "groups": ["LightningDamagePercentage"],
+      "level": 65,
+      "text": "(29-34)% increased Lightning Damage",
+      "tags": ["elemental_damage", "damage", "elemental", "lightning"],
+      "stats": [
+        {
+          "id": "lightning_damage_+%",
+          "min": 29,
+          "max": 34
+        }
+      ],
+      "spawn": [
+        {
+          "tag": "ring",
+          "weight": 1
+        }
+      ]
+    },
+    {
+      "id": "LightningDamagePercent6",
+      "name": "Smiting",
+      "affix": "prefix",
+      "family": "LightningDamagePercentage",
+      "groups": ["LightningDamagePercentage"],
+      "level": 75,
+      "text": "(35-40)% increased Lightning Damage",
+      "tags": ["elemental_damage", "damage", "elemental", "lightning"],
+      "stats": [
+        {
+          "id": "lightning_damage_+%",
+          "min": 35,
+          "max": 40
+        }
+      ],
+      "spawn": [
+        {
+          "tag": "ring",
+          "weight": 1
+        }
+      ]
+    },
+    {
+      "id": "LightningResist1",
+      "name": "of the Cloud",
+      "affix": "suffix",
+      "family": "LightningResistance",
+      "groups": ["LightningResistance"],
+      "level": 1,
+      "text": "+(6-10)% to Lightning Resistance",
+      "tags": ["elemental_resistance", "lightning_resistance", "elemental", "lightning", "resistance"],
+      "stats": [
+        {
+          "id": "base_lightning_damage_resistance_%",
+          "min": 6,
+          "max": 10
+        }
+      ],
+      "spawn": [
+        {
+          "tag": "armour",
+          "weight": 1
+        },
+        {
+          "tag": "ring",
+          "weight": 1
+        },
+        {
+          "tag": "amulet",
+          "weight": 1
+        },
+        {
+          "tag": "belt",
+          "weight": 1
+        }
+      ]
+    },
+    {
+      "id": "LightningResist2",
+      "name": "of the Squall",
+      "affix": "suffix",
+      "family": "LightningResistance",
+      "groups": ["LightningResistance"],
+      "level": 13,
+      "text": "+(11-15)% to Lightning Resistance",
+      "tags": ["elemental_resistance", "lightning_resistance", "elemental", "lightning", "resistance"],
+      "stats": [
+        {
+          "id": "base_lightning_damage_resistance_%",
+          "min": 11,
+          "max": 15
+        }
+      ],
+      "spawn": [
+        {
+          "tag": "armour",
+          "weight": 1
+        },
+        {
+          "tag": "ring",
+          "weight": 1
+        },
+        {
+          "tag": "amulet",
+          "weight": 1
+        },
+        {
+          "tag": "belt",
+          "weight": 1
+        }
+      ]
+    },
+    {
+      "id": "LightningResist3",
+      "name": "of the Storm",
+      "affix": "suffix",
+      "family": "LightningResistance",
+      "groups": ["LightningResistance"],
+      "level": 25,
+      "text": "+(16-20)% to Lightning Resistance",
+      "tags": ["elemental_resistance", "lightning_resistance", "elemental", "lightning", "resistance"],
+      "stats": [
+        {
+          "id": "base_lightning_damage_resistance_%",
+          "min": 16,
+          "max": 20
+        }
+      ],
+      "spawn": [
+        {
+          "tag": "armour",
+          "weight": 1
+        },
+        {
+          "tag": "ring",
+          "weight": 1
+        },
+        {
+          "tag": "amulet",
+          "weight": 1
+        },
+        {
+          "tag": "belt",
+          "weight": 1
+        }
+      ]
+    },
+    {
+      "id": "LightningResist4",
+      "name": "of the Thunderhead",
+      "affix": "suffix",
+      "family": "LightningResistance",
+      "groups": ["LightningResistance"],
+      "level": 37,
+      "text": "+(21-25)% to Lightning Resistance",
+      "tags": ["elemental_resistance", "lightning_resistance", "elemental", "lightning", "resistance"],
+      "stats": [
+        {
+          "id": "base_lightning_damage_resistance_%",
+          "min": 21,
+          "max": 25
+        }
+      ],
+      "spawn": [
+        {
+          "tag": "armour",
+          "weight": 1
+        },
+        {
+          "tag": "ring",
+          "weight": 1
+        },
+        {
+          "tag": "amulet",
+          "weight": 1
+        },
+        {
+          "tag": "belt",
+          "weight": 1
+        }
+      ]
+    },
+    {
+      "id": "LightningResist5",
+      "name": "of the Tempest",
+      "affix": "suffix",
+      "family": "LightningResistance",
+      "groups": ["LightningResistance"],
+      "level": 49,
+      "text": "+(26-30)% to Lightning Resistance",
+      "tags": ["elemental_resistance", "lightning_resistance", "elemental", "lightning", "resistance"],
+      "stats": [
+        {
+          "id": "base_lightning_damage_resistance_%",
+          "min": 26,
+          "max": 30
+        }
+      ],
+      "spawn": [
+        {
+          "tag": "armour",
+          "weight": 1
+        },
+        {
+          "tag": "ring",
+          "weight": 1
+        },
+        {
+          "tag": "amulet",
+          "weight": 1
+        },
+        {
+          "tag": "belt",
+          "weight": 1
+        }
+      ]
+    },
+    {
+      "id": "LightningResist6",
+      "name": "of the Maelstrom",
+      "affix": "suffix",
+      "family": "LightningResistance",
+      "groups": ["LightningResistance"],
+      "level": 60,
+      "text": "+(31-35)% to Lightning Resistance",
+      "tags": ["elemental_resistance", "lightning_resistance", "elemental", "lightning", "resistance"],
+      "stats": [
+        {
+          "id": "base_lightning_damage_resistance_%",
+          "min": 31,
+          "max": 35
+        }
+      ],
+      "spawn": [
+        {
+          "tag": "armour",
+          "weight": 1
+        },
+        {
+          "tag": "ring",
+          "weight": 1
+        },
+        {
+          "tag": "amulet",
+          "weight": 1
+        },
+        {
+          "tag": "belt",
+          "weight": 1
+        }
+      ]
+    },
+    {
+      "id": "LightningResist7",
+      "name": "of the Lightning",
+      "affix": "suffix",
+      "family": "LightningResistance",
+      "groups": ["LightningResistance"],
+      "level": 71,
+      "text": "+(36-40)% to Lightning Resistance",
+      "tags": ["elemental_resistance", "lightning_resistance", "elemental", "lightning", "resistance"],
+      "stats": [
+        {
+          "id": "base_lightning_damage_resistance_%",
+          "min": 36,
+          "max": 40
+        }
+      ],
+      "spawn": [
+        {
+          "tag": "armour",
+          "weight": 1
+        },
+        {
+          "tag": "ring",
+          "weight": 1
+        },
+        {
+          "tag": "amulet",
+          "weight": 1
+        },
+        {
+          "tag": "belt",
+          "weight": 1
+        }
+      ]
+    },
+    {
+      "id": "LightningResist8",
+      "name": "of Ephij",
+      "affix": "suffix",
+      "family": "LightningResistance",
+      "groups": ["LightningResistance"],
+      "level": 82,
+      "text": "+(41-45)% to Lightning Resistance",
+      "tags": ["elemental_resistance", "lightning_resistance", "elemental", "lightning", "resistance"],
+      "stats": [
+        {
+          "id": "base_lightning_damage_resistance_%",
+          "min": 41,
+          "max": 45
+        }
+      ],
+      "spawn": [
+        {
+          "tag": "armour",
+          "weight": 1
+        },
+        {
+          "tag": "ring",
+          "weight": 1
+        },
+        {
+          "tag": "amulet",
+          "weight": 1
+        },
+        {
+          "tag": "belt",
+          "weight": 1
+        }
+      ]
+    },
+    {
+      "id": "LightRadiusAndManaRegeneration1",
+      "name": "of Warmth",
+      "affix": "suffix",
+      "family": "LightRadiusAndManaRegeneration",
+      "groups": ["LightRadiusAndManaRegeneration"],
+      "level": 8,
+      "text": "(8-12)% increased Mana Regeneration Rate / 5% increased Light Radius",
+      "tags": ["resource", "mana"],
+      "stats": [
+        {
+          "id": "light_radius_+%",
+          "min": 5,
+          "max": 5
+        },
+        {
+          "id": "mana_regeneration_rate_+%",
+          "min": 8,
+          "max": 12
+        }
+      ],
+      "spawn": [
+        {
+          "tag": "wand",
+          "weight": 1
+        },
+        {
+          "tag": "staff",
+          "weight": 1
+        },
+        {
+          "tag": "sceptre",
+          "weight": 1
+        },
+        {
+          "tag": "ring",
+          "weight": 1
+        }
+      ]
+    },
+    {
+      "id": "LightRadiusAndManaRegeneration2",
+      "name": "of Kindling",
+      "affix": "suffix",
+      "family": "LightRadiusAndManaRegeneration",
+      "groups": ["LightRadiusAndManaRegeneration"],
+      "level": 15,
+      "text": "(13-17)% increased Mana Regeneration Rate / 10% increased Light Radius",
+      "tags": ["resource", "mana"],
+      "stats": [
+        {
+          "id": "light_radius_+%",
+          "min": 10,
+          "max": 10
+        },
+        {
+          "id": "mana_regeneration_rate_+%",
+          "min": 13,
+          "max": 17
+        }
+      ],
+      "spawn": [
+        {
+          "tag": "wand",
+          "weight": 1
+        },
+        {
+          "tag": "staff",
+          "weight": 1
+        },
+        {
+          "tag": "sceptre",
+          "weight": 1
+        },
+        {
+          "tag": "ring",
+          "weight": 1
+        }
+      ]
+    },
+    {
+      "id": "LightRadiusAndManaRegeneration3",
+      "name": "of the Hearth",
+      "affix": "suffix",
+      "family": "LightRadiusAndManaRegeneration",
+      "groups": ["LightRadiusAndManaRegeneration"],
+      "level": 30,
+      "text": "(18-22)% increased Mana Regeneration Rate / 15% increased Light Radius",
+      "tags": ["resource", "mana"],
+      "stats": [
+        {
+          "id": "light_radius_+%",
+          "min": 15,
+          "max": 15
+        },
+        {
+          "id": "mana_regeneration_rate_+%",
+          "min": 18,
+          "max": 22
+        }
+      ],
+      "spawn": [
+        {
+          "tag": "wand",
+          "weight": 1
+        },
+        {
+          "tag": "staff",
+          "weight": 1
+        },
+        {
+          "tag": "sceptre",
+          "weight": 1
+        },
+        {
+          "tag": "ring",
+          "weight": 1
+        }
+      ]
+    },
+    {
+      "id": "ManaGainedFromEnemyDeath1",
+      "name": "of Absorption",
+      "affix": "suffix",
+      "family": "ManaGainedFromEnemyDeath",
+      "groups": ["ManaGainedFromEnemyDeath"],
+      "level": 1,
+      "text": "Gain (2-3) Mana per enemy killed",
+      "tags": ["resource", "mana"],
+      "stats": [
+        {
+          "id": "base_mana_gained_on_enemy_death",
+          "min": 2,
+          "max": 3
+        }
+      ],
+      "spawn": [
+        {
+          "tag": "weapon",
+          "weight": 1
+        },
+        {
+          "tag": "wand",
+          "weight": 1
+        },
+        {
+          "tag": "staff",
+          "weight": 1
+        },
+        {
+          "tag": "ring",
+          "weight": 1
+        },
+        {
+          "tag": "gloves",
+          "weight": 1
+        },
+        {
+          "tag": "quiver",
+          "weight": 1
+        }
+      ]
+    },
+    {
+      "id": "ManaGainedFromEnemyDeath2",
+      "name": "of Osmosis",
+      "affix": "suffix",
+      "family": "ManaGainedFromEnemyDeath",
+      "groups": ["ManaGainedFromEnemyDeath"],
+      "level": 12,
+      "text": "Gain (4-5) Mana per enemy killed",
+      "tags": ["resource", "mana"],
+      "stats": [
+        {
+          "id": "base_mana_gained_on_enemy_death",
+          "min": 4,
+          "max": 5
+        }
+      ],
+      "spawn": [
+        {
+          "tag": "weapon",
+          "weight": 1
+        },
+        {
+          "tag": "wand",
+          "weight": 1
+        },
+        {
+          "tag": "staff",
+          "weight": 1
+        },
+        {
+          "tag": "ring",
+          "weight": 1
+        },
+        {
+          "tag": "gloves",
+          "weight": 1
+        },
+        {
+          "tag": "quiver",
+          "weight": 1
+        }
+      ]
+    },
+    {
+      "id": "ManaGainedFromEnemyDeath3",
+      "name": "of Infusion",
+      "affix": "suffix",
+      "family": "ManaGainedFromEnemyDeath",
+      "groups": ["ManaGainedFromEnemyDeath"],
+      "level": 23,
+      "text": "Gain (6-9) Mana per enemy killed",
+      "tags": ["resource", "mana"],
+      "stats": [
+        {
+          "id": "base_mana_gained_on_enemy_death",
+          "min": 6,
+          "max": 9
+        }
+      ],
+      "spawn": [
+        {
+          "tag": "weapon",
+          "weight": 1
+        },
+        {
+          "tag": "wand",
+          "weight": 1
+        },
+        {
+          "tag": "staff",
+          "weight": 1
+        },
+        {
+          "tag": "ring",
+          "weight": 1
+        },
+        {
+          "tag": "gloves",
+          "weight": 1
+        },
+        {
+          "tag": "quiver",
+          "weight": 1
+        }
+      ]
+    },
+    {
+      "id": "ManaGainedFromEnemyDeath4",
+      "name": "of Enveloping",
+      "affix": "suffix",
+      "family": "ManaGainedFromEnemyDeath",
+      "groups": ["ManaGainedFromEnemyDeath"],
+      "level": 34,
+      "text": "Gain (10-14) Mana per enemy killed",
+      "tags": ["resource", "mana"],
+      "stats": [
+        {
+          "id": "base_mana_gained_on_enemy_death",
+          "min": 10,
+          "max": 14
+        }
+      ],
+      "spawn": [
+        {
+          "tag": "weapon",
+          "weight": 1
+        },
+        {
+          "tag": "wand",
+          "weight": 1
+        },
+        {
+          "tag": "staff",
+          "weight": 1
+        },
+        {
+          "tag": "ring",
+          "weight": 1
+        },
+        {
+          "tag": "gloves",
+          "weight": 1
+        },
+        {
+          "tag": "quiver",
+          "weight": 1
+        }
+      ]
+    },
+    {
+      "id": "ManaGainedFromEnemyDeath5",
+      "name": "of Consumption",
+      "affix": "suffix",
+      "family": "ManaGainedFromEnemyDeath",
+      "groups": ["ManaGainedFromEnemyDeath"],
+      "level": 45,
+      "text": "Gain (15-20) Mana per enemy killed",
+      "tags": ["resource", "mana"],
+      "stats": [
+        {
+          "id": "base_mana_gained_on_enemy_death",
+          "min": 15,
+          "max": 20
+        }
+      ],
+      "spawn": [
+        {
+          "tag": "weapon",
+          "weight": 1
+        },
+        {
+          "tag": "wand",
+          "weight": 1
+        },
+        {
+          "tag": "staff",
+          "weight": 1
+        },
+        {
+          "tag": "ring",
+          "weight": 1
+        },
+        {
+          "tag": "gloves",
+          "weight": 1
+        },
+        {
+          "tag": "quiver",
+          "weight": 1
+        }
+      ]
+    },
+    {
+      "id": "ManaGainedFromEnemyDeath6",
+      "name": "of Siphoning",
+      "affix": "suffix",
+      "family": "ManaGainedFromEnemyDeath",
+      "groups": ["ManaGainedFromEnemyDeath"],
+      "level": 56,
+      "text": "Gain (21-27) Mana per enemy killed",
+      "tags": ["resource", "mana"],
+      "stats": [
+        {
+          "id": "base_mana_gained_on_enemy_death",
+          "min": 21,
+          "max": 27
+        }
+      ],
+      "spawn": [
+        {
+          "tag": "weapon",
+          "weight": 1
+        },
+        {
+          "tag": "wand",
+          "weight": 1
+        },
+        {
+          "tag": "staff",
+          "weight": 1
+        },
+        {
+          "tag": "ring",
+          "weight": 1
+        },
+        {
+          "tag": "gloves",
+          "weight": 1
+        },
+        {
+          "tag": "quiver",
+          "weight": 1
+        }
+      ]
+    },
+    {
+      "id": "ManaLeech2",
+      "name": "of the Parched",
+      "affix": "suffix",
+      "family": "ManaLeechPermyriad",
+      "groups": ["ManaLeech"],
+      "level": 21,
+      "text": "Leech (5-5.9)% of Physical Attack Damage as Mana",
+      "tags": ["resource", "mana", "physical", "attack"],
+      "stats": [
+        {
+          "id": "base_mana_leech_from_physical_attack_damage_permyriad",
+          "min": 500,
+          "max": 590
+        }
+      ],
+      "spawn": [
+        {
+          "tag": "gloves",
+          "weight": 1
+        },
+        {
+          "tag": "ring",
+          "weight": 1
+        }
+      ]
+    },
+    {
+      "id": "ManaLeech3",
+      "name": "of the Arid",
+      "affix": "suffix",
+      "family": "ManaLeechPermyriad",
+      "groups": ["ManaLeech"],
+      "level": 38,
+      "text": "Leech (6-6.9)% of Physical Attack Damage as Mana",
+      "tags": ["resource", "mana", "physical", "attack"],
+      "stats": [
+        {
+          "id": "base_mana_leech_from_physical_attack_damage_permyriad",
+          "min": 600,
+          "max": 690
+        }
+      ],
+      "spawn": [
+        {
+          "tag": "gloves",
+          "weight": 1
+        },
+        {
+          "tag": "ring",
+          "weight": 1
+        }
+      ]
+    },
+    {
+      "id": "ManaRegeneration1",
+      "name": "of Excitement",
+      "affix": "suffix",
+      "family": "ManaRegeneration",
+      "groups": ["ManaRegeneration"],
+      "level": 1,
+      "text": "(10-19)% increased Mana Regeneration Rate",
+      "tags": ["resource", "mana"],
+      "stats": [
+        {
+          "id": "mana_regeneration_rate_+%",
+          "min": 10,
+          "max": 19
+        }
+      ],
+      "spawn": [
+        {
+          "tag": "ring",
+          "weight": 1
+        },
+        {
+          "tag": "amulet",
+          "weight": 1
+        },
+        {
+          "tag": "focus",
+          "weight": 1
+        },
+        {
+          "tag": "sceptre",
+          "weight": 1
+        },
+        {
+          "tag": "wand",
+          "weight": 1
+        },
+        {
+          "tag": "genesis_tree_caster",
+          "weight": 1
+        }
+      ]
+    },
+    {
+      "id": "ManaRegeneration2",
+      "name": "of Joy",
+      "affix": "suffix",
+      "family": "ManaRegeneration",
+      "groups": ["ManaRegeneration"],
+      "level": 18,
+      "text": "(20-29)% increased Mana Regeneration Rate",
+      "tags": ["resource", "mana"],
+      "stats": [
+        {
+          "id": "mana_regeneration_rate_+%",
+          "min": 20,
+          "max": 29
+        }
+      ],
+      "spawn": [
+        {
+          "tag": "ring",
+          "weight": 1
+        },
+        {
+          "tag": "amulet",
+          "weight": 1
+        },
+        {
+          "tag": "focus",
+          "weight": 1
+        },
+        {
+          "tag": "sceptre",
+          "weight": 1
+        },
+        {
+          "tag": "wand",
+          "weight": 1
+        },
+        {
+          "tag": "genesis_tree_caster",
+          "weight": 1
+        }
+      ]
+    },
+    {
+      "id": "ManaRegeneration3",
+      "name": "of Elation",
+      "affix": "suffix",
+      "family": "ManaRegeneration",
+      "groups": ["ManaRegeneration"],
+      "level": 29,
+      "text": "(30-39)% increased Mana Regeneration Rate",
+      "tags": ["resource", "mana"],
+      "stats": [
+        {
+          "id": "mana_regeneration_rate_+%",
+          "min": 30,
+          "max": 39
+        }
+      ],
+      "spawn": [
+        {
+          "tag": "ring",
+          "weight": 1
+        },
+        {
+          "tag": "amulet",
+          "weight": 1
+        },
+        {
+          "tag": "focus",
+          "weight": 1
+        },
+        {
+          "tag": "sceptre",
+          "weight": 1
+        },
+        {
+          "tag": "wand",
+          "weight": 1
+        },
+        {
+          "tag": "genesis_tree_caster",
+          "weight": 1
+        }
+      ]
+    },
+    {
+      "id": "ManaRegeneration4",
+      "name": "of Bliss",
+      "affix": "suffix",
+      "family": "ManaRegeneration",
+      "groups": ["ManaRegeneration"],
+      "level": 42,
+      "text": "(40-49)% increased Mana Regeneration Rate",
+      "tags": ["resource", "mana"],
+      "stats": [
+        {
+          "id": "mana_regeneration_rate_+%",
+          "min": 40,
+          "max": 49
+        }
+      ],
+      "spawn": [
+        {
+          "tag": "ring",
+          "weight": 1
+        },
+        {
+          "tag": "amulet",
+          "weight": 1
+        },
+        {
+          "tag": "focus",
+          "weight": 1
+        },
+        {
+          "tag": "sceptre",
+          "weight": 1
+        },
+        {
+          "tag": "wand",
+          "weight": 1
+        },
+        {
+          "tag": "genesis_tree_caster",
+          "weight": 1
+        }
+      ]
+    },
+    {
+      "id": "ManaRegeneration5",
+      "name": "of Euphoria",
+      "affix": "suffix",
+      "family": "ManaRegeneration",
+      "groups": ["ManaRegeneration"],
+      "level": 55,
+      "text": "(50-59)% increased Mana Regeneration Rate",
+      "tags": ["resource", "mana"],
+      "stats": [
+        {
+          "id": "mana_regeneration_rate_+%",
+          "min": 50,
+          "max": 59
+        }
+      ],
+      "spawn": [
+        {
+          "tag": "ring",
+          "weight": 1
+        },
+        {
+          "tag": "amulet",
+          "weight": 1
+        },
+        {
+          "tag": "focus",
+          "weight": 1
+        },
+        {
+          "tag": "sceptre",
+          "weight": 1
+        },
+        {
+          "tag": "wand",
+          "weight": 1
+        },
+        {
+          "tag": "genesis_tree_caster",
+          "weight": 1
+        }
+      ]
+    },
+    {
+      "id": "ManaRegeneration6",
+      "name": "of Nirvana",
+      "affix": "suffix",
+      "family": "ManaRegeneration",
+      "groups": ["ManaRegeneration"],
+      "level": 79,
+      "text": "(60-69)% increased Mana Regeneration Rate",
+      "tags": ["resource", "mana"],
+      "stats": [
+        {
+          "id": "mana_regeneration_rate_+%",
+          "min": 60,
+          "max": 69
+        }
+      ],
+      "spawn": [
+        {
+          "tag": "ring",
+          "weight": 1
+        },
+        {
+          "tag": "amulet",
+          "weight": 1
+        },
+        {
+          "tag": "focus",
+          "weight": 1
+        },
+        {
+          "tag": "sceptre",
+          "weight": 1
+        },
+        {
+          "tag": "wand",
+          "weight": 1
+        },
+        {
+          "tag": "genesis_tree_caster",
+          "weight": 1
+        }
+      ]
+    },
+    {
+      "id": "AddedPhysicalDamage1",
+      "name": "Glinting",
+      "affix": "prefix",
+      "family": "PhysicalDamage",
+      "groups": ["PhysicalDamage"],
+      "level": 1,
+      "text": "Adds (1-2) to 3 Physical Damage to Attacks",
+      "tags": ["physical_damage", "damage", "physical", "attack"],
+      "stats": [
+        {
+          "id": "attack_minimum_added_physical_damage",
+          "min": 1,
+          "max": 2
+        },
+        {
+          "id": "attack_maximum_added_physical_damage",
+          "min": 3,
+          "max": 3
+        }
+      ],
+      "spawn": [
+        {
+          "tag": "ring",
+          "weight": 1
+        },
+        {
+          "tag": "gloves",
+          "weight": 1
+        },
+        {
+          "tag": "quiver",
+          "weight": 1
+        }
+      ]
+    },
+    {
+      "id": "AddedPhysicalDamage2",
+      "name": "Burnished",
+      "affix": "prefix",
+      "family": "PhysicalDamage",
+      "groups": ["PhysicalDamage"],
+      "level": 8,
+      "text": "Adds (2-3) to (4-6) Physical Damage to Attacks",
+      "tags": ["physical_damage", "damage", "physical", "attack"],
+      "stats": [
+        {
+          "id": "attack_minimum_added_physical_damage",
+          "min": 2,
+          "max": 3
+        },
+        {
+          "id": "attack_maximum_added_physical_damage",
+          "min": 4,
+          "max": 6
+        }
+      ],
+      "spawn": [
+        {
+          "tag": "ring",
+          "weight": 1
+        },
+        {
+          "tag": "gloves",
+          "weight": 1
+        },
+        {
+          "tag": "quiver",
+          "weight": 1
+        }
+      ]
+    },
+    {
+      "id": "AddedPhysicalDamage3",
+      "name": "Polished",
+      "affix": "prefix",
+      "family": "PhysicalDamage",
+      "groups": ["PhysicalDamage"],
+      "level": 16,
+      "text": "Adds (2-4) to (5-8) Physical Damage to Attacks",
+      "tags": ["physical_damage", "damage", "physical", "attack"],
+      "stats": [
+        {
+          "id": "attack_minimum_added_physical_damage",
+          "min": 2,
+          "max": 4
+        },
+        {
+          "id": "attack_maximum_added_physical_damage",
+          "min": 5,
+          "max": 8
+        }
+      ],
+      "spawn": [
+        {
+          "tag": "ring",
+          "weight": 1
+        },
+        {
+          "tag": "gloves",
+          "weight": 1
+        },
+        {
+          "tag": "quiver",
+          "weight": 1
+        }
+      ]
+    },
+    {
+      "id": "AddedPhysicalDamage4",
+      "name": "Honed",
+      "affix": "prefix",
+      "family": "PhysicalDamage",
+      "groups": ["PhysicalDamage"],
+      "level": 33,
+      "text": "Adds (4-6) to (8-11) Physical Damage to Attacks",
+      "tags": ["physical_damage", "damage", "physical", "attack"],
+      "stats": [
+        {
+          "id": "attack_minimum_added_physical_damage",
+          "min": 4,
+          "max": 6
+        },
+        {
+          "id": "attack_maximum_added_physical_damage",
+          "min": 8,
+          "max": 11
+        }
+      ],
+      "spawn": [
+        {
+          "tag": "ring",
+          "weight": 1
+        },
+        {
+          "tag": "gloves",
+          "weight": 1
+        },
+        {
+          "tag": "quiver",
+          "weight": 1
+        }
+      ]
+    },
+    {
+      "id": "AddedPhysicalDamage5",
+      "name": "Gleaming",
+      "affix": "prefix",
+      "family": "PhysicalDamage",
+      "groups": ["PhysicalDamage"],
+      "level": 46,
+      "text": "Adds (5-7) to (9-13) Physical Damage to Attacks",
+      "tags": ["physical_damage", "damage", "physical", "attack"],
+      "stats": [
+        {
+          "id": "attack_minimum_added_physical_damage",
+          "min": 5,
+          "max": 7
+        },
+        {
+          "id": "attack_maximum_added_physical_damage",
+          "min": 9,
+          "max": 13
+        }
+      ],
+      "spawn": [
+        {
+          "tag": "ring",
+          "weight": 1
+        },
+        {
+          "tag": "gloves",
+          "weight": 1
+        },
+        {
+          "tag": "quiver",
+          "weight": 1
+        }
+      ]
+    },
+    {
+      "id": "AddedPhysicalDamage6",
+      "name": "Annealed",
+      "affix": "prefix",
+      "family": "PhysicalDamage",
+      "groups": ["PhysicalDamage"],
+      "level": 54,
+      "text": "Adds (6-10) to (12-17) Physical Damage to Attacks",
+      "tags": ["physical_damage", "damage", "physical", "attack"],
+      "stats": [
+        {
+          "id": "attack_minimum_added_physical_damage",
+          "min": 6,
+          "max": 10
+        },
+        {
+          "id": "attack_maximum_added_physical_damage",
+          "min": 12,
+          "max": 17
+        }
+      ],
+      "spawn": [
+        {
+          "tag": "ring",
+          "weight": 1
+        },
+        {
+          "tag": "gloves",
+          "weight": 1
+        },
+        {
+          "tag": "quiver",
+          "weight": 1
+        }
+      ]
+    },
+    {
+      "id": "AddedPhysicalDamage7",
+      "name": "Razor-sharp",
+      "affix": "prefix",
+      "family": "PhysicalDamage",
+      "groups": ["PhysicalDamage"],
+      "level": 60,
+      "text": "Adds (7-11) to (14-20) Physical Damage to Attacks",
+      "tags": ["physical_damage", "damage", "physical", "attack"],
+      "stats": [
+        {
+          "id": "attack_minimum_added_physical_damage",
+          "min": 7,
+          "max": 11
+        },
+        {
+          "id": "attack_maximum_added_physical_damage",
+          "min": 14,
+          "max": 20
+        }
+      ],
+      "spawn": [
+        {
+          "tag": "ring",
+          "weight": 1
+        },
+        {
+          "tag": "gloves",
+          "weight": 1
+        },
+        {
+          "tag": "quiver",
+          "weight": 1
+        }
+      ]
+    },
+    {
+      "id": "AddedPhysicalDamage8",
+      "name": "Tempered",
+      "affix": "prefix",
+      "family": "PhysicalDamage",
+      "groups": ["PhysicalDamage"],
+      "level": 65,
+      "text": "Adds (10-15) to (18-26) Physical Damage to Attacks",
+      "tags": ["physical_damage", "damage", "physical", "attack"],
+      "stats": [
+        {
+          "id": "attack_minimum_added_physical_damage",
+          "min": 10,
+          "max": 15
+        },
+        {
+          "id": "attack_maximum_added_physical_damage",
+          "min": 18,
+          "max": 26
+        }
+      ],
+      "spawn": [
+        {
+          "tag": "ring",
+          "weight": 1
+        },
+        {
+          "tag": "gloves",
+          "weight": 1
+        },
+        {
+          "tag": "quiver",
+          "weight": 1
+        }
+      ]
+    },
+    {
+      "id": "AddedPhysicalDamage9",
+      "name": "Flaring",
+      "affix": "prefix",
+      "family": "PhysicalDamage",
+      "groups": ["PhysicalDamage"],
+      "level": 75,
+      "text": "Adds (12-19) to (22-32) Physical Damage to Attacks",
+      "tags": ["physical_damage", "damage", "physical", "attack"],
+      "stats": [
+        {
+          "id": "attack_minimum_added_physical_damage",
+          "min": 12,
+          "max": 19
+        },
+        {
+          "id": "attack_maximum_added_physical_damage",
+          "min": 22,
+          "max": 32
+        }
+      ],
+      "spawn": [
+        {
+          "tag": "ring",
+          "weight": 1
+        },
+        {
+          "tag": "gloves",
+          "weight": 1
+        },
+        {
+          "tag": "quiver",
+          "weight": 1
+        }
+      ]
+    },
+    {
+      "id": "Strength1",
+      "name": "of the Brute",
+      "affix": "suffix",
+      "family": "Strength",
+      "groups": ["Strength"],
+      "level": 1,
+      "text": "+(5-8) to Strength",
+      "tags": ["attribute"],
+      "stats": [
+        {
+          "id": "additional_strength",
+          "min": 5,
+          "max": 8
+        }
+      ],
+      "spawn": [
+        {
+          "tag": "ring",
+          "weight": 1
+        },
+        {
+          "tag": "amulet",
+          "weight": 1
+        },
+        {
+          "tag": "belt",
+          "weight": 1
+        },
+        {
+          "tag": "str_armour",
+          "weight": 1
+        },
+        {
+          "tag": "str_dex_armour",
+          "weight": 1
+        },
+        {
+          "tag": "str_int_armour",
+          "weight": 1
+        },
+        {
+          "tag": "str_dex_int_armour",
+          "weight": 1
+        },
+        {
+          "tag": "mace",
+          "weight": 1
+        },
+        {
+          "tag": "axe",
+          "weight": 1
+        },
+        {
+          "tag": "sword",
+          "weight": 1
+        },
+        {
+          "tag": "spear",
+          "weight": 1
+        },
+        {
+          "tag": "flail",
+          "weight": 1
+        },
+        {
+          "tag": "crossbow",
+          "weight": 1
+        },
+        {
+          "tag": "sceptre",
+          "weight": 1
+        },
+        {
+          "tag": "talisman",
+          "weight": 1
+        }
+      ]
+    },
+    {
+      "id": "Strength2",
+      "name": "of the Wrestler",
+      "affix": "suffix",
+      "family": "Strength",
+      "groups": ["Strength"],
+      "level": 11,
+      "text": "+(9-12) to Strength",
+      "tags": ["attribute"],
+      "stats": [
+        {
+          "id": "additional_strength",
+          "min": 9,
+          "max": 12
+        }
+      ],
+      "spawn": [
+        {
+          "tag": "ring",
+          "weight": 1
+        },
+        {
+          "tag": "amulet",
+          "weight": 1
+        },
+        {
+          "tag": "belt",
+          "weight": 1
+        },
+        {
+          "tag": "str_armour",
+          "weight": 1
+        },
+        {
+          "tag": "str_dex_armour",
+          "weight": 1
+        },
+        {
+          "tag": "str_int_armour",
+          "weight": 1
+        },
+        {
+          "tag": "str_dex_int_armour",
+          "weight": 1
+        },
+        {
+          "tag": "mace",
+          "weight": 1
+        },
+        {
+          "tag": "axe",
+          "weight": 1
+        },
+        {
+          "tag": "sword",
+          "weight": 1
+        },
+        {
+          "tag": "spear",
+          "weight": 1
+        },
+        {
+          "tag": "flail",
+          "weight": 1
+        },
+        {
+          "tag": "crossbow",
+          "weight": 1
+        },
+        {
+          "tag": "sceptre",
+          "weight": 1
+        },
+        {
+          "tag": "talisman",
+          "weight": 1
+        }
+      ]
+    },
+    {
+      "id": "Strength3",
+      "name": "of the Bear",
+      "affix": "suffix",
+      "family": "Strength",
+      "groups": ["Strength"],
+      "level": 22,
+      "text": "+(13-16) to Strength",
+      "tags": ["attribute"],
+      "stats": [
+        {
+          "id": "additional_strength",
+          "min": 13,
+          "max": 16
+        }
+      ],
+      "spawn": [
+        {
+          "tag": "ring",
+          "weight": 1
+        },
+        {
+          "tag": "amulet",
+          "weight": 1
+        },
+        {
+          "tag": "belt",
+          "weight": 1
+        },
+        {
+          "tag": "str_armour",
+          "weight": 1
+        },
+        {
+          "tag": "str_dex_armour",
+          "weight": 1
+        },
+        {
+          "tag": "str_int_armour",
+          "weight": 1
+        },
+        {
+          "tag": "str_dex_int_armour",
+          "weight": 1
+        },
+        {
+          "tag": "mace",
+          "weight": 1
+        },
+        {
+          "tag": "axe",
+          "weight": 1
+        },
+        {
+          "tag": "sword",
+          "weight": 1
+        },
+        {
+          "tag": "spear",
+          "weight": 1
+        },
+        {
+          "tag": "flail",
+          "weight": 1
+        },
+        {
+          "tag": "crossbow",
+          "weight": 1
+        },
+        {
+          "tag": "sceptre",
+          "weight": 1
+        },
+        {
+          "tag": "talisman",
+          "weight": 1
+        }
+      ]
+    },
+    {
+      "id": "Strength4",
+      "name": "of the Lion",
+      "affix": "suffix",
+      "family": "Strength",
+      "groups": ["Strength"],
+      "level": 33,
+      "text": "+(17-20) to Strength",
+      "tags": ["attribute"],
+      "stats": [
+        {
+          "id": "additional_strength",
+          "min": 17,
+          "max": 20
+        }
+      ],
+      "spawn": [
+        {
+          "tag": "ring",
+          "weight": 1
+        },
+        {
+          "tag": "amulet",
+          "weight": 1
+        },
+        {
+          "tag": "belt",
+          "weight": 1
+        },
+        {
+          "tag": "str_armour",
+          "weight": 1
+        },
+        {
+          "tag": "str_dex_armour",
+          "weight": 1
+        },
+        {
+          "tag": "str_int_armour",
+          "weight": 1
+        },
+        {
+          "tag": "str_dex_int_armour",
+          "weight": 1
+        },
+        {
+          "tag": "mace",
+          "weight": 1
+        },
+        {
+          "tag": "axe",
+          "weight": 1
+        },
+        {
+          "tag": "sword",
+          "weight": 1
+        },
+        {
+          "tag": "spear",
+          "weight": 1
+        },
+        {
+          "tag": "flail",
+          "weight": 1
+        },
+        {
+          "tag": "crossbow",
+          "weight": 1
+        },
+        {
+          "tag": "sceptre",
+          "weight": 1
+        },
+        {
+          "tag": "talisman",
+          "weight": 1
+        }
+      ]
+    },
+    {
+      "id": "Strength5",
+      "name": "of the Gorilla",
+      "affix": "suffix",
+      "family": "Strength",
+      "groups": ["Strength"],
+      "level": 44,
+      "text": "+(21-24) to Strength",
+      "tags": ["attribute"],
+      "stats": [
+        {
+          "id": "additional_strength",
+          "min": 21,
+          "max": 24
+        }
+      ],
+      "spawn": [
+        {
+          "tag": "ring",
+          "weight": 1
+        },
+        {
+          "tag": "amulet",
+          "weight": 1
+        },
+        {
+          "tag": "belt",
+          "weight": 1
+        },
+        {
+          "tag": "str_armour",
+          "weight": 1
+        },
+        {
+          "tag": "str_dex_armour",
+          "weight": 1
+        },
+        {
+          "tag": "str_int_armour",
+          "weight": 1
+        },
+        {
+          "tag": "str_dex_int_armour",
+          "weight": 1
+        },
+        {
+          "tag": "mace",
+          "weight": 1
+        },
+        {
+          "tag": "axe",
+          "weight": 1
+        },
+        {
+          "tag": "sword",
+          "weight": 1
+        },
+        {
+          "tag": "spear",
+          "weight": 1
+        },
+        {
+          "tag": "flail",
+          "weight": 1
+        },
+        {
+          "tag": "crossbow",
+          "weight": 1
+        },
+        {
+          "tag": "sceptre",
+          "weight": 1
+        },
+        {
+          "tag": "talisman",
+          "weight": 1
+        }
+      ]
+    },
+    {
+      "id": "Strength6",
+      "name": "of the Goliath",
+      "affix": "suffix",
+      "family": "Strength",
+      "groups": ["Strength"],
+      "level": 55,
+      "text": "+(25-27) to Strength",
+      "tags": ["attribute"],
+      "stats": [
+        {
+          "id": "additional_strength",
+          "min": 25,
+          "max": 27
+        }
+      ],
+      "spawn": [
+        {
+          "tag": "ring",
+          "weight": 1
+        },
+        {
+          "tag": "amulet",
+          "weight": 1
+        },
+        {
+          "tag": "belt",
+          "weight": 1
+        },
+        {
+          "tag": "str_armour",
+          "weight": 1
+        },
+        {
+          "tag": "str_dex_armour",
+          "weight": 1
+        },
+        {
+          "tag": "str_int_armour",
+          "weight": 1
+        },
+        {
+          "tag": "str_dex_int_armour",
+          "weight": 1
+        },
+        {
+          "tag": "mace",
+          "weight": 1
+        },
+        {
+          "tag": "axe",
+          "weight": 1
+        },
+        {
+          "tag": "sword",
+          "weight": 1
+        },
+        {
+          "tag": "spear",
+          "weight": 1
+        },
+        {
+          "tag": "flail",
+          "weight": 1
+        },
+        {
+          "tag": "crossbow",
+          "weight": 1
+        },
+        {
+          "tag": "sceptre",
+          "weight": 1
+        },
+        {
+          "tag": "talisman",
+          "weight": 1
+        }
+      ]
+    },
+    {
+      "id": "Strength7",
+      "name": "of the Leviathan",
+      "affix": "suffix",
+      "family": "Strength",
+      "groups": ["Strength"],
+      "level": 66,
+      "text": "+(28-30) to Strength",
+      "tags": ["attribute"],
+      "stats": [
+        {
+          "id": "additional_strength",
+          "min": 28,
+          "max": 30
+        }
+      ],
+      "spawn": [
+        {
+          "tag": "ring",
+          "weight": 1
+        },
+        {
+          "tag": "amulet",
+          "weight": 1
+        },
+        {
+          "tag": "belt",
+          "weight": 1
+        },
+        {
+          "tag": "str_armour",
+          "weight": 1
+        },
+        {
+          "tag": "str_dex_armour",
+          "weight": 1
+        },
+        {
+          "tag": "str_int_armour",
+          "weight": 1
+        },
+        {
+          "tag": "str_dex_int_armour",
+          "weight": 1
+        },
+        {
+          "tag": "mace",
+          "weight": 1
+        },
+        {
+          "tag": "axe",
+          "weight": 1
+        },
+        {
+          "tag": "sword",
+          "weight": 1
+        },
+        {
+          "tag": "spear",
+          "weight": 1
+        },
+        {
+          "tag": "flail",
+          "weight": 1
+        },
+        {
+          "tag": "crossbow",
+          "weight": 1
+        },
+        {
+          "tag": "sceptre",
+          "weight": 1
+        },
+        {
+          "tag": "talisman",
+          "weight": 1
+        }
+      ]
+    },
+    {
+      "id": "Strength8",
+      "name": "of the Titan",
+      "affix": "suffix",
+      "family": "Strength",
+      "groups": ["Strength"],
+      "level": 74,
+      "text": "+(31-33) to Strength",
+      "tags": ["attribute"],
+      "stats": [
+        {
+          "id": "additional_strength",
+          "min": 31,
+          "max": 33
+        }
+      ],
+      "spawn": [
+        {
+          "tag": "ring",
+          "weight": 1
+        },
+        {
+          "tag": "amulet",
+          "weight": 1
+        },
+        {
+          "tag": "belt",
+          "weight": 1
+        },
+        {
+          "tag": "str_armour",
+          "weight": 1
+        },
+        {
+          "tag": "str_dex_armour",
+          "weight": 1
+        },
+        {
+          "tag": "str_int_armour",
+          "weight": 1
+        },
+        {
+          "tag": "str_dex_int_armour",
+          "weight": 1
+        },
+        {
+          "tag": "mace",
+          "weight": 1
+        },
+        {
+          "tag": "axe",
+          "weight": 1
+        },
+        {
+          "tag": "sword",
+          "weight": 1
+        },
+        {
+          "tag": "spear",
+          "weight": 1
+        },
+        {
+          "tag": "flail",
+          "weight": 1
+        },
+        {
+          "tag": "crossbow",
+          "weight": 1
+        },
+        {
+          "tag": "sceptre",
+          "weight": 1
+        },
+        {
+          "tag": "talisman",
+          "weight": 1
+        }
+      ]
+    },
+    {
+      "id": "HandWrapsUniqueMutatedVaalIncreasedLifePercent",
+      "name": "",
+      "affix": "suffix",
+      "family": "IncreasedLife",
+      "groups": ["IncreasedLife"],
+      "level": 1,
+      "text": "+(205-221) to maximum Life",
+      "tags": ["resource", "mutatedunique_vaal", "life"],
+      "stats": [
+        {
+          "id": "base_maximum_life",
+          "min": 205,
+          "max": 221
+        }
+      ],
+      "spawn": []
+    },
+    {
+      "id": "IncreasedLife9",
+      "name": "Athlete&#039;s",
+      "affix": "prefix",
+      "family": "IncreasedLife",
+      "groups": ["IncreasedLife"],
+      "level": 60,
+      "text": "+(140-159) to maximum Life",
+      "tags": ["resource", "life"],
+      "stats": [
+        {
+          "id": "base_maximum_life",
+          "min": 140,
+          "max": 159
+        }
+      ],
+      "spawn": [
+        {
+          "tag": "body_armour",
+          "weight": 1
+        },
+        {
+          "tag": "shield",
+          "weight": 1
+        },
+        {
+          "tag": "helmet",
+          "weight": 1
+        },
+        {
+          "tag": "gloves",
+          "weight": 1
+        },
+        {
+          "tag": "boots",
+          "weight": 1
+        },
+        {
+          "tag": "belt",
+          "weight": 1
+        },
+        {
+          "tag": "amulet",
+          "weight": 1
+        }
+      ]
+    }
+  ],
+  "bases": [
+    {
+      "name": "Gold Ring",
+      "itemClass": "Ring",
+      "tags": ["ring", "default"],
+      "dropLevel": 40
+    },
+    {
+      "name": "Chain Mail",
+      "itemClass": "Body Armour",
+      "tags": ["str_dex_armour", "ezomyte_basetype", "body_armour", "armour", "default"],
+      "dropLevel": 1
+    }
+  ],
+  "essences": [
+    {
+      "name": "Essence of Hysteria",
+      "grade": "special",
+      "mode": "rareReplace",
+      "outcomes": [
+        {
+          "appliesTo": "Helmet",
+          "itemClasses": ["Helmet"],
+          "text": "+1 to Level of all Minion Skills",
+          "modId": "GlobalMinionSpellSkillGemLevel1"
+        },
+        {
+          "appliesTo": "Body Armour",
+          "itemClasses": ["Body Armour"],
+          "text": "(64-97) to (98-145) Physical Thorns damage",
+          "modId": "AttackerTakesDamage6"
+        },
+        {
+          "appliesTo": "Gloves",
+          "itemClasses": ["Gloves"],
+          "text": "(25-29)% increased Critical Damage Bonus",
+          "modId": "CriticalMultiplier4"
+        },
+        {
+          "appliesTo": "Boots",
+          "itemClasses": ["Boots"],
+          "text": "30% increased Movement Speed",
+          "modId": "MovementVelocity5"
+        },
+        {
+          "appliesTo": "Ring",
+          "itemClasses": ["Ring"],
+          "text": "(50-59)% increased Mana Regeneration Rate",
+          "modId": "ManaRegeneration5"
+        },
+        {
+          "appliesTo": "Amulet",
+          "itemClasses": ["Amulet"],
+          "text": "(19-21)% of Damage taken Recouped as Life",
+          "modId": "DamageTakenGainedAsLife4_"
+        },
+        {
+          "appliesTo": "Belt",
+          "itemClasses": ["Belt"],
+          "text": "+(254-304) to Stun Threshold",
+          "modId": "StunThreshold10"
+        },
+        {
+          "appliesTo": "Shield",
+          "itemClasses": ["Shield", "Buckler"],
+          "text": "(20-24)% increased Block chance",
+          "modId": "LocalBlockChance2"
+        },
+        {
+          "appliesTo": "Quiver",
+          "itemClasses": ["Quiver"],
+          "text": "(36-40)% increased Damage with Bow Skills",
+          "modId": "DamageWithBows5"
+        },
+        {
+          "appliesTo": "Focus",
+          "itemClasses": ["Focus"],
+          "text": "(20-23)% increased Energy Shield Recharge Rate",
+          "modId": "EnergyShieldRechargeRate5______"
+        }
+      ]
+    },
+    {
+      "name": "Essence of Insulation",
+      "grade": "normal",
+      "mode": "magicToRare",
+      "outcomes": [
+        {
+          "appliesTo": "Armour, Belt or Jewellery",
+          "itemClasses": [
+            "Body Armour",
+            "Helmet",
+            "Gloves",
+            "Boots",
+            "Shield",
+            "Buckler",
+            "Belt",
+            "Ring",
+            "Amulet"
+          ],
+          "text": "+(21-25)% to Fire Resistance",
+          "modId": "FireResist4"
+        }
+      ]
+    },
+    {
+      "name": "Essence of the Body",
+      "grade": "normal",
+      "mode": "magicToRare",
+      "outcomes": [
+        {
+          "appliesTo": "Belt, Body Armour, Helmet or Shield",
+          "itemClasses": ["Belt", "Body Armour", "Helmet", "Shield", "Buckler"],
+          "text": "+(100-119) to maximum Life",
+          "modId": "IncreasedLife7"
+        },
+        {
+          "appliesTo": "Amulet, Boots, Gloves or Ring",
+          "itemClasses": ["Amulet", "Boots", "Gloves", "Ring"],
+          "text": "+(80-99) to maximum Life",
+          "modId": "IncreasedLife6"
+        }
+      ]
+    },
+    {
+      "name": "Greater Essence of Insulation",
+      "grade": "greater",
+      "mode": "magicToRare",
+      "outcomes": [
+        {
+          "appliesTo": "Armour, Belt or Jewellery",
+          "itemClasses": [
+            "Body Armour",
+            "Helmet",
+            "Gloves",
+            "Boots",
+            "Shield",
+            "Buckler",
+            "Belt",
+            "Ring",
+            "Amulet"
+          ],
+          "text": "+(31-35)% to Fire Resistance",
+          "modId": "FireResist6"
+        }
+      ]
+    },
+    {
+      "name": "Greater Essence of the Body",
+      "grade": "greater",
+      "mode": "magicToRare",
+      "outcomes": [
+        {
+          "appliesTo": "Belt, Body Armour, Helmet or Shield",
+          "itemClasses": ["Belt", "Body Armour", "Helmet", "Shield", "Buckler"],
+          "text": "+(120-139) to maximum Life",
+          "modId": "IncreasedLife8"
+        },
+        {
+          "appliesTo": "Amulet, Boots or Gloves",
+          "itemClasses": ["Amulet", "Boots", "Gloves"],
+          "text": "+(100-119) to maximum Life",
+          "modId": "IncreasedLife7"
+        }
+      ]
+    },
+    {
+      "name": "Lesser Essence of Insulation",
+      "grade": "lesser",
+      "mode": "magicToRare",
+      "outcomes": [
+        {
+          "appliesTo": "Armour, Belt or Jewellery",
+          "itemClasses": [
+            "Body Armour",
+            "Helmet",
+            "Gloves",
+            "Boots",
+            "Shield",
+            "Buckler",
+            "Belt",
+            "Ring",
+            "Amulet"
+          ],
+          "text": "+(11-15)% to Fire Resistance",
+          "modId": "FireResist2"
+        }
+      ]
+    },
+    {
+      "name": "Lesser Essence of the Body",
+      "grade": "lesser",
+      "mode": "magicToRare",
+      "outcomes": [
+        {
+          "appliesTo": "Armour or Belt",
+          "itemClasses": ["Body Armour", "Helmet", "Gloves", "Boots", "Shield", "Buckler", "Belt"],
+          "text": "+(30-39) to maximum Life",
+          "modId": "IncreasedLife3"
+        },
+        {
+          "appliesTo": "Jewellery",
+          "itemClasses": ["Ring", "Amulet"],
+          "text": "+(20-29) to maximum Life",
+          "modId": "IncreasedLife2"
+        }
+      ]
+    },
+    {
+      "name": "Perfect Essence of Insulation",
+      "grade": "perfect",
+      "mode": "rareReplace",
+      "outcomes": [
+        {
+          "appliesTo": "Belt",
+          "itemClasses": ["Belt"],
+          "text": "(26-30)% of Fire Damage taken Recouped as Life",
+          "modId": "EssenceFireRecoupLife1"
+        }
+      ]
+    },
+    {
+      "name": "Perfect Essence of the Body",
+      "grade": "perfect",
+      "mode": "rareReplace",
+      "outcomes": [
+        {
+          "appliesTo": "Body Armour",
+          "itemClasses": ["Body Armour"],
+          "text": "(8-10)% increased maximum Life",
+          "modId": "EssenceIncreasedLifePercent1"
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,159 @@
+{
+  "core": {
+    "items": [],
+    "rates": {
+      "exalted": 325.7,
+      "chaos": 24.59
+    },
+    "primary": "divine",
+    "secondary": "chaos"
+  },
+  "lines": [
+    {
+      "id": "breachstone",
+      "primaryValue": 0.4772,
+      "volumePrimaryValue": 409.5,
+      "maxVolumeCurrency": "chaos",
+      "maxVolumeRate": 0.08521,
+      "sparkline": {
+        "totalChange": -8.4,
+        "data": [48.34, 14.2, 41.44, -8.2, -22.66, -10.96, -8.4]
+      }
+    },
+    {
+      "id": "reaver-catalyst",
+      "primaryValue": 0.2861,
+      "volumePrimaryValue": 2049,
+      "maxVolumeCurrency": "chaos",
+      "maxVolumeRate": 0.1421,
+      "sparkline": {
+        "totalChange": 90.26,
+        "data": [33.99, 29.24, 72.92, 31.07, 24.02, 42.89, 90.26]
+      }
+    },
+    {
+      "id": "refined-necrotic-catalyst",
+      "primaryValue": 0.1173,
+      "volumePrimaryValue": 36.19,
+      "maxVolumeCurrency": "chaos",
+      "maxVolumeRate": 0.3466,
+      "sparkline": {
+        "totalChange": 8.18,
+        "data": [10.67, -10.45, 40.88, 17.19, 15.28, 8.6, 8.18]
+      }
+    },
+    {
+      "id": "refined-reaver-catalyst",
+      "primaryValue": 0.1155,
+      "volumePrimaryValue": 40.32,
+      "maxVolumeCurrency": "chaos",
+      "maxVolumeRate": 0.3519,
+      "sparkline": {
+        "totalChange": -15.92,
+        "data": [-6.29, 1.99, 1.29, 2.2, -4.21, -13.44, -15.92]
+      }
+    },
+    {
+      "id": "sibilant-catalyst",
+      "primaryValue": 0.1104,
+      "volumePrimaryValue": 799.5,
+      "maxVolumeCurrency": "chaos",
+      "maxVolumeRate": 0.3685,
+      "sparkline": {
+        "totalChange": 20.08,
+        "data": [67.72, 63.02, 55, 33.55, 10.78, 1.84, 20.08]
+      }
+    },
+    {
+      "id": "refined-xophs-catalyst",
+      "primaryValue": 0.1022,
+      "volumePrimaryValue": 47.84,
+      "maxVolumeCurrency": "chaos",
+      "maxVolumeRate": 0.3979,
+      "sparkline": {
+        "totalChange": -45.66,
+        "data": [-26.21, -34.22, -20.34, -35.1, -29.35, -47.73, -45.66]
+      }
+    },
+    {
+      "id": "refined-tuls-catalyst",
+      "primaryValue": 0.0932,
+      "volumePrimaryValue": 37.81,
+      "maxVolumeCurrency": "chaos",
+      "maxVolumeRate": 0.4363,
+      "sparkline": {
+        "totalChange": -21.41,
+        "data": [30.06, -0.21, 20.86, 2, 5.64, -7.18, -21.41]
+      }
+    },
+    {
+      "id": "refined-chayulas-catalyst",
+      "primaryValue": 0.08577,
+      "volumePrimaryValue": 20.26,
+      "maxVolumeCurrency": "chaos",
+      "maxVolumeRate": 0.4741,
+      "sparkline": {
+        "totalChange": -26.53,
+        "data": [0, -0.43, 11.54, -13.56, -22, -34.07, -26.53]
+      }
+    }
+  ],
+  "items": [
+    {
+      "id": "breachstone",
+      "name": "Breachstone",
+      "image": "https://assets.poe.ninja/poe2/items/breachstone/breachstone.webp",
+      "category": "Breach",
+      "detailsId": "breachstone"
+    },
+    {
+      "id": "reaver-catalyst",
+      "name": "Reaver Catalyst",
+      "image": "https://assets.poe.ninja/poe2/items/stackablecurrency/breachcatalystattack.webp",
+      "category": "Breach",
+      "detailsId": "reaver-catalyst"
+    },
+    {
+      "id": "refined-chayulas-catalyst",
+      "name": "Refined Chayula's Catalyst",
+      "image": "https://assets.poe.ninja/poe2/items/stackablecurrency/jewelcatalystchaos.webp",
+      "category": "Breach",
+      "detailsId": "refined-chayulas-catalyst"
+    },
+    {
+      "id": "refined-necrotic-catalyst",
+      "name": "Refined Necrotic Catalyst",
+      "image": "https://assets.poe.ninja/poe2/items/stackablecurrency/jewelcatalystnecrotic.webp",
+      "category": "Breach",
+      "detailsId": "refined-necrotic-catalyst"
+    },
+    {
+      "id": "refined-tuls-catalyst",
+      "name": "Refined Tul's Catalyst",
+      "image": "https://assets.poe.ninja/poe2/items/stackablecurrency/jewelcatalystcold.webp",
+      "category": "Breach",
+      "detailsId": "refined-tuls-catalyst"
+    },
+    {
+      "id": "sibilant-catalyst",
+      "name": "Sibilant Catalyst",
+      "image": "https://assets.poe.ninja/poe2/items/stackablecurrency/breachcatalystcaster.webp",
+      "category": "Breach",
+      "detailsId": "sibilant-catalyst"
+    },
+    {
+      "id": "refined-reaver-catalyst",
+      "name": "Refined Reaver Catalyst",
+      "image": "https://assets.poe.ninja/poe2/items/stackablecurrency/jewelcatalystattack.webp",
+      "category": "Breach",
+      "detailsId": "refined-reaver-catalyst"
+    },
+    {
+      "id": "refined-xophs-catalyst",
+      "name": "Refined Xoph's Catalyst",
+      "image": "https://assets.poe.ninja/poe2/items/stackablecurrency/jewelcatalystfire.webp",
+      "category": "Breach",
+      "detailsId": "refined-xophs-catalyst"
+    }
+  ]
+}

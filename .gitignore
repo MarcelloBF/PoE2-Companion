@@ -1,0 +1,14 @@
+node_modules/
+out/
+dist/
+*.log
+.env
+.env.*
+
+# Banco local e dados do usuário (gerados em tempo de execução)
+*.sqlite
+*.sqlite-journal
+*.db
+
+# Respostas de API salvas durante a exploração (podem ser grandes)
+scripts/output/

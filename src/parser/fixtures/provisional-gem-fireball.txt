@@ -1,0 +1,15 @@
+Item Class: Skill Gems
+Rarity: Gem
+Fireball
+--------
+Spell, AoE, Projectile, Fire
+Level: 15
+Mana Cost: 42
+Cast Time: 1.20 sec
+Critical Hit Chance: 9.00%
+--------
+Requires: Level 52, 89 Int
+--------
+Launches a fiery orb that explodes on impact.
+--------
+Corrupted

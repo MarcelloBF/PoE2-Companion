@@ -1,0 +1,23 @@
+Item Class: Body Armours
+Rarity: Rare
+Havoc Shell
+Full Plate
+--------
+Quality: +20% (augmented)
+Armour: 612 (augmented)
+--------
+Requires: Level 65, 121 Str
+--------
+Sockets: S S
+--------
+Item Level: 79
+--------
++12% to Fire Resistance (rune)
++12% to Cold Resistance (rune)
+--------
++87 to maximum Life
+58% increased Armour
++16 to Strength
++38% to Lightning Resistance
+--------
+Corrupted
