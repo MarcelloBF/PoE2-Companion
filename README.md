@@ -1,12 +1,12 @@
 # PoE2 Companion
 
 App desktop (Windows) de apoio para **Path of Exile 2**: price check com overlay,
-tradutor/explicador de itens em português e, nas próximas fases, acompanhamento de
-build, agente de upgrade, farm de Divines e assistente de crafting.
+tradutor/explicador de itens em português, acompanhamento de build, agente de upgrade,
+farm de Divines e assistente de crafting.
 
 > Projeto pessoal e de portfólio. Não é afiliado à Grinding Gear Games nem ao poe.ninja.
 
-![Price check de um anel raro](docs/screenshots/price-check-raro.jpg)
+![Price check de um anel raro, com os filtros abertos](docs/screenshots/price-check-raro.jpg)
 
 ## Status
 
@@ -265,6 +265,8 @@ e `mods.json` (se você clicar em "Atualizar da poe2wiki"). Para regerar o arqui
 
 ### Mercado (aba "Preço" → Mercado)
 
+![Mercado: cotações e itens mais negociados](docs/screenshots/mercado.jpg)
+
 - **Cotações** das currencies principais com a imagem de cada uma: quanto vale em Exalted,
   quantas compram 1 Divine e a variação em 7 dias (ex.: 1 Divine = 304 Exalted). O card
   "Mercado agora" do Início mostra as principais.
@@ -477,3 +479,12 @@ docs/         prints
   opcional por LLM ainda não foi feita.
 - O empacotamento do app (instalador) ainda não foi feito; quando for, o `koffi` e o
   `pobWorker.js` precisam ficar fora do arquivo .asar.
+
+## Créditos e licenças
+
+- **Dados de crafting:** [Path of Exile 2 Wiki](https://www.poe2wiki.net/), sob
+  [CC BY-NC-SA 3.0](https://creativecommons.org/licenses/by-nc-sa/3.0/) (uso não comercial). Detalhes
+  e mudanças feitas em [src/data/crafting/LICENSE.md](src/data/crafting/LICENSE.md).
+- **Preços:** [poe.ninja](https://poe.ninja/) e o site oficial de trade.
+- **Path of Exile 2**, nomes, textos e imagens dos itens pertencem à Grinding Gear Games. Este projeto
+  não é afiliado à GGG, ao poe.ninja nem à wiki.
